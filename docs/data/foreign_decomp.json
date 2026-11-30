@@ -1,5 +1,5 @@
 {
- "ts_kst": "11-30 08:52",
+ "ts_kst": "11-30 09:02",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,19 +17,45 @@
    },
    "brokers": {
     "sell": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 542200.0,
+     "foreign": 175283.0,
+     "foreign_pct": 32.3,
+     "houses": [
+      {
+       "name": "맥쿼리",
+       "qty": 96884.0
+      },
+      {
+       "name": "골드만",
+       "qty": 78399.0
+      }
+     ]
     },
     "buy": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 672799.0,
+     "foreign": 560030.0,
+     "foreign_pct": 83.2,
+     "houses": [
+      {
+       "name": "JP모간",
+       "qty": 219961.0
+      },
+      {
+       "name": "씨티그룹",
+       "qty": 160328.0
+      },
+      {
+       "name": "메릴린치",
+       "qty": 90221.0
+      },
+      {
+       "name": "모간서울",
+       "qty": 89520.0
+      }
+     ]
     },
-    "net_foreign_qty": 0.0,
-    "foreign_share_pct": 0
+    "net_foreign_qty": 384747.0,
+    "foreign_share_pct": 60.5
    }
   },
   "hynix": {
@@ -48,19 +74,41 @@
    },
    "brokers": {
     "sell": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 125774.0,
+     "foreign": 67212.0,
+     "foreign_pct": 53.4,
+     "houses": [
+      {
+       "name": "메릴린치",
+       "qty": 51451.0
+      },
+      {
+       "name": "JP모간",
+       "qty": 15761.0
+      }
+     ]
     },
     "buy": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 147988.0,
+     "foreign": 102956.0,
+     "foreign_pct": 69.6,
+     "houses": [
+      {
+       "name": "UBS",
+       "qty": 54913.0
+      },
+      {
+       "name": "골드만",
+       "qty": 29684.0
+      },
+      {
+       "name": "메릴린치",
+       "qty": 18359.0
+      }
+     ]
     },
-    "net_foreign_qty": 0.0,
-    "foreign_share_pct": 0
+    "net_foreign_qty": 35744.0,
+    "foreign_share_pct": 62.2
    }
   }
  },
