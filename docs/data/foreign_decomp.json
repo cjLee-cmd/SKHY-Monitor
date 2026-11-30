@@ -1,5 +1,5 @@
 {
- "ts_kst": "11-30 14:49",
+ "ts_kst": "12-01 00:05",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,32 +17,41 @@
    },
    "brokers": {
     "sell": {
-     "total": 5793429.0,
-     "foreign": 0.0,
-     "foreign_pct": 0.0,
-     "houses": []
-    },
-    "buy": {
-     "total": 5560243.0,
-     "foreign": 3379222.0,
-     "foreign_pct": 60.8,
+     "total": 11438583.0,
+     "foreign": 3662367.0,
+     "foreign_pct": 32.0,
      "houses": [
       {
-       "name": "JP모간",
-       "qty": 1608199.0
-      },
-      {
-       "name": "모간서울",
-       "qty": 905561.0
-      },
-      {
-       "name": "메릴린치",
-       "qty": 865462.0
+       "name": "골드만",
+       "qty": 3662367.0
       }
      ]
     },
-    "net_foreign_qty": 3379222.0,
-    "foreign_share_pct": 29.8
+    "buy": {
+     "total": 11338134.0,
+     "foreign": 9880112.0,
+     "foreign_pct": 87.1,
+     "houses": [
+      {
+       "name": "JP모간",
+       "qty": 3529345.0
+      },
+      {
+       "name": "메릴린치",
+       "qty": 3183535.0
+      },
+      {
+       "name": "UBS",
+       "qty": 1621917.0
+      },
+      {
+       "name": "씨티그룹",
+       "qty": 1545315.0
+      }
+     ]
+    },
+    "net_foreign_qty": 6217745.0,
+    "foreign_share_pct": 59.5
    }
   },
   "hynix": {
@@ -61,28 +70,45 @@
    },
    "brokers": {
     "sell": {
-     "total": 1543733.0,
-     "foreign": 0.0,
-     "foreign_pct": 0.0,
-     "houses": []
-    },
-    "buy": {
-     "total": 1850884.0,
-     "foreign": 529353.0,
-     "foreign_pct": 28.6,
+     "total": 2568595.0,
+     "foreign": 1085538.0,
+     "foreign_pct": 42.3,
      "houses": [
       {
-       "name": "골드만",
-       "qty": 308627.0
+       "name": "모간서울",
+       "qty": 678674.0
       },
       {
-       "name": "JP모간",
-       "qty": 220726.0
+       "name": "골드만",
+       "qty": 406864.0
       }
      ]
     },
-    "net_foreign_qty": 529353.0,
-    "foreign_share_pct": 15.6
+    "buy": {
+     "total": 3256590.0,
+     "foreign": 2544633.0,
+     "foreign_pct": 78.1,
+     "houses": [
+      {
+       "name": "메릴린치",
+       "qty": 770324.0
+      },
+      {
+       "name": "UBS",
+       "qty": 656734.0
+      },
+      {
+       "name": "JP모간",
+       "qty": 591172.0
+      },
+      {
+       "name": "골드만",
+       "qty": 526403.0
+      }
+     ]
+    },
+    "net_foreign_qty": 1459095.0,
+    "foreign_share_pct": 62.3
    }
   }
  },
