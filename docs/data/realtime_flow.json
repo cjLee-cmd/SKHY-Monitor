@@ -1,18 +1,23 @@
 {
- "ts_kst": "11-30 14:08",
+ "ts_kst": "11-30 14:18",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 188500.0,
-   "chg_pct": 5.25,
-   "slot": "4",
-   "foreign_qty": 2802000.0,
-   "foreign_eok": 5281.8,
-   "inst_qty": -151000.0,
-   "inst_eok": -284.6,
-   "retail_qty": -2651000.0,
-   "retail_eok": -4997.1,
+   "price": 188400.0,
+   "chg_pct": 5.19,
+   "slot": "5",
+   "foreign_qty": 3127000.0,
+   "foreign_eok": 5891.3,
+   "inst_qty": -96000.0,
+   "inst_eok": -180.9,
+   "retail_qty": -3031000.0,
+   "retail_eok": -5710.4,
    "slots": [
+    {
+     "slot": "5",
+     "frgn": 3127000.0,
+     "orgn": -96000.0
+    },
     {
      "slot": "4",
      "frgn": 2802000.0,
@@ -37,16 +42,21 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1216000.0,
-   "chg_pct": 9.55,
-   "slot": "4",
-   "foreign_qty": 657000.0,
-   "foreign_eok": 7989.1,
-   "inst_qty": -139000.0,
-   "inst_eok": -1690.2,
-   "retail_qty": -518000.0,
-   "retail_eok": -6298.9,
+   "price": 1217000.0,
+   "chg_pct": 9.64,
+   "slot": "5",
+   "foreign_qty": 738000.0,
+   "foreign_eok": 8981.5,
+   "inst_qty": -140000.0,
+   "inst_eok": -1703.8,
+   "retail_qty": -598000.0,
+   "retail_eok": -7277.7,
    "slots": [
+    {
+     "slot": "5",
+     "frgn": 738000.0,
+     "orgn": -140000.0
+    },
     {
      "slot": "4",
      "frgn": 657000.0,
@@ -75,20 +85,15 @@
   {
    "stock": "삼성전자",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +5,282억 / 개인 매도 -4,997억"
+   "text": "역할 전환 — 외국인 매수 +5,891억 / 개인 매도 -5,710억"
   },
   {
    "stock": "SK하이닉스",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +7,989억 / 개인 매도 -6,299억"
+   "text": "역할 전환 — 외국인 매수 +8,982억 / 개인 매도 -7,278억"
   }
  ],
  "log": [
-  {
-   "ts": "11-13 14:31",
-   "samsung": -57.7,
-   "hynix": -3765.4
-  },
   {
    "ts": "11-13 14:41",
    "samsung": -58.0,
@@ -2889,6 +2894,11 @@
    "ts": "11-30 14:08",
    "samsung": 5281.8,
    "hynix": 7989.1
+  },
+  {
+   "ts": "11-30 14:18",
+   "samsung": 5891.3,
+   "hynix": 8981.5
   }
  ]
 }
