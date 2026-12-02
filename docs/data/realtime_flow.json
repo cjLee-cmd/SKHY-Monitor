@@ -1,17 +1,17 @@
 {
- "ts_kst": "12-02 10:26",
+ "ts_kst": "12-02 10:36",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 198900.0,
-   "chg_pct": 2.95,
+   "price": 198700.0,
+   "chg_pct": 2.85,
    "slot": "2",
    "foreign_qty": 353000.0,
-   "foreign_eok": 702.1,
+   "foreign_eok": 701.4,
    "inst_qty": -120000.0,
-   "inst_eok": -238.7,
+   "inst_eok": -238.4,
    "retail_qty": -233000.0,
-   "retail_eok": -463.4,
+   "retail_eok": -463.0,
    "slots": [
     {
      "slot": "2",
@@ -27,15 +27,15 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1312000.0,
-   "chg_pct": 4.13,
+   "price": 1308000.0,
+   "chg_pct": 3.81,
    "slot": "2",
    "foreign_qty": 275000.0,
-   "foreign_eok": 3608.0,
+   "foreign_eok": 3597.0,
    "inst_qty": -80000.0,
-   "inst_eok": -1049.6,
+   "inst_eok": -1046.4,
    "retail_qty": -195000.0,
-   "retail_eok": -2558.4,
+   "retail_eok": -2550.6,
    "slots": [
     {
      "slot": "2",
@@ -55,20 +55,15 @@
   {
    "stock": "삼성전자",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +702억 / 개인 매도 -463억"
+   "text": "역할 전환 — 외국인 매수 +701억 / 개인 매도 -463억"
   },
   {
    "stock": "SK하이닉스",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +3,608억 / 개인 매도 -2,558억"
+   "text": "역할 전환 — 외국인 매수 +3,597억 / 개인 매도 -2,551억"
   }
  ],
  "log": [
-  {
-   "ts": "11-14 06:55",
-   "samsung": -58.5,
-   "hynix": -3859.3
-  },
   {
    "ts": "11-14 07:04",
    "samsung": -58.5,
@@ -2870,6 +2865,11 @@
    "ts": "12-02 10:26",
    "samsung": 702.1,
    "hynix": 3608.0
+  },
+  {
+   "ts": "12-02 10:36",
+   "samsung": 701.4,
+   "hynix": 3597.0
   }
  ]
 }
