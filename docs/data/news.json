@@ -1,139 +1,50 @@
 {
- "ts_kst": "12-03 09:14",
- "n_items": 105,
+ "ts_kst": "12-03 09:30",
+ "n_items": 90,
  "by_source": {
-  "kr": 75,
+  "kr": 60,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 18,
-  "F-ACTIVE": 7,
-  "C-CHINA": 3,
+  "M-CYCLE": 11,
+  "C-CHINA": 6,
+  "F-ACTIVE": 6,
   "R-LEVERAGE": 13
  },
- "unassigned": 65,
- "alerts": [],
+ "unassigned": 55,
+ "alerts": [
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "‘빚투’ 속출에도 삼전·닉스 신용잔고율 그대로 … ‘반대매매 vs 저가 매수’ 팽팽 - 뉴데일리 경제",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "info",
+   "kw": "수주",
+   "src": "kr",
+   "title": "TSMC 2나노 공급난…삼성, 빅테크 수주 시험대 - IT조선",
+   "agents": []
+  },
+  {
+   "level": "info",
+   "kw": "증설",
+   "src": "kr",
+   "title": "[2027 증시전망] 삼성證 \"코스피 상단 8,500…2분기 반도체 증설이 변곡점\" - 연합인포맥스",
+   "agents": []
+  },
+  {
+   "level": "info",
+   "kw": "증설",
+   "src": "kr",
+   "title": "’돈나무 언니’ 캐시 우드, 메모리 반도체 투자 기피…중국 증설에 가격 급변 우려 By The Guru - Investing.com 한국",
+   "agents": []
+  }
+ ],
  "items": [
-  {
-   "title": "SK하이닉스, '포스트 HBM' HBF 실증 시동…K-팹리스와 손잡았다 - 지디넷코리아",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "‘제발 200만원이라도’ 증권사들 SK하이닉스 목표주가 하향조정…다시 200만원대로 [투자360] - 헤럴드경제",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "KB證 \"美 전력 인프라 규제완화, 삼성전자·SK하이닉스 수혜\" - 연합인포맥스",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[특징주] 삼성전자·SK하이닉스 강보합…美 반도체주 약세에도 소폭 상승 - 브릿지경제",
-   "pub": "Thu, 03 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스(000660) - 매일경제 마켓",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[특징주] 삼성전자, 장 초반 3.1% 급등…SK하이닉스는 5.1% 껑충 - 연합뉴스",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 매수 1위로 복귀...초고수들, SK하이닉스·로보틱스는 차익실현 매도 - 한국경제",
-   "pub": "Thu, 03 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스, ‘2026년 지역사회공헌 인정의 날’ 5년 연속 ‘인정기업’ 선정… 장관 표창 · 특별상 수상 - SK hynix",
-   "pub": "Tue, 01 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "美 인디애나 시대 여는 SK하이닉스…미주총괄 안현 사장 역할은 - Daum",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "금융위기급 저평가… SK하이닉스 주가, 내년 봄에는 반등?[프리미엄9 투자스쿨] - 한국경제",
-   "pub": "Tue, 01 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "\"태원이 형이 사준댔잖아\" 개미들 냅다 팔 때 외국인 '줍줍' - 마켓인",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[장중수급포착] SK하이닉스, 외국인 5일 연속 순매수행진... 주가 +5.08% - 뉴스핌",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "엔비디아·세레브라스 동맹…삼성전자·SK하이닉스 'HBM 독주'에 제동 걸리나 - 뉴시스",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "초호황 SK하이닉스가 벌어준 ‘효자 수익’…SK 브랜드 사용료 7000억 육박 - 서울경제",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "美 나스닥 SK하이닉스 5% 상승…마이크론도 메모리 공급난 경고 - 글로벌이코노믹",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "‘삼성 자회사 반도체 기술 유출’ 가담한 로펌 대표변호사 구속 - 법률신문",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
   {
    "title": "“반도체? 비싸면 덜 쓰지, 뭐”…삼전·닉스 ‘비관론’ 나오는데 어쩌나 - 매일경제",
    "pub": "Wed, 02 Dec 2026",
@@ -149,8 +60,36 @@
    "agents": []
   },
   {
+   "title": "삼성전자 20만원 회복·SK하이닉스 5%↑…美 반도체 훈풍 [종목NOW] - 파이낸셜뉴스",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "반도체 호황 속 미래 먹거리 찾는 삼성…조직개편에 담긴 방향은 - 데일리안",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "‘삼성 자회사 반도체 기술 유출’ 가담한 로펌 대표변호사 구속 - 법률신문",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "삼성 반도체 호황, 협력사 ‘온도차’…“공동연구 등 온기 나눠야” - 아시아투데이",
    "pub": "Wed, 02 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "삼성전자 파운드리 내년 '광통신 반도체' 사업 본격화, 한진만 메모리·파운드리·패키징 턴키 전략으로 차별화 - 비즈니스포스트",
+   "pub": "Mon, 30 Nov 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -163,8 +102,8 @@
    "agents": []
   },
   {
-   "title": "삼성전자 20만원 회복·SK하이닉스 5%↑…美 반도체 훈풍 [종목NOW] - 파이낸셜뉴스",
-   "pub": "Wed, 02 Dec 2026",
+   "title": "TSMC 2나노 공급난…삼성, 빅테크 수주 시험대 - IT조선",
+   "pub": "Tue, 01 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -177,8 +116,8 @@
    "agents": []
   },
   {
-   "title": "삼성전자 파운드리 내년 '광통신 반도체' 사업 본격화, 한진만 메모리·파운드리·패키징 턴키 전략으로 차별화 - 비즈니스포스트",
-   "pub": "Mon, 30 Nov 2026",
+   "title": "[2027 증시전망] 삼성證 \"코스피 상단 8,500…2분기 반도체 증설이 변곡점\" - 연합인포맥스",
+   "pub": "Tue, 01 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -198,13 +137,6 @@
    "agents": []
   },
   {
-   "title": "삼성전자 반도체 브랜드평판 1위…SK하이닉스·한미반도체 順 - 핀포인트뉴스",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "[단독] 삼성전자, 美 텍사스 테일러 반도체 프로젝트 '투명 공개' 예고…'끝장 소통' 현황 공유 - 더구루",
    "pub": "Wed, 02 Dec 2026",
    "src": "kr",
@@ -212,33 +144,10 @@
    "agents": []
   },
   {
-   "title": "삼성전자 반도체 장비 납품 잇단 연기…\"투자는 계획대로\" - 뉴스저널리즘",
-   "pub": "Tue, 01 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "엔비디아, HBM 안 쓰는 AI 반도체 기업과 손잡았다…삼성전자·SK하이닉스 긴장할 새 변수 - 데일리25",
+   "title": "삼성전자 반도체 브랜드평판 1위…SK하이닉스·한미반도체 順 - 핀포인트뉴스",
    "pub": "Wed, 02 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "배 만드는 삼성중공업, 삼성전자發 매출 1년 새 55배나 급증한 까닭은 - 시사저널e",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "중국 매체 \"AI 메모리반도체 공급 부족 해소 위해 중국에서 설비 투자 늘려야\", 삼성전자 투자 사례 앞세워 - 비즈니스포스트",
-   "pub": "Fri, 27 Nov 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
    "agents": []
   },
   {
@@ -268,6 +177,13 @@
    ]
   },
   {
+   "title": "'또' 중국發 반도체 공급과잉 공포...코스피 장중 6000선 붕괴 - 인베스트조선",
+   "pub": "Tue, 13 Oct 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
    "title": "중국의 메모리 반도체는 ‘삼전닉스’를 따라잡을까? - 시사IN",
    "pub": "Thu, 20 Aug 2026",
    "src": "kr",
@@ -275,30 +191,12 @@
    "agents": []
   },
   {
-   "title": "중국, SK하이닉스 HBM 기술까지 베끼나...반도체 장비 수입 4배 폭증 [Pick코노미] - 서울경제",
-   "pub": "Fri, 20 Nov 2026",
+   "title": "CXMT, 애플에 “싸게 줄 이유 없다”…삼성·SK하이닉스보다 비싼 값 제시 - 테크월드",
+   "pub": "Tue, 28 Jul 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "결국 중국이 덤핑해서 메모리 반도체 주식들도 무너진다 (feat. 삼성전자, SK하이닉스, 마이크론) - 네이버 프리미엄콘텐츠",
-   "pub": "Sat, 27 Jun 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "트럼프, 중국 메모리 반도체 놓고 애플·마이크론 테크놀로지 충돌 직면 - WSJ - Investing.com 한국어",
-   "pub": "Sat, 25 Jul 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": [
-    "M-CYCLE"
+    "C-CHINA"
    ]
   },
   {
@@ -320,27 +218,20 @@
    ]
   },
   {
-   "title": "믿었던 HBM 마저…중국이 다 쫓아왔다 [中반도체 공습] - 중앙일보",
-   "pub": "Tue, 15 Sep 2026",
+   "title": "’돈나무 언니’ 캐시 우드, 메모리 반도체 투자 기피…중국 증설에 가격 급변 우려 By The Guru - Investing.com 한국어",
+   "pub": "Wed, 14 Oct 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "결국 중국이 덤핑해서 메모리 반도체 주식들도 무너진다 (feat. 삼성전자, SK하이닉스, 마이크론) - 네이버 프리미엄콘텐츠",
+   "pub": "Sat, 27 Jun 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": [
     "M-CYCLE"
    ]
-  },
-  {
-   "title": "턱밑까지 쫓아온 중국 메모리반도체…한국, 특단의 대응 필요 - 산업일보",
-   "pub": "Mon, 14 Sep 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": []
-  },
-  {
-   "title": "韓 메모리 기술수준, 中과 동률…AI 반도체는 뒤집혀 - DongA Science",
-   "pub": "Fri, 23 Oct 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": []
   },
   {
    "title": "한은 \"향후 3~5년 한중 첨단메모리 격차 확대…장기적으론 위협\" - 연합인포맥스",
@@ -350,8 +241,33 @@
    "agents": []
   },
   {
-   "title": "중국 메모리 반도체 기업, 상반기 실적 ‘사상 최대’ - 비즈월드",
-   "pub": "Wed, 02 Sep 2026",
+   "title": "중국 메모리반도체 '톱2' 잇따라 상장 추진, 역대급 호황 힘입어 삼성전자 SK하이닉스 추격 속도 - 비즈니스포스트",
+   "pub": "Wed, 20 May 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "“삼성보다 2년 빨리” 중국의 D램 도발…CXMT, 차세대메모리 연내출시 - 매일경제",
+   "pub": "Mon, 12 Oct 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "C-CHINA"
+   ]
+  },
+  {
+   "title": "[2026 국감] 삼성·SK 베테랑 27명 中 CXMT로…“반도체 팹 통째로 옮긴 수준” - 에너지경제신문",
+   "pub": "Tue, 06 Oct 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "C-CHINA"
+   ]
+  },
+  {
+   "title": "메모리 반도체 중국 추격 거세…AI 반도체는 한국 앞질렀다 - 이데일리",
+   "pub": "Fri, 23 Oct 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": []
@@ -371,6 +287,20 @@
    "agents": [
     "F-ACTIVE"
    ]
+  },
+  {
+   "title": "[개장시황] 코스피, 외국인·기관 매수에 강보합…코스닥 1%대 상승 - 브릿지경제",
+   "pub": "Thu, 03 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "\"이번엔 진짜 반등?\"…외국인 6조원 넘게 쓸어 담자 삼전닉스 '들썩' - 머니투데이",
+   "pub": "Thu, 03 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "\"외국인 순매도 사상최대 전망\"…코스피 수급 불확실성 커진다 - 연합인포맥스",
@@ -412,8 +342,8 @@
    ]
   },
   {
-   "title": "코스피 5400선 안착 시도…외국인 1조원 넘게 순매수 - 진일보 | 전남일보",
-   "pub": "Wed, 02 Dec 2026",
+   "title": "코스피, 4700선 회복... 외국인 순매도 전환에 0.29% 상승 그쳐 [마감시황] - 매일일보",
+   "pub": "Thu, 26 Nov 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -421,8 +351,8 @@
    ]
   },
   {
-   "title": "코스피, 4700선 회복... 외국인 순매도 전환에 0.29% 상승 그쳐 [마감시황] - 매일일보",
-   "pub": "Thu, 26 Nov 2026",
+   "title": "코스피 5400선 안착 시도…외국인 1조원 넘게 순매수 - 진일보 | 전남일보",
+   "pub": "Wed, 02 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -453,21 +383,7 @@
    ]
   },
   {
-   "title": "[마감시황] 코스피, 외국인 매수에 5거래일째 상승…5348.86 마감 - 브릿지경제",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
    "title": "외국인 매수세에 코스피 상승세...5,300선 돌파 - YTN",
-   "pub": "Tue, 01 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "외국인, 지난달 코스피 11.6조 팔았다 … 기관은 코스닥 2.6조 저점매수 - 뉴데일리 경제",
    "pub": "Tue, 01 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
@@ -535,13 +451,6 @@
    ]
   },
   {
-   "title": "“한 달 새 4조원 넘게 빠졌다”…증시 급반등 뒤 드러난 개미들의 변화 - 데일리25",
-   "pub": "Mon, 30 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": []
-  },
-  {
    "title": "증시 급락에 식어가는 빚투 열기…신용잔고 1년來 최저 - 이데일리",
    "pub": "Mon, 30 Nov 2026",
    "src": "kr",
@@ -549,6 +458,13 @@
    "agents": [
     "R-LEVERAGE"
    ]
+  },
+  {
+   "title": "“한 달 새 4조원 넘게 빠졌다”…증시 급반등 뒤 드러난 개미들의 변화 - 데일리25",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": []
   },
   {
    "title": "증시 변동성 확대에 ‘빚투’ 25조원 선 붕괴…반대매매는 3배 급증 - 내외뉴스통신",
@@ -587,8 +503,8 @@
    ]
   },
   {
-   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
-   "pub": "Thu, 15 Oct 2026",
+   "title": "‘빚투’ 속출에도 삼전·닉스 신용잔고율 그대로 … ‘반대매매 vs 저가 매수’ 팽팽 - 뉴데일리 경제",
+   "pub": "Fri, 24 Jul 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -596,8 +512,8 @@
    ]
   },
   {
-   "title": "코스피 회복에 다시 불붙은 ‘빚투’…신용잔고 32조원대 - 산경투데이",
-   "pub": "Mon, 24 Aug 2026",
+   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
+   "pub": "Thu, 15 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -646,6 +562,119 @@
    "agents": [
     "M-CYCLE"
    ]
+  },
+  {
+   "title": "Micron’s Bumper Memory Demand Lifts the Stock. How Long the CEO Sees the Boom Lasting.",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Micron Stock Just Had Its Worst November Since 2008. Time to Buy the Dip?",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": []
+  },
+  {
+   "title": "Why Is Micron Stock Up So Much?",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Holding N.V. (ASML) Is a Trending Stock: Facts to Know Before Betting on It",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "Do Options Traders Know Something About ASML Stock We Don't?",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML (ASML) vs. AMAT and LRCX: Can the EUV Monopoly Keep Compounding Through the AI Chip Boom?",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
+   "pub": "Tue, 01 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "TSMC vs ASML: which chip stock offers better value",
+   "pub": "Tue, 01 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Holding (ENXTAM:ASML) Could See A 10% Revenue Hit By 2028",
+   "pub": "Tue, 01 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
+   "pub": "Tue, 01 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He's Overlooking One Crucial Thing",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
   }
  ],
  "guards": {
