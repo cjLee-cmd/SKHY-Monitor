@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-03 09:00",
+ "ts_kst": "12-03 09:16",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,41 +17,33 @@
    },
    "brokers": {
     "sell": {
-     "total": 262084.0,
-     "foreign": 122423.0,
-     "foreign_pct": 46.7,
+     "total": 569684.0,
+     "foreign": 104805.0,
+     "foreign_pct": 18.4,
      "houses": [
       {
        "name": "골드만",
-       "qty": 63984.0
-      },
-      {
-       "name": "JP모간",
-       "qty": 58439.0
+       "qty": 104805.0
       }
      ]
     },
     "buy": {
-     "total": 315223.0,
-     "foreign": 201156.0,
-     "foreign_pct": 63.8,
+     "total": 541490.0,
+     "foreign": 184006.0,
+     "foreign_pct": 34.0,
      "houses": [
       {
+       "name": "JP모간",
+       "qty": 100435.0
+      },
+      {
        "name": "메릴린치",
-       "qty": 76994.0
-      },
-      {
-       "name": "모간서울",
-       "qty": 70305.0
-      },
-      {
-       "name": "HSBC증권",
-       "qty": 53857.0
+       "qty": 83571.0
       }
      ]
     },
-    "net_foreign_qty": 78733.0,
-    "foreign_share_pct": 56.0
+    "net_foreign_qty": 79201.0,
+    "foreign_share_pct": 26.0
    }
   },
   "hynix": {
@@ -70,45 +62,28 @@
    },
    "brokers": {
     "sell": {
-     "total": 35386.0,
-     "foreign": 24258.0,
-     "foreign_pct": 68.6,
+     "total": 109176.0,
+     "foreign": 54159.0,
+     "foreign_pct": 49.6,
      "houses": [
       {
-       "name": "골드만",
-       "qty": 10586.0
-      },
-      {
        "name": "모간서울",
-       "qty": 7056.0
+       "qty": 29072.0
       },
       {
-       "name": "JP모간",
-       "qty": 6616.0
+       "name": "골드만",
+       "qty": 25087.0
       }
      ]
     },
     "buy": {
-     "total": 35766.0,
-     "foreign": 20924.0,
-     "foreign_pct": 58.5,
-     "houses": [
-      {
-       "name": "모간서울",
-       "qty": 8090.0
-      },
-      {
-       "name": "골드만",
-       "qty": 7121.0
-      },
-      {
-       "name": "HSBC증권",
-       "qty": 5713.0
-      }
-     ]
+     "total": 105980.0,
+     "foreign": 0.0,
+     "foreign_pct": 0.0,
+     "houses": []
     },
-    "net_foreign_qty": -3334.0,
-    "foreign_share_pct": 63.5
+    "net_foreign_qty": -54159.0,
+    "foreign_share_pct": 25.2
    }
   }
  },

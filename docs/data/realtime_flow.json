@@ -1,84 +1,9 @@
 {
- "ts_kst": "12-02 12:09",
- "stocks": {
-  "samsung": {
-   "name": "삼성전자",
-   "price": 194750.0,
-   "chg_pct": 0.8,
-   "slot": "3",
-   "foreign_qty": 563000.0,
-   "foreign_eok": 1096.4,
-   "inst_qty": -249000.0,
-   "inst_eok": -484.9,
-   "retail_qty": -314000.0,
-   "retail_eok": -611.5,
-   "slots": [
-    {
-     "slot": "3",
-     "frgn": 563000.0,
-     "orgn": -249000.0
-    },
-    {
-     "slot": "2",
-     "frgn": 353000.0,
-     "orgn": -120000.0
-    },
-    {
-     "slot": "1",
-     "frgn": 199000.0,
-     "orgn": 0.0
-    }
-   ]
-  },
-  "hynix": {
-   "name": "SK하이닉스",
-   "price": 1289000.0,
-   "chg_pct": 2.3,
-   "slot": "3",
-   "foreign_qty": 396000.0,
-   "foreign_eok": 5104.4,
-   "inst_qty": -115000.0,
-   "inst_eok": -1482.3,
-   "retail_qty": -281000.0,
-   "retail_eok": -3622.1,
-   "slots": [
-    {
-     "slot": "3",
-     "frgn": 396000.0,
-     "orgn": -115000.0
-    },
-    {
-     "slot": "2",
-     "frgn": 275000.0,
-     "orgn": -80000.0
-    },
-    {
-     "slot": "1",
-     "frgn": 163000.0,
-     "orgn": 0.0
-    }
-   ]
-  }
- },
+ "ts_kst": "12-03 09:10",
+ "stocks": {},
  "method": "KIS investor-trend-estimate / HHPTJ04160200 / MKSC_SHRN_ISCD",
- "triggers": [
-  {
-   "stock": "삼성전자",
-   "level": "high",
-   "text": "역할 전환 — 외국인 매수 +1,096억 / 개인 매도 -612억"
-  },
-  {
-   "stock": "SK하이닉스",
-   "level": "high",
-   "text": "역할 전환 — 외국인 매수 +5,104억 / 개인 매도 -3,622억"
-  }
- ],
+ "triggers": [],
  "log": [
-  {
-   "ts": "11-14 11:17",
-   "samsung": -58.5,
-   "hynix": -3859.3
-  },
   {
    "ts": "11-14 11:26",
    "samsung": -58.5,
@@ -2880,6 +2805,9 @@
    "ts": "12-02 12:09",
    "samsung": 1096.4,
    "hynix": 5104.4
+  },
+  {
+   "ts": "12-03 09:10"
   }
  ]
 }
