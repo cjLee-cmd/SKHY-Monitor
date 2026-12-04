@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-03 11:00",
+ "ts_kst": "12-04 09:03",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,24 +17,41 @@
    },
    "brokers": {
     "sell": {
-     "total": 1986885.0,
-     "foreign": 372886.0,
-     "foreign_pct": 18.8,
+     "total": 490697.0,
+     "foreign": 181370.0,
+     "foreign_pct": 37.0,
      "houses": [
       {
-       "name": "씨티그룹",
-       "qty": 372886.0
+       "name": "모간서울",
+       "qty": 97182.0
+      },
+      {
+       "name": "JP모간",
+       "qty": 84188.0
       }
      ]
     },
     "buy": {
-     "total": 2056347.0,
-     "foreign": 0.0,
-     "foreign_pct": 0.0,
-     "houses": []
+     "total": 624815.0,
+     "foreign": 504784.0,
+     "foreign_pct": 80.8,
+     "houses": [
+      {
+       "name": "UBS",
+       "qty": 202614.0
+      },
+      {
+       "name": "골드만",
+       "qty": 201702.0
+      },
+      {
+       "name": "모간서울",
+       "qty": 100468.0
+      }
+     ]
     },
-    "net_foreign_qty": -372886.0,
-    "foreign_share_pct": 9.2
+    "net_foreign_qty": 323414.0,
+    "foreign_share_pct": 61.5
    }
   },
   "hynix": {
@@ -53,24 +70,41 @@
    },
    "brokers": {
     "sell": {
-     "total": 402463.0,
-     "foreign": 91987.0,
-     "foreign_pct": 22.9,
+     "total": 66420.0,
+     "foreign": 27729.0,
+     "foreign_pct": 41.7,
      "houses": [
       {
        "name": "JP모간",
-       "qty": 91987.0
+       "qty": 16591.0
+      },
+      {
+       "name": "모간서울",
+       "qty": 11138.0
       }
      ]
     },
     "buy": {
-     "total": 430339.0,
-     "foreign": 0.0,
-     "foreign_pct": 0.0,
-     "houses": []
+     "total": 69885.0,
+     "foreign": 46547.0,
+     "foreign_pct": 66.6,
+     "houses": [
+      {
+       "name": "골드만",
+       "qty": 25262.0
+      },
+      {
+       "name": "모간서울",
+       "qty": 12697.0
+      },
+      {
+       "name": "JP모간",
+       "qty": 8588.0
+      }
+     ]
     },
-    "net_foreign_qty": -91987.0,
-    "foreign_share_pct": 11.0
+    "net_foreign_qty": 18818.0,
+    "foreign_share_pct": 54.5
    }
   }
  },
