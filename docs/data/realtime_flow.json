@@ -1,18 +1,23 @@
 {
- "ts_kst": "12-04 09:44",
+ "ts_kst": "12-04 09:54",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 209000.0,
-   "chg_pct": 3.98,
-   "slot": "1",
-   "foreign_qty": 338000.0,
-   "foreign_eok": 706.4,
-   "inst_qty": 0.0,
-   "inst_eok": 0.0,
-   "retail_qty": -338000.0,
-   "retail_eok": -706.4,
+   "price": 209250.0,
+   "chg_pct": 4.1,
+   "slot": "2",
+   "foreign_qty": 715000.0,
+   "foreign_eok": 1496.1,
+   "inst_qty": -277000.0,
+   "inst_eok": -579.6,
+   "retail_qty": -438000.0,
+   "retail_eok": -916.5,
    "slots": [
+    {
+     "slot": "2",
+     "frgn": 715000.0,
+     "orgn": -277000.0
+    },
     {
      "slot": "1",
      "frgn": 338000.0,
@@ -22,16 +27,21 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1419000.0,
-   "chg_pct": 6.13,
-   "slot": "1",
-   "foreign_qty": 65000.0,
-   "foreign_eok": 922.4,
-   "inst_qty": 0.0,
-   "inst_eok": 0.0,
-   "retail_qty": -65000.0,
-   "retail_eok": -922.4,
+   "price": 1423000.0,
+   "chg_pct": 6.43,
+   "slot": "2",
+   "foreign_qty": 214000.0,
+   "foreign_eok": 3045.2,
+   "inst_qty": -82000.0,
+   "inst_eok": -1166.9,
+   "retail_qty": -132000.0,
+   "retail_eok": -1878.4,
    "slots": [
+    {
+     "slot": "2",
+     "frgn": 214000.0,
+     "orgn": -82000.0
+    },
     {
      "slot": "1",
      "frgn": 65000.0,
@@ -45,20 +55,15 @@
   {
    "stock": "삼성전자",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +706억 / 개인 매도 -706억"
+   "text": "역할 전환 — 외국인 매수 +1,496억 / 개인 매도 -916억"
   },
   {
    "stock": "SK하이닉스",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +922억 / 개인 매도 -922억"
+   "text": "역할 전환 — 외국인 매수 +3,045억 / 개인 매도 -1,878억"
   }
  ],
  "log": [
-  {
-   "ts": "11-14 19:16",
-   "samsung": -58.5,
-   "hynix": -3859.3
-  },
   {
    "ts": "11-14 19:26",
    "samsung": -58.5,
@@ -2854,6 +2859,11 @@
    "ts": "12-04 09:44",
    "samsung": 706.4,
    "hynix": 922.4
+  },
+  {
+   "ts": "12-04 09:54",
+   "samsung": 1496.1,
+   "hynix": 3045.2
   }
  ]
 }
