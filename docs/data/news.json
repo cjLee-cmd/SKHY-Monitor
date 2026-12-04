@@ -1,18 +1,30 @@
 {
- "ts_kst": "12-05 07:59",
+ "ts_kst": "12-05 08:09",
  "n_items": 105,
  "by_source": {
   "kr": 75,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 15,
+  "C-BUYBACK": 1,
+  "P-ADR": 1,
   "C-CHINA": 3,
+  "M-CYCLE": 15,
   "F-ACTIVE": 7,
   "R-LEVERAGE": 13
  },
- "unassigned": 67,
- "alerts": [],
+ "unassigned": 65,
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "자사주+매입",
+   "src": "kr",
+   "title": "일본 키오시아 미국 상장 앞두고 자사주 2조2천억 엔어치 매입 나서, SK하이닉스도 주요 주주 - 비즈니스포스트",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  }
+ ],
  "items": [
   {
    "title": "SK하이닉스, 뉴욕주에 지으려던 ’59조원 낸드 공장' 계획 철회 - 조선일보",
@@ -22,22 +34,15 @@
    "agents": []
   },
   {
-   "title": "[리더십] ’33년 현장지기’ SK하이닉스 곽노정이 그리는 ’메모리 초격차’ By FinancialPost - Investing.com 한국어",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스, ‘선행 R&D’·빅테크 전담 조직 신설… 용인Fab 조직도 꾸린다 - 동아비즈니스리뷰",
-   "pub": "Thu, 03 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "SK하이닉스로 '14억' 날린 뒤 깨달았다…올해 63억 번 고수의 단타 비결 - 파이낸셜뉴스",
    "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK, 차세대 리더 112명 발탁…SK하이닉스 AI R&D센터 등 신설 - 머니투데이",
+   "pub": "Thu, 03 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -92,11 +97,27 @@
    "agents": []
   },
   {
+   "title": "김주선 SK하이닉스 사장, 주당 12만원에 스톡옵션 행사 - 한국경제",
+   "pub": "Thu, 03 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "삼성전자·SK하이닉스, 낸드 시장서 고부가 경쟁…제품 구성이 실적 가늠쇠 - 녹색경제신문",
    "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
+  },
+  {
+   "title": "일본 키오시아 미국 상장 앞두고 자사주 2조2천억 엔어치 매입 나서, SK하이닉스도 주요 주주 - 비즈니스포스트",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
   },
   {
    "title": "[속보]SK하이닉스, 5%대 상승하며 140만원대 회복…22일거래일 만 - 머니투데이",
@@ -106,18 +127,13 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스 2027년 정기 임원인사 명단 - 지디넷코리아",
-   "pub": "Thu, 03 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스, 美뉴욕주 '60조' 낸드 공장 백지화…트럼프 中 규제에 발목 - 머니투데이",
+   "title": "SK하이닉스, 뉴욕 공장 철회설에 \"확정된 바 없어\"…ADR 5%대 급락 - 연합인포맥스",
    "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": []
+   "agents": [
+    "P-ADR"
+   ]
   },
   {
    "title": "삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현 - 뉴스1",
@@ -155,6 +171,20 @@
    "agents": []
   },
   {
+   "title": "하이닉스 140만원 찍고, 삼성전자 21만원 ‘조준’…반도체 투자심리 훈풍 - 매일경제",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "[특징주] 美 메모리 반도체 훈풍에 삼성전자·SK하이닉스 동반 강세 - 아주경제",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "삼성, 로봇팀 꾸렸다...반도체 공장 무인화 - 전자신문",
    "pub": "Thu, 03 Dec 2026",
    "src": "kr",
@@ -176,15 +206,15 @@
    "agents": []
   },
   {
-   "title": "[특징주] 美 메모리 반도체 훈풍에 삼성전자·SK하이닉스 동반 강세 - 아주경제",
-   "pub": "Fri, 04 Dec 2026",
+   "title": "삼성전자 반도체 호실적 나비효과… 삼성생명·화재 밸류업 언제쯤 - IT조선",
+   "pub": "Wed, 02 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "삼성전자 반도체 호실적 나비효과… 삼성생명·화재 밸류업 언제쯤 - IT조선",
-   "pub": "Wed, 02 Dec 2026",
+   "title": "“삼성 반도체 핵심기술 유출 연루”…대륙아주 김대희 대표 구속 - 디지털데일리",
+   "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -209,22 +239,6 @@
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
-  },
-  {
-   "title": "머스크도 애타는 삼성전자 반도체…이재용 \"뭘 더 해줄 수 있나?\" - 주간조선",
-   "pub": "Thu, 26 Nov 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[세계의 지도자들] 리사 수의 AMD는 왜 삼성전자와 손잡았나…AI 반도체와 HBM4 - 강릉뉴스",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": [
-    "M-CYCLE"
-   ]
   },
   {
    "title": "中 메모리 반도체 창신, AI 칩 설계 진출, 美 규제에 국산화 가속 - 뉴스핌",
@@ -607,6 +621,15 @@
    ]
   },
   {
+   "title": "Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
    "pub": "Fri, 04 Dec 2026",
    "src": "en",
@@ -626,15 +649,6 @@
   },
   {
    "title": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
    "pub": "Fri, 04 Dec 2026",
    "src": "en",
    "q": "MU",
