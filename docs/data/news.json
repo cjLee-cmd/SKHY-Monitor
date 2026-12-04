@@ -1,29 +1,18 @@
 {
- "ts_kst": "12-05 07:18",
- "n_items": 104,
+ "ts_kst": "12-05 07:28",
+ "n_items": 105,
  "by_source": {
   "kr": 75,
-  "en": 29
+  "en": 30
  },
  "routed": {
-  "C-BUYBACK": 1,
   "C-CHINA": 3,
   "M-CYCLE": 14,
-  "F-ACTIVE": 7,
+  "F-ACTIVE": 6,
   "R-LEVERAGE": 13
  },
- "unassigned": 66,
- "alerts": [
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "일본 키오시아 미국 상장 앞두고 자사주 2조2천억 엔어치 매입 나서, SK하이닉스도 주요 주주 - 비즈니스포스트",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  }
- ],
+ "unassigned": 69,
+ "alerts": [],
  "items": [
   {
    "title": "SK하이닉스, 뉴욕주에 지으려던 ’59조원 낸드 공장' 계획 철회 - 조선일보",
@@ -117,20 +106,18 @@
    "agents": []
   },
   {
-   "title": "삼성전자·SK하이닉스, 낸드 시장서 고부가 경쟁…제품 구성이 실적 가늠쇠 - 녹색경제신문",
+   "title": "[속보]SK하이닉스, 5%대 상승하며 140만원대 회복…22일거래일 만 - 머니투데이",
    "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "일본 키오시아 미국 상장 앞두고 자사주 2조2천억 엔어치 매입 나서, SK하이닉스도 주요 주주 - 비즈니스포스트",
-   "pub": "Fri, 04 Dec 2026",
+   "title": "김주선 SK하이닉스 사장, 주당 12만원에 스톡옵션 행사 - 한국경제",
+   "pub": "Thu, 03 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
+   "agents": []
   },
   {
    "title": "삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현 - 뉴스1",
@@ -175,14 +162,14 @@
    "agents": []
   },
   {
-   "title": "“용인 어렵다”는 대통령 발언, 삼성 반도체는 호남으로? - 민중의소리",
-   "pub": "Thu, 03 Dec 2026",
+   "title": "골드만삭스 \"2028년 메모리반도체 업황 악화 우려는 과도\", AI 데이터센터 의존은 리스크 - 비즈니스포스트",
+   "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "[현장] IFA 내년 AI·반도체·로봇 전시 강화, \"삼성전자와 LG전자는 중국 추격 맞설 AI 생태계 경쟁력 보여줘야\" - 비즈니스포스트",
+   "title": "“용인 어렵다”는 대통령 발언, 삼성 반도체는 호남으로? - 민중의소리",
    "pub": "Thu, 03 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -375,13 +362,6 @@
    "agents": []
   },
   {
-   "title": "외국인 7000억 매수세 순식간에 증발…현물 던지고 선물은 '사자' - 뉴스1",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
    "title": "\"외국인 순매도 사상최대 전망\"…코스피 수급 불확실성 커진다 - 연합인포맥스",
    "pub": "Mon, 12 Oct 2026",
    "src": "kr",
@@ -389,6 +369,13 @@
    "agents": [
     "F-ACTIVE"
    ]
+  },
+  {
+   "title": "외국인 7000억 매수세 순식간에 증발…현물 던지고 선물은 '사자' - 뉴스1",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "증시 반등에 '탈출러시'? 개미 11조 팔아…외국인은 5조 순매수 - 연합뉴스",
@@ -423,13 +410,6 @@
    ]
   },
   {
-   "title": "[장중시황] 코스피, 외국인 매수에 2%대 상승…5640선 - 브릿지경제",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
    "title": "코스피, 4700선 회복... 외국인 순매도 전환에 0.29% 상승 그쳐 [마감시황] - 매일일보",
    "pub": "Thu, 26 Nov 2026",
    "src": "kr",
@@ -437,6 +417,13 @@
    "agents": [
     "F-ACTIVE"
    ]
+  },
+  {
+   "title": "[장중시황] 코스피, 외국인 매수에 2%대 상승…5640선 - 브릿지경제",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "코스피 장중 5000포인트 하회...반도체 불안감에 외국인 순매도 - 오피니언뉴스",
@@ -462,13 +449,11 @@
    "agents": []
   },
   {
-   "title": "코스피, 李 대통령 자본시장 간담회 효과 무색…‘외국인 순매도’에 하락 마감 - 더나은미래",
-   "pub": "Fri, 13 Nov 2026",
+   "title": "외국인 1조 샀다…코스피, 5300선 마감 - 전자신문",
+   "pub": "Wed, 02 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
+   "agents": []
   },
   {
    "title": "코스피, 외국인 매도에 장중 2.6% 하락…코스닥도 3%대 약세 - 뉴스핌",
@@ -618,6 +603,15 @@
    ]
   },
   {
+   "title": "Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
    "pub": "Fri, 04 Dec 2026",
    "src": "en",
@@ -637,15 +631,6 @@
   },
   {
    "title": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
    "pub": "Fri, 04 Dec 2026",
    "src": "en",
    "q": "MU",
