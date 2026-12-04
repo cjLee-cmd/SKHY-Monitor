@@ -1,18 +1,29 @@
 {
- "ts_kst": "12-05 07:07",
+ "ts_kst": "12-05 07:18",
  "n_items": 104,
  "by_source": {
   "kr": 75,
   "en": 29
  },
  "routed": {
+  "C-BUYBACK": 1,
   "C-CHINA": 3,
   "M-CYCLE": 14,
   "F-ACTIVE": 7,
   "R-LEVERAGE": 13
  },
- "unassigned": 67,
- "alerts": [],
+ "unassigned": 66,
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "자사주+매입",
+   "src": "kr",
+   "title": "일본 키오시아 미국 상장 앞두고 자사주 2조2천억 엔어치 매입 나서, SK하이닉스도 주요 주주 - 비즈니스포스트",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  }
+ ],
  "items": [
   {
    "title": "SK하이닉스, 뉴욕주에 지으려던 ’59조원 낸드 공장' 계획 철회 - 조선일보",
@@ -23,20 +34,6 @@
   },
   {
    "title": "SK하이닉스 주가가 오늘 급락한 이유는? - Investing.com 한국어",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[ET특징주] 오전까진 '불기둥', 오후되자 '털썩'…삼성전자·SK하이닉스 약세 전환 - 전자신문",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[특징주] 오픈AI 성장 둔화 우려에 삼성전자·SK하이닉스 하락 전환 - 뉴스핌",
    "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -92,7 +89,7 @@
    "agents": []
   },
   {
-   "title": "강진수 SK하이닉스 부사장과 기념 촬영하는 이재명 대통령 - 뉴시스",
+   "title": "삼성전자 '2000억불 수출의 탑'…SK하이닉스 강진수 금탑훈장 - 뉴스핌",
    "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -106,18 +103,34 @@
    "agents": []
   },
   {
-   "title": "삼성전자 '2000억불 수출의 탑'…SK하이닉스 강진수 금탑훈장 - 뉴스핌",
+   "title": "강진수 SK하이닉스 부사장과 기념 촬영하는 이재명 대통령 - 뉴시스",
    "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "[속보]SK하이닉스 5%↑, 140만원대 회복…삼성전자도 3%↑ - 문화일보",
+   "title": "[속보]삼성전자·SK하이닉스 6%대 동반 급락 마감 - 뉴시스",
    "pub": "Fri, 04 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 낸드 시장서 고부가 경쟁…제품 구성이 실적 가늠쇠 - 녹색경제신문",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "일본 키오시아 미국 상장 앞두고 자사주 2조2천억 엔어치 매입 나서, SK하이닉스도 주요 주주 - 비즈니스포스트",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
   },
   {
    "title": "삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현 - 뉴스1",
@@ -162,14 +175,14 @@
    "agents": []
   },
   {
-   "title": "골드만삭스 \"2028년 메모리반도체 업황 악화 우려는 과도\", AI 데이터센터 의존은 리스크 - 비즈니스포스트",
-   "pub": "Fri, 04 Dec 2026",
+   "title": "“용인 어렵다”는 대통령 발언, 삼성 반도체는 호남으로? - 민중의소리",
+   "pub": "Thu, 03 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "“용인 어렵다”는 대통령 발언, 삼성 반도체는 호남으로? - 민중의소리",
+   "title": "[현장] IFA 내년 AI·반도체·로봇 전시 강화, \"삼성전자와 LG전자는 중국 추격 맞설 AI 생태계 경쟁력 보여줘야\" - 비즈니스포스트",
    "pub": "Thu, 03 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -614,6 +627,15 @@
    ]
   },
   {
+   "title": "Top Research Reports for Micron, Palo Alto Networks & Danaher",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
    "pub": "Fri, 04 Dec 2026",
    "src": "en",
@@ -624,15 +646,6 @@
   },
   {
    "title": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
-   "pub": "Fri, 04 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron Looks Cheap. Here's What the Low P/E Misses.",
    "pub": "Fri, 04 Dec 2026",
    "src": "en",
    "q": "MU",
