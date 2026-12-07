@@ -1,17 +1,17 @@
 {
- "ts_kst": "12-07 12:19",
+ "ts_kst": "12-07 12:29",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 189500.0,
-   "chg_pct": 0.37,
+   "price": 188500.0,
+   "chg_pct": -0.16,
    "slot": "3",
    "foreign_qty": -950000.0,
-   "foreign_eok": -1800.2,
+   "foreign_eok": -1790.8,
    "inst_qty": 134000.0,
-   "inst_eok": 253.9,
+   "inst_eok": 252.6,
    "retail_qty": 816000.0,
-   "retail_eok": 1546.3,
+   "retail_eok": 1538.2,
    "slots": [
     {
      "slot": "3",
@@ -32,15 +32,15 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1256000.0,
-   "chg_pct": 0.24,
+   "price": 1246000.0,
+   "chg_pct": -0.56,
    "slot": "3",
    "foreign_qty": -246000.0,
-   "foreign_eok": -3089.8,
+   "foreign_eok": -3065.2,
    "inst_qty": 38000.0,
-   "inst_eok": 477.3,
+   "inst_eok": 473.5,
    "retail_qty": 208000.0,
-   "retail_eok": 2612.5,
+   "retail_eok": 2591.7,
    "slots": [
     {
      "slot": "3",
@@ -63,11 +63,6 @@
  "method": "KIS investor-trend-estimate / HHPTJ04160200 / MKSC_SHRN_ISCD",
  "triggers": [],
  "log": [
-  {
-   "ts": "11-17 11:05",
-   "samsung": -2998.0,
-   "hynix": -1021.0
-  },
   {
    "ts": "11-17 11:15",
    "samsung": -2983.9,
@@ -2869,6 +2864,11 @@
    "ts": "12-07 12:19",
    "samsung": -1800.2,
    "hynix": -3089.8
+  },
+  {
+   "ts": "12-07 12:29",
+   "samsung": -1790.8,
+   "hynix": -3065.2
   }
  ]
 }
