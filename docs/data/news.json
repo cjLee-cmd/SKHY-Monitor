@@ -1,19 +1,19 @@
 {
- "ts_kst": "12-08 21:11",
+ "ts_kst": "12-08 21:21",
  "n_items": 105,
  "by_source": {
   "kr": 75,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 19,
+  "M-CYCLE": 20,
   "C-CHINA": 6,
   "C-BUYBACK": 1,
-  "F-ACTIVE": 8,
+  "F-ACTIVE": 9,
   "R-LEVERAGE": 12,
   "M-RISK": 1
  },
- "unassigned": 61,
+ "unassigned": 59,
  "alerts": [],
  "items": [
   {
@@ -24,8 +24,8 @@
    "agents": []
   },
   {
-   "title": "마이크론 하향, '메모리 가격 정점론' vs 2027 공급 부족론… SK하이닉스·삼성전자는 이미 고점 대비 −57%·−48% - 네이버 프리미엄콘텐츠",
-   "pub": "Tue, 08 Dec 2026",
+   "title": "마이크론 6.8% 급락, 삼성전자·SK하이닉스가 더 걱정되는 이유 - YTN",
+   "pub": "Mon, 07 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": [
@@ -33,11 +33,13 @@
    ]
   },
   {
-   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
-   "pub": "Mon, 07 Dec 2026",
+   "title": "마이크론 하향, '메모리 가격 정점론' vs 2027 공급 부족론… SK하이닉스·삼성전자는 이미 고점 대비 −57%·−48% - 네이버 프리미엄콘텐츠",
+   "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": []
+   "agents": [
+    "M-CYCLE"
+   ]
   },
   {
    "title": "중국 CXMT HBM3E '수율 40%' 경제성 이미 확보, 삼성전자·SK하이닉스 독과점 수성 쉽지 않다 - 비즈니스포스트",
@@ -379,7 +381,34 @@
    ]
   },
   {
+   "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도 - 연합뉴스",
+   "pub": "Mon, 07 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "급락했던 코스피 반등 출발…외국인 1700억원대 순매도 - 강원도민일보",
+   "pub": "Mon, 07 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
    "title": "코스피, 비반도체 순환매 2% 반등…외국인 1조 순매도[시황종합] - 뉴스1",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "[클로징 벨] 외국인 1조 순매도에도 코스피 2% 반등…배터리, 철강 강세 - https://www.standingout.kr/",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
@@ -395,13 +424,11 @@
    "agents": []
   },
   {
-   "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도 - 연합뉴스",
-   "pub": "Mon, 07 Dec 2026",
+   "title": "[오후시황] 기관 순매수에 코스피 5300선 탈환...코스닥은 로봇·SW株 질주 - 한국경제",
+   "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
+   "agents": []
   },
   {
    "title": "코스피 마감, 금요일 −5% 다음 날 −0.34%로 버텼다… 외국인 5,863억 순매도와 삼성전자·하이닉스 종가 (12월 7일) - 네이버 프리미엄콘텐츠",
@@ -413,7 +440,14 @@
    ]
   },
   {
-   "title": "[오후시황] 기관 순매수에 코스피 5300선 탈환...코스닥은 로봇·SW株 질주 - 한국경제",
+   "title": "[마감시황] 외국인 매도에도 기관 매수세에 코스피 2% 반등…5300선 회복 - 신아일보",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 외국인 1조 매도에도 2% 반등…코스닥 3.15% 상승 - www.ebn.co.kr",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
@@ -427,39 +461,7 @@
    "agents": []
   },
   {
-   "title": "급락했던 코스피 반등 출발…외국인 1700억원대 순매도 - 강원도민일보",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
    "title": "[마감시황] AI 공포 이겨낸 코스피…외국인 1조 매도에도 2% 반등 - 뉴스핌",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "[마감시황] 외국인 매도에도 기관 매수세에 코스피 2% 반등…5300선 회복 - 신아일보",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "[개장시황] 코스피 0.7% 내린 5180선⋯외국인 1100억원대 순매도 - 브릿지경제",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "삼성전자·SK하이닉스에 6조 쏟아부었던 외국인, 다시 팔았다…그런데 코스피는 2% 급등 - 데일리25",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
@@ -475,11 +477,13 @@
    ]
   },
   {
-   "title": "코스피, 외국인 1조 매도에도 2% 반등…코스닥 3.15% 상승 - www.ebn.co.kr",
+   "title": "[개장시황] 코스피 0.7% 내린 5180선⋯외국인 1100억원대 순매도 - 브릿지경제",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": []
+   "agents": [
+    "F-ACTIVE"
+   ]
   },
   {
    "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
@@ -622,6 +626,15 @@
    ]
   },
   {
+   "title": "Micron Down 44%. Its Last Five Busts Went Deeper",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Prediction: This Is How Micron Technology Stock Will Do in 2027",
    "pub": "Tue, 08 Dec 2026",
    "src": "en",
@@ -643,15 +656,6 @@
    "src": "en",
    "q": "MU",
    "agents": []
-  },
-  {
-   "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
   }
  ],
  "guards": {
