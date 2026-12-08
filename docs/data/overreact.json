@@ -1,66 +1,66 @@
 {
- "ts_kst": "12-08 09:23",
- "score": 39.5,
+ "ts_kst": "12-08 09:33",
+ "score": 37.5,
  "verdict": "판단 유보",
  "components": {
   "A_통계극단성": 0,
   "B_체인동조성": 25,
   "C_펀더멘털배율": 0,
-  "D_역사되돌림": 14.5
+  "D_역사되돌림": 12.5
  },
  "targets": {
   "삼성전자": {
    "name": "삼성전자",
-   "cum": -3.81,
+   "cum": -3.12,
    "sd": 4.98,
-   "z": -0.54,
-   "n_episodes": 18,
+   "z": -0.44,
+   "n_episodes": 13,
    "forward": {
     "5": {
-     "mean": 2.98,
-     "median": 3.09,
-     "up_rate": 72
+     "mean": 2.02,
+     "median": 0.37,
+     "up_rate": 54
     },
     "20": {
-     "mean": 8.83,
-     "median": 6.65,
-     "up_rate": 72
+     "mean": 6.28,
+     "median": 0.9,
+     "up_rate": 54
     },
     "60": {
-     "mean": 30.04,
-     "median": 30.78,
-     "up_rate": 83
+     "mean": 23.85,
+     "median": 20.24,
+     "up_rate": 77
     }
    }
   },
   "SK하이닉스": {
    "name": "SK하이닉스",
-   "cum": -4.31,
+   "cum": -3.27,
    "sd": 5.92,
-   "z": -0.51,
-   "n_episodes": 11,
+   "z": -0.39,
+   "n_episodes": 7,
    "forward": {
     "5": {
-     "mean": 5.71,
-     "median": 6.56,
-     "up_rate": 73
+     "mean": 8.89,
+     "median": 6.71,
+     "up_rate": 86
     },
     "20": {
-     "mean": 16.01,
-     "median": 8.08,
-     "up_rate": 73
+     "mean": 24.53,
+     "median": 28.51,
+     "up_rate": 71
     },
     "60": {
-     "mean": 41.57,
-     "median": 33.89,
-     "up_rate": 73
+     "mean": 36.38,
+     "median": 33.57,
+     "up_rate": 86
     }
    }
   }
  },
  "chain": {
-  "삼성전자": -3.76,
-  "SK하이닉스": -4.31,
+  "삼성전자": -3.12,
+  "SK하이닉스": -3.35,
   "마이크론": -10.9,
   "TSMC": -9.37,
   "ASML": -2.53,
@@ -76,10 +76,10 @@
   "updated": "2026-07-28"
  },
  "detail": {
-  "z_min": -0.54,
-  "drop_avg": 4.06,
-  "fundamental_ratio": 0.53,
+  "z_min": -0.44,
+  "drop_avg": 3.2,
+  "fundamental_ratio": 0.41,
   "chain_negative": "5/5"
  },
- "caveat": "역사 표본 18개로 매우 작음. 확률이 아니라 재검토 신호로 해석할 것."
+ "caveat": "역사 표본 13개로 매우 작음. 확률이 아니라 재검토 신호로 해석할 것."
 }
