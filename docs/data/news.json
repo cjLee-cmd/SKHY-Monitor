@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-09 08:19",
+ "ts_kst": "12-09 08:30",
  "n_items": 107,
  "by_source": {
   "kr": 75,
@@ -7,39 +7,23 @@
   "dart": 3
  },
  "routed": {
-  "C-CHINA": 5,
-  "M-CYCLE": 14,
   "C-BUYBACK": 1,
+  "M-CYCLE": 12,
+  "C-CHINA": 4,
   "F-ACTIVE": 9,
   "R-LEVERAGE": 12,
   "M-RISK": 1
  },
- "unassigned": 67,
+ "unassigned": 69,
  "alerts": [
   {
    "level": "critical",
    "kw": "반대매매",
    "src": "kr",
-   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
+   "title": "개미들의 패닉셀 … 반대매매 속 4조 팔아치웠다 - 매일경제 마켓",
    "agents": [
     "R-LEVERAGE"
    ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "[금융 직썰] 빚투 한 달 새 8조 증발…반대매매 줄고 매수력도 뚝 - 직썰",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "high",
-   "kw": "목표가+하향",
-   "src": "kr",
-   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
-   "agents": []
   }
  ],
  "items": [
@@ -51,46 +35,25 @@
    "agents": []
   },
   {
-   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "대구서 반도체 배우고 SK하이닉스 취업…등록금 전액 지원 추진 - 뉴스1",
+   "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+] - 한국경제",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "중국 CXMT HBM3E '수율 40%' 경제성 이미 확보, 삼성전자·SK하이닉스 독과점 수성 쉽지 않다 - 비즈니스포스트",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-CHINA",
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "삼성전자·SK하이닉스·마이크론, CES 2027 총출동… “HBM 다음 격전지는 AI 서버 메모리“ - Chosunbiz",
+   "title": "네이버•SK하이닉스•SKT, 임원 절반이 기술인력⋯삼성전자, 기술•연구 임원 가장 많아 - 브릿지경제",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
+   "agents": []
   },
   {
-   "title": "마이크론 하향, '메모리 가격 정점론' vs 2027 공급 부족론… SK하이닉스·삼성전자는 이미 고점 대비 −57%·−48% - 네이버 프리미엄콘텐츠",
+   "title": "삼성전자에 연말 숏커버 기대…하이닉스와 다른 두 가지 - 연합인포맥스",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
+   "agents": []
   },
   {
    "title": "[연금] SK하이닉스 자사주 매입 12월 15일 종료예정... 75% 매입완료, 매일 8천8백억 사는 중 - 네이버 프리미엄콘텐츠",
@@ -109,7 +72,7 @@
    "agents": []
   },
   {
-   "title": "호남 반도체산업 이끌 투톱 나왔다…삼성·하이닉스 출신 임원 영입 - 머니투데이",
+   "title": "전남광주 ‘반도체 투톱’에 삼성전자·SK하이닉스 출신 임명 - 한겨레",
    "pub": "Mon, 07 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -156,6 +119,22 @@
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
+  },
+  {
+   "title": "상하이 시장 만난 오세훈, SK하이닉스 등 진출 기업 지원 요청(종합) - 뉴시스",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK하이닉스, 엔비디아 의존도 낮춘다…HBM 고객 다변화 속도 - 글로벌이코노믹",
+   "pub": "Sun, 06 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "M-CYCLE"
+   ]
   },
   {
    "title": "정부 부정 기류에… 삼성 평택 반도체 ‘전력난’ 우려 - 조선일보",
@@ -235,8 +214,8 @@
    "agents": []
   },
   {
-   "title": "삼성전자 21조 쓴다는데…\"호재다\" 개미들 술렁이는 이유 [분석+] - 한국경제",
-   "pub": "Mon, 07 Dec 2026",
+   "title": "삼성전자는 주주환원, 하이닉스는 가격 매력 - 한국경제",
+   "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -428,8 +407,8 @@
    ]
   },
   {
-   "title": "코스피, 비반도체 순환매 2% 반등…외국인 1조 순매도[시황종합] - 뉴스1",
-   "pub": "Tue, 08 Dec 2026",
+   "title": "급락했던 코스피 반등 출발…외국인 1700억원대 순매도 - 강원도민일보",
+   "pub": "Mon, 07 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -437,8 +416,8 @@
    ]
   },
   {
-   "title": "급락했던 코스피 반등 출발…외국인 1700억원대 순매도 - 강원도민일보",
-   "pub": "Mon, 07 Dec 2026",
+   "title": "코스피, 비반도체 순환매 2% 반등…외국인 1조 순매도[시황종합] - 뉴스1",
+   "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -551,15 +530,6 @@
    ]
   },
   {
-   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
-   "pub": "Thu, 15 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
    "title": "'5000피' 복귀 하루 만에 사이드카 폭락…'빚투' 개미 강제청산 비명 - 더팩트",
    "pub": "Wed, 25 Nov 2026",
    "src": "kr",
@@ -569,8 +539,8 @@
    ]
   },
   {
-   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
-   "pub": "Fri, 31 Jul 2026",
+   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
+   "pub": "Thu, 15 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -578,8 +548,8 @@
    ]
   },
   {
-   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
-   "pub": "Sat, 07 Nov 2026",
+   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
+   "pub": "Fri, 31 Jul 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -596,8 +566,8 @@
    ]
   },
   {
-   "title": "‘빚투’ 속출에도 삼전·닉스 신용잔고율 그대로 … ‘반대매매 vs 저가 매수’ 팽팽 - 뉴데일리 경제",
-   "pub": "Fri, 24 Jul 2026",
+   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
+   "pub": "Sat, 07 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -605,8 +575,8 @@
    ]
   },
   {
-   "title": "증시 급락에 식어가는 빚투 열기…신용잔고 1년來 최저 - edaily.co.kr",
-   "pub": "Mon, 30 Nov 2026",
+   "title": "‘빚투’ 속출에도 삼전·닉스 신용잔고율 그대로 … ‘반대매매 vs 저가 매수’ 팽팽 - 뉴데일리 경제",
+   "pub": "Fri, 24 Jul 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -623,8 +593,8 @@
    ]
   },
   {
-   "title": "[금융 직썰] 빚투 한 달 새 8조 증발…반대매매 줄고 매수력도 뚝 - 직썰",
-   "pub": "Tue, 17 Nov 2026",
+   "title": "증시 급락에 식어가는 빚투 열기…신용잔고 1년來 최저 - edaily.co.kr",
+   "pub": "Mon, 30 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -637,6 +607,15 @@
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": []
+  },
+  {
+   "title": "개미들의 패닉셀 … 반대매매 속 4조 팔아치웠다 - 매일경제 마켓",
+   "pub": "Tue, 14 Jul 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
   },
   {
    "title": "The next big trade may have nothing to do with AI",
@@ -662,18 +641,20 @@
    ]
   },
   {
-   "title": "Is Wall Street starting to lose faith in the memory chip trade?",
+   "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
    "pub": "Tue, 08 Dec 2026",
    "src": "en",
    "q": "MU",
    "agents": []
   },
   {
-   "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
+   "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
    "pub": "Tue, 08 Dec 2026",
    "src": "en",
    "q": "MU",
-   "agents": []
+   "agents": [
+    "M-CYCLE"
+   ]
   }
  ],
  "guards": {
