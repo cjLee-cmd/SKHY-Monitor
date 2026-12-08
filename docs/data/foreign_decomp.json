@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-08 11:19",
+ "ts_kst": "12-08 20:50",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,28 +17,32 @@
    },
    "brokers": {
     "sell": {
-     "total": 2384593.0,
-     "foreign": 917281.0,
-     "foreign_pct": 38.5,
+     "total": 5013165.0,
+     "foreign": 2649181.0,
+     "foreign_pct": 52.8,
      "houses": [
       {
-       "name": "JP모간",
-       "qty": 541194.0
+       "name": "모간서울",
+       "qty": 950502.0
       },
       {
-       "name": "모간서울",
-       "qty": 376087.0
+       "name": "JP모간",
+       "qty": 878580.0
+      },
+      {
+       "name": "골드만",
+       "qty": 820099.0
       }
      ]
     },
     "buy": {
-     "total": 2428357.0,
+     "total": 4868616.0,
      "foreign": 0.0,
      "foreign_pct": 0.0,
      "houses": []
     },
-    "net_foreign_qty": -917281.0,
-    "foreign_share_pct": 19.1
+    "net_foreign_qty": -2649181.0,
+    "foreign_share_pct": 26.8
    }
   },
   "hynix": {
@@ -57,24 +61,33 @@
    },
    "brokers": {
     "sell": {
-     "total": 544641.0,
-     "foreign": 109850.0,
-     "foreign_pct": 20.2,
+     "total": 1410874.0,
+     "foreign": 504910.0,
+     "foreign_pct": 35.8,
      "houses": [
       {
+       "name": "모간서울",
+       "qty": 316851.0
+      },
+      {
        "name": "맥쿼리",
-       "qty": 109850.0
+       "qty": 188059.0
       }
      ]
     },
     "buy": {
-     "total": 661762.0,
-     "foreign": 0.0,
-     "foreign_pct": 0.0,
-     "houses": []
+     "total": 1748348.0,
+     "foreign": 175558.0,
+     "foreign_pct": 10.0,
+     "houses": [
+      {
+       "name": "JP모간",
+       "qty": 175558.0
+      }
+     ]
     },
-    "net_foreign_qty": -109850.0,
-    "foreign_share_pct": 9.1
+    "net_foreign_qty": -329352.0,
+    "foreign_share_pct": 21.5
    }
   }
  },

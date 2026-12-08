@@ -1,12 +1,12 @@
 {
- "ts_kst": "12-08 20:39",
- "n_items": 104,
+ "ts_kst": "12-08 20:50",
+ "n_items": 103,
  "by_source": {
-  "kr": 75,
+  "kr": 74,
   "en": 29
  },
  "routed": {
-  "M-CYCLE": 21,
+  "M-CYCLE": 20,
   "C-CHINA": 6,
   "C-BUYBACK": 1,
   "F-ACTIVE": 8,
@@ -14,24 +14,7 @@
   "M-RISK": 1
  },
  "unassigned": 58,
- "alerts": [
-  {
-   "level": "high",
-   "kw": "목표가+하향",
-   "src": "kr",
-   "title": "“메모리값 곧 정점”...번스타인, 삼성전자 목표가 절반 하향 - 서울경제",
-   "agents": []
-  },
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "[연금] SK하이닉스 자사주 매입 12월 15일 종료예정... 75% 매입완료, 매일 8천8백억 사는 중 - 네이버 프리미엄콘텐츠",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  }
- ],
+ "alerts": [],
  "items": [
   {
    "title": "'미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체 - 한국경제",
@@ -41,15 +24,6 @@
    "agents": []
   },
   {
-   "title": "마이크론 6.8% 급락, 삼성전자·SK하이닉스가 더 걱정되는 이유 - YTN",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
    "title": "마이크론 하향, '메모리 가격 정점론' vs 2027 공급 부족론… SK하이닉스·삼성전자는 이미 고점 대비 −57%·−48% - 네이버 프리미엄콘텐츠",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
@@ -57,6 +31,13 @@
    "agents": [
     "M-CYCLE"
    ]
+  },
+  {
+   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
+   "pub": "Mon, 07 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
   },
   {
    "title": "중국 CXMT HBM3E '수율 40%' 경제성 이미 확보, 삼성전자·SK하이닉스 독과점 수성 쉽지 않다 - 비즈니스포스트",
@@ -104,6 +85,13 @@
    "agents": []
   },
   {
+   "title": "한기평, SK하이닉스 신용등급 전망 '긍정적' 상향…AI 호황에 실적 급증 - 마켓인",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "SK하이닉스, 협력사 수출 보증·납품대금 펀드 지원 확대 - IT조선",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
@@ -119,13 +107,6 @@
   },
   {
    "title": "[We Do Together] 좋은 기술이 세상에 나올 수 있도록… SK하이닉스가 협력사의 ‘자금 숨통’을 틔우는 법 - SK hynix",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "한기평, SK하이닉스 신용등급 전망 '긍정적' 상향…AI 호황에 실적 급증 - 마켓인",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -196,13 +177,6 @@
   },
   {
    "title": "'호남 반도체 지원 총괄'에 주은기 삼성전자 고문 임명 - 뉴시스",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
    "pub": "Mon, 07 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -669,6 +643,15 @@
   },
   {
    "title": "Micron Stock Is on Track to More Than Double for a 2nd Straight Year. History Says What Happened the Only Other Time.",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
    "pub": "Tue, 08 Dec 2026",
    "src": "en",
    "q": "MU",
