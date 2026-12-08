@@ -1,20 +1,28 @@
 {
- "ts_kst": "12-08 21:32",
- "n_items": 105,
+ "ts_kst": "12-08 21:42",
+ "n_items": 104,
  "by_source": {
-  "kr": 75,
+  "kr": 74,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 20,
-  "C-CHINA": 6,
+  "M-CYCLE": 16,
   "C-BUYBACK": 1,
+  "C-CHINA": 4,
   "F-ACTIVE": 8,
   "R-LEVERAGE": 12,
   "M-RISK": 1
  },
- "unassigned": 60,
- "alerts": [],
+ "unassigned": 63,
+ "alerts": [
+  {
+   "level": "high",
+   "kw": "목표가+하향",
+   "src": "kr",
+   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
+   "agents": []
+  }
+ ],
  "items": [
   {
    "title": "'미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체 - 한국경제",
@@ -24,13 +32,11 @@
    "agents": []
   },
   {
-   "title": "마이크론 6.8% 급락, 삼성전자·SK하이닉스가 더 걱정되는 이유 - YTN",
+   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
    "pub": "Mon, 07 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
+   "agents": []
   },
   {
    "title": "마이크론 하향, '메모리 가격 정점론' vs 2027 공급 부족론… SK하이닉스·삼성전자는 이미 고점 대비 −57%·−48% - 네이버 프리미엄콘텐츠",
@@ -42,33 +48,11 @@
    ]
   },
   {
-   "title": "중국 CXMT HBM3E '수율 40%' 경제성 이미 확보, 삼성전자·SK하이닉스 독과점 수성 쉽지 않다 - 비즈니스포스트",
+   "title": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담 - AI타임스",
    "pub": "Mon, 07 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": [
-    "C-CHINA",
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동 - 제민일보",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "CXMT, HBM3E 양산 추격⋯삼성전자•SK하이닉스, ‘HBM4E’ 초격차 시험대 - 브릿지경제",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-CHINA",
-    "M-CYCLE"
-   ]
+   "agents": []
   },
   {
    "title": "[연금] SK하이닉스 자사주 매입 12월 15일 종료예정... 75% 매입완료, 매일 8천8백억 사는 중 - 네이버 프리미엄콘텐츠",
@@ -80,14 +64,14 @@
    ]
   },
   {
-   "title": "SK하이닉스, 협력사 수출 보증·납품대금 펀드 지원 확대 - IT조선",
+   "title": "SK하이닉스, 협력사 '자금 숨통' 틔운다…저리 대출부터 납품대금 지원까지 - 파이낸셜뉴스",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "SK하이닉스, 협력사 '자금 숨통' 틔운다…저리 대출부터 납품대금 지원까지 - 파이낸셜뉴스",
+   "title": "SK하이닉스, 협력사 자금 숨통 틔운다…4대 금융 지원 가동 - 아주경제",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -108,8 +92,29 @@
    "agents": []
   },
   {
-   "title": "한기평, SK하이닉스 신용등급 전망 '긍정적' 상향…AI 호황에 실적 급증 - 마켓인",
+   "title": "호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가 - 동아일보",
+   "pub": "Mon, 07 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "“67만전자·470만닉스 간다더니”…6개월 만에 말 바꾼 노무라 - 이데일리",
+   "pub": "Mon, 07 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "개미들 기대 키우고 ‘찬물’…“67만전자·470만닉스” 외치던 노무라, 결국 말 바꿨다 - 서울경제",
    "pub": "Tue, 08 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "‘67만전자·470만닉스’ 목표 철회한 노무라…“59만전자·380만닉스 간다” - 매일경제 마켓",
+   "pub": "Mon, 07 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -122,14 +127,7 @@
    "agents": []
   },
   {
-   "title": "호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가 - 동아일보",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스, 中충칭공장 매각설 4개월 만에 부인…\"지분 매각 계획 없어\" - 뉴시스",
+   "title": "K메모리 주도권 승부수 … 삼전닉스, 호남에 '팹 4기 +α' 짓나 - 매일경제",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -192,6 +190,13 @@
    "agents": []
   },
   {
+   "title": "삼성전자는 주주환원, 하이닉스는 가격 매력 - 한국경제",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "\"10년 뒤 파운드리가 영업익 30% 담당\"…삼성전자 성장판 열 핵심 조건은 - 뉴시스",
    "pub": "Mon, 07 Dec 2026",
    "src": "kr",
@@ -222,20 +227,6 @@
   {
    "title": "삼성전자 “반도체 특별성과급 내년 4월 지급 준비”…노조는 가처분·임단협 주도권 격돌 - 대한경제",
    "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "화성시, 삼성전자·ASML과 반도체 발전전략 모색 - 서울경제TV",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[단독] 삼성 “반도체 공장 무인화”… 로봇팀 꾸렸다 - 전자신문",
-   "pub": "Thu, 26 Nov 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -493,6 +484,13 @@
    ]
   },
   {
+   "title": "[머니플로우] 하락장에 \"빚투 겁난다\" 신용 잔고 13개월만에 최저 - 연합뉴스",
+   "pub": "Fri, 27 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": []
+  },
+  {
    "title": "코스피 반등에 예탁금 89조원…신용잔고는 10거래일째 감소 - 더트래커",
    "pub": "Wed, 02 Dec 2026",
    "src": "kr",
@@ -500,13 +498,6 @@
    "agents": [
     "R-LEVERAGE"
    ]
-  },
-  {
-   "title": "하락장에 \"빚투 겁난다\" 신용 잔고 13개월만에 최저 - OhmyNews",
-   "pub": "Sat, 28 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": []
   },
   {
    "title": "증시 불확실성에 ‘빚투’ 감소…신용잔고 25조원 밑돌아 - 전남일보|진일보",
@@ -624,6 +615,24 @@
    ]
   },
   {
+   "title": "Micron Looks ‘Eerily’ Like Apple Before Its Stock Buybacks",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Nvidia Is Now 2026’s Worst Chip Stock While Micron Races Ahead. Nvidia’s Earnings Don’t Explain Its Fall",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Micron Down 44%. Its Last Five Busts Went Deeper",
    "pub": "Tue, 08 Dec 2026",
    "src": "en",
@@ -643,13 +652,6 @@
   },
   {
    "title": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "Sandisk Dropped 13% in a Month. Its CEO Says Big Buyers “Don’t Go to the Spot Market.” Time to Buy?",
    "pub": "Tue, 08 Dec 2026",
    "src": "en",
    "q": "MU",
