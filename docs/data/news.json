@@ -1,22 +1,37 @@
 {
- "ts_kst": "12-09 09:33",
- "n_items": 92,
+ "ts_kst": "12-09 09:44",
+ "n_items": 107,
  "by_source": {
-  "kr": 60,
+  "kr": 75,
   "en": 29,
   "dart": 3
  },
  "routed": {
-  "C-CHINA": 2,
-  "M-CYCLE": 9,
+  "C-CHINA": 6,
+  "M-CYCLE": 14,
   "P-ADR": 1,
   "C-BUYBACK": 1,
-  "F-ACTIVE": 8,
+  "F-ACTIVE": 7,
   "R-LEVERAGE": 12,
   "M-RISK": 1
  },
- "unassigned": 60,
- "alerts": [],
+ "unassigned": 68,
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "증설",
+   "src": "kr",
+   "title": "SK하이닉스 솔리다임 뉴욕 공장 철회… 59조 원 낸드 증설이 멈추면 메모리 값은 어떻게 되나 - 네이버 프리미엄콘텐츠",
+   "agents": []
+  },
+  {
+   "level": "info",
+   "kw": "증설",
+   "src": "kr",
+   "title": "\"반도체 성장 무한하지 않다\"...메모리 증설 전쟁, 문제는 '중국' [굿모닝경제] - YTN",
+   "agents": []
+  }
+ ],
  "items": [
   {
    "title": "[단독] 대구 대학서 반도체 배워 SK하이닉스로…대구시·SK 협업안 살펴보니 - 매일신문",
@@ -115,21 +130,21 @@
    "agents": []
   },
   {
+   "title": "SK하이닉스 솔리다임 뉴욕 공장 철회… 59조 원 낸드 증설이 멈추면 메모리 값은 어떻게 되나 - 네이버 프리미엄콘텐츠",
+   "pub": "Mon, 07 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "中 매체 \"SK하이닉스 美공장 계획 철회, 대중국 통제 부작용\" - 뉴시스",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "[단독] 이재용·최태원 내달 함께 광주행…메가프로젝트 속도 - 매일경제",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "한기평, SK하이닉스 신용등급 전망 '긍정적' 상향…AI 호황에 실적 급증 - 마켓인",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스 300만원 VS 160만원 반도체 전망 극과 극, 무엇을 믿어야 할까 - 연합인포맥스",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -171,13 +186,6 @@
    "agents": []
   },
   {
-   "title": "“메모리값 내년 정점”…번스타인, 삼성전자 목표가 절반 하향 - 서울경제",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "삼성전자 ’전삼노’, 반도체 성과급 전면 부정…“법적 대응 나설 것“ - 연합뉴스TV",
    "pub": "Sun, 06 Dec 2026",
    "src": "kr",
@@ -200,6 +208,13 @@
   },
   {
    "title": "삼성전자는 주주환원, 하이닉스는 가격 매력 - 한국경제",
+   "pub": "Tue, 08 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "“메모리값 내년 정점”…번스타인, 삼성전자 목표가 절반 하향 - 서울경제",
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -238,6 +253,128 @@
    "pub": "Tue, 08 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "중국 메모리반도체 삼성전자와 SK하이닉스의 HBM 추격 멀었다, \"일러도 2028년 양산\" - 비즈니스포스트",
+   "pub": "Thu, 26 Nov 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "\"중국이 제일 무서워요\"…잘나가던 K반도체에 켜진 경고등 [분석+] - 한국경제",
+   "pub": "Fri, 04 Dec 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "[반도체포커스] 中 창신메모리 HBM3E 수율 40%…이미 비축한 DUV 장비로 추격 속도 - 이코노미트리뷴",
+   "pub": "Thu, 03 Dec 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "C-CHINA",
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "머스크 \"중국 범용 메모리 반도체는 추격해도 HBM 진입 여전히 난제\" - 글로벌이코노믹",
+   "pub": "Tue, 13 Oct 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "中 메모리 반도체 창신, AI 칩 설계 진출, 美 규제에 국산화 가속 - 뉴스핌",
+   "pub": "Thu, 03 Dec 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "C-CHINA"
+   ]
+  },
+  {
+   "title": "부상하는 중국의 메모리반도체, 홍콩 금융시장과의 관계는? - KDI 경제교육정보센터",
+   "pub": "Wed, 11 Nov 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "중국 메모리 반도체의 추격…삼성·SK하이닉스에 커지는 경쟁 압박 - 인터내셔널포커스",
+   "pub": "Mon, 23 Nov 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "\"반도체 성장 무한하지 않다\"...메모리 증설 전쟁, 문제는 '중국' [굿모닝경제] - YTN",
+   "pub": "Thu, 09 Jul 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "결국 중국이 덤핑해서 메모리 반도체 주식들도 무너진다 (feat. 삼성전자, SK하이닉스, 마이크론) - 네이버 프리미엄콘텐츠",
+   "pub": "Sat, 27 Jun 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "중국의 메모리 반도체는 ‘삼전닉스’를 따라잡을까? - 시사IN",
+   "pub": "Thu, 20 Aug 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "\"중국 CXMT, 베이징에 메모리 반도체 공장 추가 건설 추진\" - 연합뉴스",
+   "pub": "Mon, 03 Aug 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "C-CHINA"
+   ]
+  },
+  {
+   "title": "믿었던 HBM 마저…중국이 다 쫓아왔다 [中반도체 공습] - 중앙일보",
+   "pub": "Tue, 15 Sep 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "중국 최대 반도체기업 CXMT, 메모리반도체 공장 추가 건설 추진⋯메모리 자립 '총력전' - 포커스온경제",
+   "pub": "Tue, 04 Aug 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "C-CHINA"
+   ]
+  },
+  {
+   "title": "한은 \"향후 3~5년 한중 첨단메모리 격차 확대…장기적으론 위협\" - 연합인포맥스",
+   "pub": "Thu, 03 Sep 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "韓 메모리 기술수준, 中과 동률…AI 반도체는 뒤집혀 - DongA Science",
+   "pub": "Fri, 23 Oct 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
    "agents": []
   },
   {
@@ -282,6 +419,13 @@
    "agents": [
     "F-ACTIVE"
    ]
+  },
+  {
+   "title": "[개장시황] 코스피, 외국인·기관 동반 매도에 5300선 하회 - 뉴스핌",
+   "pub": "Wed, 09 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "급락했던 코스피 반등 출발…외국인 1700억원대 순매도 - 강원도민일보",
@@ -335,15 +479,6 @@
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
-  },
-  {
-   "title": "\"외국인 순매도 사상최대 전망\"…코스피 수급 불확실성 커진다 - 연합인포맥스",
-   "pub": "Mon, 12 Oct 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
   },
   {
    "title": "코스피 0.34% 하락 마감…외국인 8522억원 순매도 - 전자신문",
@@ -530,119 +665,6 @@
    "agents": [
     "M-CYCLE"
    ]
-  },
-  {
-   "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "The Pullback Jim Cramer Wanted Before Micron Stock More Than Doubled",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron Price Target Cut to $1,000 by Stifel",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron Trades Near 10x Earnings. At Its Last Two Bottoms, Its P/E Was Lower. Here’s the Dec. 17 Test",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Veteran Analyst Drops Major Reality Check on AI Stocks",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "46% Upside for Applied Materials? New Street Thinks So, and Here’s How",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Wall Street Highlights 3 Chip Stocks Despite AI Fears",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML Stocks Rise 0.77% as Congress Targets Its China Servicing in the MATCH Act",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Memory Prices Could Fall in 2028, but These Two Chip Equipment Stocks Could Keep Growing",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML (ASML) Faces a Capacity Test as Chipmaking Demand Outruns Supply",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Dutch trade minister heads to Washington to lobby against U.S. bill targeting ASML",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML reports transactions under its current share buyback program",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Why Are Chip Equipment Stocks LRCX, AMAT, KLAC Rising Overnight?",
-   "pub": "Tue, 08 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
   }
  ],
  "guards": {
