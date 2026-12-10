@@ -1,18 +1,28 @@
 {
- "ts_kst": "12-10 11:38",
+ "ts_kst": "12-11 00:12",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 186500.0,
-   "chg_pct": 2.25,
-   "slot": "3",
-   "foreign_qty": 268000.0,
-   "foreign_eok": 499.8,
-   "inst_qty": 237000.0,
-   "inst_eok": 442.0,
-   "retail_qty": -505000.0,
-   "retail_eok": -941.8,
+   "price": 186700.0,
+   "chg_pct": 2.36,
+   "slot": "5",
+   "foreign_qty": 875000.0,
+   "foreign_eok": 1633.6,
+   "inst_qty": 330000.0,
+   "inst_eok": 616.1,
+   "retail_qty": -1205000.0,
+   "retail_eok": -2249.7,
    "slots": [
+    {
+     "slot": "5",
+     "frgn": 875000.0,
+     "orgn": 330000.0
+    },
+    {
+     "slot": "4",
+     "frgn": 481000.0,
+     "orgn": 286000.0
+    },
     {
      "slot": "3",
      "frgn": 268000.0,
@@ -32,16 +42,26 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1272000.0,
-   "chg_pct": 3.5,
-   "slot": "3",
-   "foreign_qty": 152000.0,
-   "foreign_eok": 1933.4,
-   "inst_qty": 9000.0,
-   "inst_eok": 114.5,
-   "retail_qty": -161000.0,
-   "retail_eok": -2047.9,
+   "price": 1253000.0,
+   "chg_pct": 1.95,
+   "slot": "5",
+   "foreign_qty": 165000.0,
+   "foreign_eok": 2067.4,
+   "inst_qty": -1000.0,
+   "inst_eok": -12.5,
+   "retail_qty": -164000.0,
+   "retail_eok": -2054.9,
    "slots": [
+    {
+     "slot": "5",
+     "frgn": 165000.0,
+     "orgn": -1000.0
+    },
+    {
+     "slot": "4",
+     "frgn": 165000.0,
+     "orgn": 5000.0
+    },
     {
      "slot": "3",
      "frgn": 152000.0,
@@ -65,20 +85,15 @@
   {
    "stock": "삼성전자",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +500억 / 개인 매도 -942억"
+   "text": "역할 전환 — 외국인 매수 +1,634억 / 개인 매도 -2,250억"
   },
   {
    "stock": "SK하이닉스",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +1,933억 / 개인 매도 -2,048억"
+   "text": "역할 전환 — 외국인 매수 +2,067억 / 개인 매도 -2,055억"
   }
  ],
  "log": [
-  {
-   "ts": "11-19 11:36",
-   "samsung": 3.8,
-   "hynix": -258.3
-  },
   {
    "ts": "11-19 11:46",
    "samsung": 3.8,
@@ -2913,6 +2928,11 @@
    "ts": "12-10 11:38",
    "samsung": 499.8,
    "hynix": 1933.4
+  },
+  {
+   "ts": "12-11 00:12",
+   "samsung": 1633.6,
+   "hynix": 2067.4
   }
  ]
 }
