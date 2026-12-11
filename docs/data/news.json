@@ -1,31 +1,90 @@
 {
- "ts_kst": "12-11 18:16",
- "n_items": 89,
+ "ts_kst": "12-11 18:26",
+ "n_items": 104,
  "by_source": {
-  "kr": 60,
+  "kr": 75,
   "en": 29
  },
  "routed": {
   "M-CYCLE": 17,
   "C-CHINA": 3,
   "F-ACTIVE": 10,
-  "M-RISK": 1
+  "M-RISK": 2,
+  "R-LEVERAGE": 13
  },
- "unassigned": 61,
+ "unassigned": 62,
  "alerts": [
   {
-   "level": "high",
-   "kw": "감산",
+   "level": "critical",
+   "kw": "반대매매",
    "src": "kr",
-   "title": "삼성전자 SK하이닉스 메모리 '감산 카드' 약해지나 : 중국발 메모리 공급과잉 대비 수익성 전략 고심 - 허프포스트코리아",
-   "agents": []
+   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
+   "agents": [
+    "R-LEVERAGE"
+   ]
   },
   {
-   "level": "info",
-   "kw": "증설",
+   "level": "critical",
+   "kw": "반대매매",
    "src": "kr",
-   "title": "\"반도체 성장 무한하지 않다\"...메모리 증설 전쟁, 문제는 '중국' [굿모닝경제] - YTN",
-   "agents": []
+   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "사이드카",
+   "src": "kr",
+   "title": "'5000피' 복귀 하루 만에 사이드카 폭락…'빚투' 개미 강제청산 비명 - 더팩트",
+   "agents": [
+    "M-RISK"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "[심층분석] 빚투 13.6조 줄어도 반도체에 6.9조…삼성전자·SK하이닉스 급락에 반대매매 우려 - 굿모닝경제",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "‘빚투’ 속출에도 삼전·닉스 신용잔고율 그대로 … ‘반대매매 vs 저가 매수’ 팽팽 - 뉴데일리 경제",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "개미들의 패닉셀 … 반대매매 속 4조 팔아치웠다 - 매일경제 마켓",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
+   "agents": [
+    "R-LEVERAGE"
+   ]
   }
  ],
  "items": [
@@ -46,27 +105,6 @@
   {
    "title": "SK하이닉스, 자기주식 처분 결정...주식매수선택권 행사로 최대 3만1,019주·약 27억7,000만 원 규모 - Investing.com 한국어",
    "pub": "Thu, 10 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "삼성 3900억 투자한 기술 빼돌려 SK하이닉스 납품 시도…반도체업계 '술렁' - 아이뉴스24",
-   "pub": "Fri, 11 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "삼성 반도체 기술 빼낸 로펌 대표, 中 진출까지 노렸다 - 뉴스핌",
-   "pub": "Fri, 11 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "\"하이닉스 납품 위해 가짜 명함도…\" 대형 로펌 대표 '구속기소' - 한국경제",
-   "pub": "Fri, 11 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -93,6 +131,27 @@
    "agents": [
     "M-CYCLE"
    ]
+  },
+  {
+   "title": "삼성 3900억 투자한 기술 빼돌려 SK하이닉스 납품 시도…반도체업계 '술렁' - 아이뉴스24",
+   "pub": "Fri, 11 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "삼성 반도체 기술 빼낸 로펌 대표, 中 진출까지 노렸다 - 뉴스핌",
+   "pub": "Fri, 11 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "삼성 반도체 기술 빼돌려 SK하이닉스 납품 시도…대륙아주 前대표 구속기소 - 아시아경제",
+   "pub": "Fri, 11 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
   },
   {
    "title": "SK하이닉스 주가, 오늘 왜 급등하나? - Investing.com 한국어",
@@ -202,21 +261,7 @@
    "agents": []
   },
   {
-   "title": "美 반도체 급락…프리마켓서 삼성전자 3%·SK하이닉스 5% 하락 - 부산파이낸셜뉴스",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "초고수들, 오전에 반도체 엇갈린 선택… 삼성전자 이틀째 사고, SK하이닉스 '팔자' 선회 - 한국경제",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[특징주] SK하이닉스 6%·삼성전자 4%대↑…美 반도체 훈풍에 강세 - 이투데이",
    "pub": "Thu, 10 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -239,6 +284,20 @@
   {
    "title": "이재용 삼성전자 'DX부문 반전' 앞세워 '반도체 너머' 본다, 19조 초대형 M&A가 노출한 거대 기업의 미래 지도 - 비즈니스포스트",
    "pub": "Wed, 09 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "美 반도체 급락…프리마켓서 삼성전자 3%·SK하이닉스 5% 하락 - 부산파이낸셜뉴스",
+   "pub": "Thu, 10 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "[특징주] SK하이닉스 6%·삼성전자 4%대↑…美 반도체 훈풍에 강세 - 이투데이",
+   "pub": "Thu, 10 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -383,13 +442,6 @@
    ]
   },
   {
-   "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합) - 연합뉴스",
-   "pub": "Fri, 11 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
    "title": "코스피 5.36% 급락해 5064.32 마감…외국인 6거래일째 순매도 - 포커스타임즈",
    "pub": "Fri, 11 Dec 2026",
    "src": "kr",
@@ -408,15 +460,6 @@
    ]
   },
   {
-   "title": "[위클리오늘] 코스피 5.36% 급락 5064···외국인 2조6909억 순매도 - 위클리오늘",
-   "pub": "Fri, 11 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
    "title": "[오전 시황] 코스피 4.56% 급락 5,100선…외국인 1조5250억원 순매도에 매도 사이드카 - 중기이코노미",
    "pub": "Fri, 11 Dec 2026",
    "src": "kr",
@@ -424,6 +467,22 @@
    "agents": [
     "F-ACTIVE",
     "M-RISK"
+   ]
+  },
+  {
+   "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합) - 연합뉴스",
+   "pub": "Fri, 11 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "[위클리오늘] 코스피 5.36% 급락 5064···외국인 2조6909억 순매도 - 위클리오늘",
+   "pub": "Fri, 11 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
    ]
   },
   {
@@ -450,27 +509,20 @@
    ]
   },
   {
-   "title": "코스피 ‘검은 금요일’…외국인 매도에 5%대 폭락 - 애드뉴스인천",
-   "pub": "Fri, 11 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "“오늘은 5400선 넘나 했는데, 역시나”…외국인 매도에 밀린 코스피 - 매일경제 마켓",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "코스피, AI 투자 우려·美 긴축 충격에 5.36% 급락…외국인 2.7조원 순매도 - 폴리뉴스 Polinews",
+   "title": "또다시 ‘검은 금요일’...코스피 5.36% 폭락, 외국인 약 2조7000억원 순매도 - 위키리크스한국",
    "pub": "Fri, 11 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
     "F-ACTIVE"
    ]
+  },
+  {
+   "title": "코스피 ‘검은 금요일’…외국인 매도에 5%대 폭락 - 애드뉴스인천",
+   "pub": "Fri, 11 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "코스피 장 마감 +1.71%, 외국인 순매도 4,634억으로 줄었다… 어제·오늘 아침에 건 조건 채점 (12월 10일) - 네이버 프리미엄콘텐츠",
@@ -488,6 +540,146 @@
    "q": "외국인 순매도 코스피",
    "agents": [
     "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "“오늘은 5400선 넘나 했는데, 역시나”…외국인 매도에 밀린 코스피 - 매일경제 마켓",
+   "pub": "Thu, 10 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
+   "pub": "Mon, 23 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "증시 불확실성에…'빚투' 신용잔고 11개월만에 25조 하회 - 연합뉴스",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "하락장에 \"빚투 겁난다\" 신용 잔고 13개월만에 최저 - OhmyNews",
+   "pub": "Sat, 28 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": []
+  },
+  {
+   "title": "증시 불확실성에 ‘빚투’ 감소…신용잔고 25조원 밑돌아 - 전남일보|진일보",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
+   "pub": "Fri, 31 Jul 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "'5000피' 복귀 하루 만에 사이드카 폭락…'빚투' 개미 강제청산 비명 - 더팩트",
+   "pub": "Wed, 25 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "M-RISK"
+   ]
+  },
+  {
+   "title": "[심층분석] 빚투 13.6조 줄어도 반도체에 6.9조…삼성전자·SK하이닉스 급락에 반대매매 우려 - 굿모닝경제",
+   "pub": "Wed, 18 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "‘빚투’ 속출에도 삼전·닉스 신용잔고율 그대로 … ‘반대매매 vs 저가 매수’ 팽팽 - 뉴데일리 경제",
+   "pub": "Fri, 24 Jul 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "코스피 회복에 다시 불붙은 ‘빚투’…신용잔고 32조원대 - 산경투데이",
+   "pub": "Mon, 24 Aug 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "개미들의 패닉셀 … 반대매매 속 4조 팔아치웠다 - 매일경제 마켓",
+   "pub": "Tue, 14 Jul 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "증시 불안에 ＇빚투＇도 식었다…신용잔고 25조원 아래로 - 한국경제TV",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
+   "pub": "Tue, 20 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "'빚투' 대폭 감소…신용융자 잔고 6개월 만에 30조원 하회 - 연합뉴스",
+   "pub": "Mon, 03 Aug 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
+   "pub": "Thu, 15 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
    ]
   },
   {
@@ -534,119 +726,6 @@
    "agents": [
     "M-CYCLE"
    ]
-  },
-  {
-   "title": "Micron Stocks Climb 4% as $35.16 Billion Buyback Authorization Becomes Usable",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "“Not Having Access to EUV” Holds China’s Memory Makers Back, Says Micron’s CEO. Micron Kept Its Share",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Samsung Electronics Stocks Rise 2.47% in Seoul on Micron's 11% Buyback Rally",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "ASML (ASML) Registers a Bigger Fall Than the Market: Important Facts to Note",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML vs. Dell Technologies: Which Tech Stock Is a Better Buy for 2027?",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Top Research Reports for ASML, AbbVie & Tencent",
-   "pub": "Wed, 09 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Melius: Micron Could Buy Back 15% of Its Value in a Year. The Ban Lifted Dec. 9",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Morgan Stanley’s Joe Moore: Customers Put Down “Multiple Billions of Dollars of Deposits” for 2031 Memory",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?",
-   "pub": "Thu, 10 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
-   "pub": "Fri, 11 Dec 2026",
-   "src": "en",
-   "q": "TSM",
-   "agents": []
   }
  ],
  "guards": {
