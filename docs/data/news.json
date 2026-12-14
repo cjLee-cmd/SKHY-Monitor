@@ -1,32 +1,25 @@
 {
- "ts_kst": "12-14 20:29",
+ "ts_kst": "12-14 20:40",
  "n_items": 105,
  "by_source": {
   "kr": 75,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 18,
+  "M-CYCLE": 17,
   "C-BUYBACK": 3,
   "F-ACTIVE": 9,
   "C-CHINA": 4,
   "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 59,
+ "unassigned": 60,
  "alerts": [
-  {
-   "level": "high",
-   "kw": "목표가+하향",
-   "src": "kr",
-   "title": "키움證 \"삼성전자, 범용 메모리 가격 하락 예상보다 빨라\"...목표가 27만원으로 하향 - 조선일보",
-   "agents": []
-  },
   {
    "level": "info",
    "kw": "자사주+매입",
    "src": "kr",
-   "title": "‘수급 버팀목’ SK하이닉스 자사주 매입 종료 임박 … 코스피, 하락장세 직면하나 - 뉴데일리 경제",
+   "title": "‘증시 버팀목’ SK하이닉스 자사주 매입도 막바지⋯10월엔 개미론 역부족 - 이투데이",
    "agents": [
     "C-BUYBACK"
    ]
@@ -124,15 +117,6 @@
    "agents": []
   },
   {
-   "title": "삼성·SK하이닉스 자사주 매입, 한국 1150억 달러 매도 막을까? - BeInCrypto",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
    "title": "SK하이닉스, 美독점 이온주입 장비 국산화 추진…협력사 中의존도가 변수 - 디일렉",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
@@ -141,6 +125,15 @@
   },
   {
    "title": "‘수급 버팀목’ SK하이닉스 자사주 매입 종료 임박 … 코스피, 하락장세 직면하나 - 뉴데일리 경제",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  },
+  {
+   "title": "‘증시 버팀목’ SK하이닉스 자사주 매입도 막바지⋯10월엔 개미론 역부족 - 이투데이",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -170,14 +163,14 @@
    "agents": []
   },
   {
-   "title": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토 - 연합뉴스TV",
+   "title": "[단독] 삼성전자, 리벨리온에 2억 달러 투자한다 - 서울경제",
    "pub": "Sun, 13 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "삼성전자 반도체 부문, 스마트 안경 사내 반입 제한…산업기밀 유출 우려 - 조선일보",
+   "title": "삼성전자 반도체 공장에 AI 안경 반입 금지 - 세계일보",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -640,6 +633,15 @@
    ]
   },
   {
+   "title": "US Equity Investors to Focus on Oracle, Micron Technology's Earnings, Secretary Lutnick's Testimony on Nvidia This Week",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Elon Musk Just Said ‘the Market Is Often Wrong’ About Memory Stocks. Micron Trades at 4 Times Expected Earnings, and a 60-Year-Old With 1,000 Shares Finds Out Thursday",
    "pub": "Mon, 14 Dec 2026",
    "src": "en",
@@ -663,15 +665,6 @@
    "src": "en",
    "q": "MU",
    "agents": []
-  },
-  {
-   "title": "BofA “Would Not Be Surprised” if Memory Spot Prices Fall 40-50%. Micron Bears Are Watching the Wrong Price",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
   }
  ],
  "guards": {
