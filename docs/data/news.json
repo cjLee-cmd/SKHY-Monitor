@@ -1,25 +1,32 @@
 {
- "ts_kst": "12-14 20:40",
+ "ts_kst": "12-14 20:50",
  "n_items": 105,
  "by_source": {
   "kr": 75,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 17,
-  "C-BUYBACK": 3,
+  "M-CYCLE": 16,
+  "C-BUYBACK": 2,
   "F-ACTIVE": 9,
   "C-CHINA": 4,
   "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 60,
+ "unassigned": 62,
  "alerts": [
+  {
+   "level": "high",
+   "kw": "목표가+하향",
+   "src": "kr",
+   "title": "삼성전자, 메모리 가격 하락 빨라진다…목표가 29만→27만원 하향 - 파이낸셜뉴스",
+   "agents": []
+  },
   {
    "level": "info",
    "kw": "자사주+매입",
    "src": "kr",
-   "title": "‘증시 버팀목’ SK하이닉스 자사주 매입도 막바지⋯10월엔 개미론 역부족 - 이투데이",
+   "title": "삼성·SK하이닉스 자사주 매입, 한국 1150억 달러 매도 막을까? - BeInCrypto",
    "agents": [
     "C-BUYBACK"
    ]
@@ -80,13 +87,6 @@
    "agents": []
   },
   {
-   "title": "[단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임 - 중앙일보",
-   "pub": "Sun, 13 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "외국인·기관 교차매매…삼전 0.2%↓, 하이닉스 2.2%↑(종합) - 매일경제 마켓",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
@@ -94,7 +94,28 @@
    "agents": []
   },
   {
+   "title": "'삼전닉스' 시총 절반 아래로‥G20 미중 회담 주목 - MBC 뉴스",
+   "pub": "Sun, 13 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "SK하이닉스, ‘우수 아시아태평양 반도체 기업상’ 2년 연속 수상 - IT조선",
+   "pub": "Sun, 13 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK하이닉스, GSA '우수 아태 반도체 기업상' 2년 연속 수상 - 뉴스핌",
+   "pub": "Sun, 13 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK하이닉스, GSA어워즈 아태 반도체 기업상 - 매일경제",
    "pub": "Sun, 13 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -110,36 +131,27 @@
    ]
   },
   {
-   "title": "'삼전닉스' 시총 절반 아래로‥G20 미중 회담 주목 - MBC 뉴스",
+   "title": "외국인·기관 교차매매…삼전 0.2%↓, 하이닉스 2.2% - SBS 뉴스",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "삼성·SK하이닉스 자사주 매입, 한국 1150억 달러 매도 막을까? - BeInCrypto",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  },
+  {
+   "title": "삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정 - 연합인포맥스",
    "pub": "Sun, 13 Dec 2026",
    "src": "kr",
-   "q": "SK하이닉스",
+   "q": "삼성전자 반도체",
    "agents": []
-  },
-  {
-   "title": "SK하이닉스, 美독점 이온주입 장비 국산화 추진…협력사 中의존도가 변수 - 디일렉",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "‘수급 버팀목’ SK하이닉스 자사주 매입 종료 임박 … 코스피, 하락장세 직면하나 - 뉴데일리 경제",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
-   "title": "‘증시 버팀목’ SK하이닉스 자사주 매입도 막바지⋯10월엔 개미론 역부족 - 이투데이",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
   },
   {
    "title": "삼성전자도 마냥 웃을 수만은 없다…뜻밖의 '적자 쇼크' [분석+] - 한국경제",
@@ -149,22 +161,8 @@
    "agents": []
   },
   {
-   "title": "[단독] 삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대 - 블로터",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "\"반도체 성과급 막자\" 임단협 앞두고 갈라진 삼성전자 노조 - 조선일보",
    "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[단독] 삼성전자, 리벨리온에 2억 달러 투자한다 - 서울경제",
-   "pub": "Sun, 13 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -184,13 +182,6 @@
    "agents": []
   },
   {
-   "title": "서울시립대·삼성전자, 반도체에 더 많은 정보 담을 길 찾았다 - 뉴스1",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "[특징주] 삼성전자 하락 마감에…반도체 소부장주 상승폭 축소(종합) - 연합뉴스",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
@@ -198,14 +189,35 @@
    "agents": []
   },
   {
-   "title": "키움證 \"삼성전자, 범용 메모리 가격 하락 예상보다 빨라\"...목표가 27만원으로 하향 - 조선일보",
+   "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁' - 한국경제",
    "pub": "Sun, 13 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁' - 한국경제",
+   "title": "[특징주] 삼성전자·SK하이닉스 동반 강세…美 반도체주 반등에 투심 회복 - 브릿지경제",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "서울시립대·삼성전자, 반도체에 더 많은 정보 담을 길 찾았다 - 뉴스1",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "[단독] 삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대 - Daum",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "삼성전자, 메모리 가격 하락 빨라진다…목표가 29만→27만원 하향 - 파이낸셜뉴스",
    "pub": "Sun, 13 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -219,13 +231,6 @@
    "agents": []
   },
   {
-   "title": "삼성전자, 반도체 쏠린 이익 구조 바꾼다..16일부터 글로벌 전략협의회 - 한국정경신문",
-   "pub": "Sun, 13 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "삼성전자, 내년 실적 반등 해법 모색…AI·로봇·반도체 전략 재점검 - 글로벌이코노믹",
    "pub": "Sun, 13 Dec 2026",
    "src": "kr",
@@ -233,14 +238,14 @@
    "agents": []
   },
   {
-   "title": "폴크스바겐도 자동차용 반도체 자체 설계 경쟁 참여, 삼성전자 파운드리 고객 기반 확대에 청신호 - 비즈니스포스트",
-   "pub": "Mon, 14 Dec 2026",
+   "title": "삼성전자, 반도체 쏠린 이익 구조 바꾼다..16일부터 글로벌 전략협의회 - 한국정경신문",
+   "pub": "Sun, 13 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "스티커 붙여도 안 된다…삼성전자 반도체에 내려진 '금지령' [지금이뉴스] - YTN",
+   "title": "삼성전자 반도체 부문, 스마트 안경 사내 반입 제한…산업기밀 유출 우려 - 조선일보",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -624,15 +629,6 @@
    ]
   },
   {
-   "title": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
    "title": "US Equity Investors to Focus on Oracle, Micron Technology's Earnings, Secretary Lutnick's Testimony on Nvidia This Week",
    "pub": "Mon, 14 Dec 2026",
    "src": "en",
@@ -665,6 +661,15 @@
    "src": "en",
    "q": "MU",
    "agents": []
+  },
+  {
+   "title": "BofA “Would Not Be Surprised” if Memory Spot Prices Fall 40-50%. Micron Bears Are Watching the Wrong Price",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
   }
  ],
  "guards": {
