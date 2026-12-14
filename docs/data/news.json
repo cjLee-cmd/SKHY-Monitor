@@ -1,35 +1,26 @@
 {
- "ts_kst": "12-14 21:00",
+ "ts_kst": "12-14 21:10",
  "n_items": 105,
  "by_source": {
   "kr": 75,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 15,
+  "M-CYCLE": 16,
   "C-BUYBACK": 2,
+  "F-ACTIVE": 9,
   "C-CHINA": 4,
-  "F-ACTIVE": 8,
   "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 64,
+ "unassigned": 62,
  "alerts": [
   {
    "level": "high",
-   "kw": "목표가+하향",
+   "kw": "적자",
    "src": "kr",
-   "title": "키움證 \"삼성전자, 범용 메모리 가격 하락 예상보다 빨라\"...목표가 27만원으로 하향 - 조선일보",
+   "title": "삼성전자 글로벌 전략회의 D-2…`역대 최대` 반도체 호황 속 ‘DX 적자’ 돌파구 찾을까 - 마이데일리",
    "agents": []
-  },
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "20조 자사주 매입 끝나는 SK하이닉스…절반은 다시 시장에? - 머니투데이",
-   "agents": [
-    "C-BUYBACK"
-   ]
   }
  ],
  "items": [
@@ -80,13 +71,6 @@
    "agents": []
   },
   {
-   "title": "美 AIDC 투자 축소 '움직임'···삼성전자·SK하이닉스, 하락 사이클 '경고음' - 서울파이낸스",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "코스피 5,163선 회복…삼성전자·SK하이닉스 강세에 반도체주 반격 - 제민일보",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
@@ -122,6 +106,15 @@
    "agents": []
   },
   {
+   "title": "[장중수급포착] SK하이닉스, 외국인/기관 동시 순매수… 주가 +4.46% - 뉴스핌",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
    "title": "SK하이닉스, 美독점 이온주입 장비 국산화 추진…협력사 中의존도가 변수 - 디일렉",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
@@ -152,8 +145,8 @@
    "agents": []
   },
   {
-   "title": "[단독] 삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대 - 블로터",
-   "pub": "Mon, 14 Dec 2026",
+   "title": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토 - 연합뉴스TV",
+   "pub": "Sun, 13 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -167,13 +160,6 @@
   },
   {
    "title": "삼성전자 반도체 공장에 AI 안경 반입 금지 - 세계일보",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자, 리벨리온에 3000억원 투자 검토 … 국내 AI 반도체 동맹 강화 - 뉴데일리 경제",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -201,6 +187,13 @@
    "agents": []
   },
   {
+   "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피 - 전자신문",
+   "pub": "Sun, 13 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "서울시립대·삼성전자, 반도체에 더 많은 정보 담을 길 찾았다 - 뉴스1",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
@@ -208,8 +201,22 @@
    "agents": []
   },
   {
-   "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피 - 전자신문",
+   "title": "삼성전자, 반도체 호황 넘어 완제품 반등 전략 짠다 - 스트레이트뉴스",
    "pub": "Sun, 13 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "삼성전자, 반도체 쏠린 이익 구조 바꾼다..16일부터 글로벌 전략협의회 - 한국정경신문",
+   "pub": "Sun, 13 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "삼성전자 글로벌 전략회의 D-2…`역대 최대` 반도체 호황 속 ‘DX 적자’ 돌파구 찾을까 - 마이데일리",
+   "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -222,7 +229,7 @@
    "agents": []
   },
   {
-   "title": "반도체 호황 넘어 ‘넥스트 삼성’…이재용, 미래 먹거리 챙긴다 - 아시아투데이",
+   "title": "[단독] 삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대 - 블로터",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -230,20 +237,6 @@
   },
   {
    "title": "스티커 붙여도 안 된다…삼성전자 반도체에 내려진 '금지령' [지금이뉴스] - YTN",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 반도체 부문, 스마트 안경 사내 반입 제한…산업기밀 유출 우려 - 조선일보",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 반도체 부문, 스마트안경 반입 한시적 전면 제한 - 메디컬투데이",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -627,6 +620,24 @@
    ]
   },
   {
+   "title": "3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Micron Q1 Earnings Preview: What To Expect From Upcoming Report",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "US Equity Investors to Focus on Oracle, Micron Technology's Earnings, Secretary Lutnick's Testimony on Nvidia This Week",
    "pub": "Mon, 14 Dec 2026",
    "src": "en",
@@ -646,22 +657,6 @@
   },
   {
    "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "MU, SNDK, SKHY In Focus: Memory Stocks Could Rally 40% Even As Chip Prices Cool, JPMorgan Reportedly Says – BofA Sees $2 Trillion Market",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "BofA “Would Not Be Surprised” if Memory Spot Prices Fall 40-50%. Micron Bears Are Watching the Wrong Price",
    "pub": "Mon, 14 Dec 2026",
    "src": "en",
    "q": "MU",
