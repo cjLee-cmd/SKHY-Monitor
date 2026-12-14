@@ -1,18 +1,38 @@
 {
- "ts_kst": "12-14 09:28",
+ "ts_kst": "12-14 19:38",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 177800.0,
-   "chg_pct": 1.08,
-   "slot": "1",
-   "foreign_qty": -642000.0,
-   "foreign_eok": -1141.5,
-   "inst_qty": 0.0,
-   "inst_eok": 0.0,
-   "retail_qty": 642000.0,
-   "retail_eok": 1141.5,
+   "price": 175200.0,
+   "chg_pct": -0.4,
+   "slot": "5",
+   "foreign_qty": -6167000.0,
+   "foreign_eok": -10804.6,
+   "inst_qty": 753000.0,
+   "inst_eok": 1319.3,
+   "retail_qty": 5414000.0,
+   "retail_eok": 9485.3,
    "slots": [
+    {
+     "slot": "5",
+     "frgn": -6167000.0,
+     "orgn": 753000.0
+    },
+    {
+     "slot": "4",
+     "frgn": -5728000.0,
+     "orgn": 610000.0
+    },
+    {
+     "slot": "3",
+     "frgn": -3459000.0,
+     "orgn": 396000.0
+    },
+    {
+     "slot": "2",
+     "frgn": -1843000.0,
+     "orgn": 244000.0
+    },
     {
      "slot": "1",
      "frgn": -642000.0,
@@ -22,16 +42,36 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1204000.0,
-   "chg_pct": 3.35,
-   "slot": "1",
-   "foreign_qty": 51000.0,
-   "foreign_eok": 614.0,
-   "inst_qty": 0.0,
-   "inst_eok": 0.0,
-   "retail_qty": -51000.0,
-   "retail_eok": -614.0,
+   "price": 1187000.0,
+   "chg_pct": 1.89,
+   "slot": "5",
+   "foreign_qty": 171000.0,
+   "foreign_eok": 2029.8,
+   "inst_qty": 13000.0,
+   "inst_eok": 154.3,
+   "retail_qty": -184000.0,
+   "retail_eok": -2184.1,
    "slots": [
+    {
+     "slot": "5",
+     "frgn": 171000.0,
+     "orgn": 13000.0
+    },
+    {
+     "slot": "4",
+     "frgn": 275000.0,
+     "orgn": 75000.0
+    },
+    {
+     "slot": "3",
+     "frgn": 219000.0,
+     "orgn": 52000.0
+    },
+    {
+     "slot": "2",
+     "frgn": 89000.0,
+     "orgn": 49000.0
+    },
     {
      "slot": "1",
      "frgn": 51000.0,
@@ -45,15 +85,10 @@
   {
    "stock": "SK하이닉스",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +614억 / 개인 매도 -614억"
+   "text": "역할 전환 — 외국인 매수 +2,030억 / 개인 매도 -2,184억"
   }
  ],
  "log": [
-  {
-   "ts": "11-21 08:51",
-   "samsung": -4424.8,
-   "hynix": -3223.0
-  },
   {
    "ts": "11-21 09:01",
    "samsung": -4424.8,
@@ -2886,6 +2921,11 @@
    "ts": "12-14 09:28",
    "samsung": -1141.5,
    "hynix": 614.0
+  },
+  {
+   "ts": "12-14 19:38",
+   "samsung": -10804.6,
+   "hynix": 2029.8
   }
  ]
 }
