@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-14 19:38",
+ "ts_kst": "12-14 19:49",
  "n_items": 105,
  "by_source": {
   "kr": 75,
@@ -7,14 +7,33 @@
  },
  "routed": {
   "M-CYCLE": 17,
-  "C-BUYBACK": 3,
+  "C-BUYBACK": 5,
   "F-ACTIVE": 8,
   "C-CHINA": 4,
   "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 61,
- "alerts": [],
+ "unassigned": 59,
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "자사주+매입",
+   "src": "kr",
+   "title": "‘증시 버팀목’ SK하이닉스 자사주 매입도 막바지⋯10월엔 개미론 역부족 - 이투데이",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  },
+  {
+   "level": "info",
+   "kw": "자사주+매입",
+   "src": "kr",
+   "title": "‘수급 버팀목’ SK하이닉스 자사주 매입 종료 임박 … 코스피, 하락장세 직면하나 - 뉴데일리 경제",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  }
+ ],
  "items": [
   {
    "title": "삼성전자 HBM 맹추격…SK하이닉스와 점유율 격차 1년새 33→9%p - 연합뉴스",
@@ -35,14 +54,14 @@
    ]
   },
   {
-   "title": "SK하이닉스 신용등급 AAA 오를까…신평 3사 중 2곳 '긍정적' - 머니투데이",
+   "title": "'큰손' SK하이닉스 떠나면..2년간 8.7조 회사채 누가 받아주나 - 마켓인",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "'큰손' SK하이닉스 떠나면..2년간 8.7조 회사채 누가 받아주나 - 마켓인",
+   "title": "SK하이닉스 신용등급 AAA 오를까…신평 3사 중 2곳 '긍정적' - 머니투데이",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -51,6 +70,13 @@
   {
    "title": "외국인·기관 교차매매…삼전 0.2%↓, 하이닉스 2.2%↑(종합) - 매일경제 마켓",
    "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "[단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임 - 중앙일보",
+   "pub": "Sun, 13 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -77,20 +103,6 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스, GSA '우수 아태 반도체 기업상' 2년 연속 수상 - 뉴스핌",
-   "pub": "Sun, 13 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스, GSA어워즈 아태 반도체 기업상 - 매일경제",
-   "pub": "Sun, 13 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "[장중수급포착] SK하이닉스, 외국인/기관 동시 순매수… 주가 +4.46% - 뉴스핌",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
@@ -98,20 +110,6 @@
    "agents": [
     "F-ACTIVE"
    ]
-  },
-  {
-   "title": "'삼전닉스' 시총 절반 아래로‥G20 미중 회담 주목 - MBC 뉴스",
-   "pub": "Sun, 13 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스, 美독점 이온주입 장비 국산화 추진…협력사 中의존도가 변수 - 디일렉",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
   },
   {
    "title": "삼성·SK하이닉스 자사주 매입, 한국 1150억 달러 매도 막을까? - BeInCrypto",
@@ -124,6 +122,31 @@
   },
   {
    "title": "20조 자사주 매입 끝나는 SK하이닉스…절반은 다시 시장에? - 머니투데이",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  },
+  {
+   "title": "‘증시 버팀목’ SK하이닉스 자사주 매입도 막바지⋯10월엔 개미론 역부족 - 이투데이",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 美독점 이온주입 장비 국산화 추진…협력사 中의존도가 변수 - 디일렉",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "‘수급 버팀목’ SK하이닉스 자사주 매입 종료 임박 … 코스피, 하락장세 직면하나 - 뉴데일리 경제",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -174,14 +197,14 @@
    "agents": []
   },
   {
-   "title": "[특징주] 삼성전자 하락 마감에…반도체 소부장주 상승폭 축소(종합) - 연합뉴스",
+   "title": "서울시립대·삼성전자, 반도체에 더 많은 정보 담을 길 찾았다 - 뉴스1",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "서울시립대·삼성전자, 반도체에 더 많은 정보 담을 길 찾았다 - 뉴스1",
+   "title": "[특징주] 삼성전자 하락 마감에…반도체 소부장주 상승폭 축소(종합) - 연합뉴스",
    "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -621,6 +644,15 @@
    ]
   },
   {
+   "title": "Elon Musk Just Said ‘the Market Is Often Wrong’ About Memory Stocks. Micron Trades at 4 Times Expected Earnings, and a 60-Year-Old With 1,000 Shares Finds Out Thursday",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
    "pub": "Mon, 14 Dec 2026",
    "src": "en",
@@ -639,15 +671,6 @@
   {
    "title": "Micron Stock Is Down 28% Since June. Should You Buy the Dip?",
    "pub": "Mon, 14 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
-   "pub": "Sun, 13 Dec 2026",
    "src": "en",
    "q": "MU",
    "agents": [
