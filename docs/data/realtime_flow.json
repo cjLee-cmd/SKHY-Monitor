@@ -1,80 +1,70 @@
 {
- "ts_kst": "12-15 19:10",
+ "ts_kst": "12-16 13:17",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 172300.0,
-   "chg_pct": -1.82,
-   "slot": "5",
-   "foreign_qty": -3635000.0,
-   "foreign_eok": -6263.1,
-   "inst_qty": 284000.0,
-   "inst_eok": 489.3,
-   "retail_qty": 3351000.0,
-   "retail_eok": 5773.8,
+   "price": 173400.0,
+   "chg_pct": 0.99,
+   "slot": "4",
+   "foreign_qty": -2145000.0,
+   "foreign_eok": -3719.4,
+   "inst_qty": 275000.0,
+   "inst_eok": 476.9,
+   "retail_qty": 1870000.0,
+   "retail_eok": 3242.6,
    "slots": [
     {
-     "slot": "5",
-     "frgn": -3635000.0,
-     "orgn": 284000.0
-    },
-    {
      "slot": "4",
-     "frgn": -2447000.0,
-     "orgn": 372000.0
+     "frgn": -2145000.0,
+     "orgn": 275000.0
     },
     {
      "slot": "3",
-     "frgn": -1381000.0,
-     "orgn": 426000.0
+     "frgn": -1372000.0,
+     "orgn": -155000.0
     },
     {
      "slot": "2",
-     "frgn": -1034000.0,
-     "orgn": 309000.0
+     "frgn": -1156000.0,
+     "orgn": -86000.0
     },
     {
      "slot": "1",
-     "frgn": -932000.0,
+     "frgn": -893000.0,
      "orgn": 0.0
     }
    ]
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1152000.0,
-   "chg_pct": -3.27,
-   "slot": "5",
-   "foreign_qty": -674000.0,
-   "foreign_eok": -7764.5,
-   "inst_qty": -63000.0,
-   "inst_eok": -725.8,
-   "retail_qty": 737000.0,
-   "retail_eok": 8490.2,
+   "price": 1186000.0,
+   "chg_pct": 2.68,
+   "slot": "4",
+   "foreign_qty": -116000.0,
+   "foreign_eok": -1375.8,
+   "inst_qty": -26000.0,
+   "inst_eok": -308.4,
+   "retail_qty": 142000.0,
+   "retail_eok": 1684.1,
    "slots": [
     {
-     "slot": "5",
-     "frgn": -674000.0,
-     "orgn": -63000.0
-    },
-    {
      "slot": "4",
-     "frgn": -613000.0,
-     "orgn": -11000.0
+     "frgn": -116000.0,
+     "orgn": -26000.0
     },
     {
      "slot": "3",
-     "frgn": -400000.0,
-     "orgn": 74000.0
+     "frgn": -121000.0,
+     "orgn": -10000.0
     },
     {
      "slot": "2",
-     "frgn": -200000.0,
-     "orgn": 37000.0
+     "frgn": -99000.0,
+     "orgn": -9000.0
     },
     {
      "slot": "1",
-     "frgn": -107000.0,
+     "frgn": -55000.0,
      "orgn": 0.0
     }
    ]
@@ -83,11 +73,6 @@
  "method": "KIS investor-trend-estimate / HHPTJ04160200 / MKSC_SHRN_ISCD",
  "triggers": [],
  "log": [
-  {
-   "ts": "11-21 23:25",
-   "samsung": -4424.8,
-   "hynix": -3223.0
-  },
   {
    "ts": "11-21 23:35",
    "samsung": -4424.8,
@@ -2920,6 +2905,11 @@
    "ts": "12-15 19:10",
    "samsung": -6263.1,
    "hynix": -7764.5
+  },
+  {
+   "ts": "12-16 13:17",
+   "samsung": -3719.4,
+   "hynix": -1375.8
   }
  ]
 }

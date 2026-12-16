@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-15 19:10",
+ "ts_kst": "12-16 13:17",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,41 +17,33 @@
    },
    "brokers": {
     "sell": {
-     "total": 9597728.0,
-     "foreign": 7712004.0,
-     "foreign_pct": 80.4,
+     "total": 5482341.0,
+     "foreign": 2511654.0,
+     "foreign_pct": 45.8,
      "houses": [
       {
-       "name": "JP모간",
-       "qty": 2843711.0
+       "name": "모간서울",
+       "qty": 1299844.0
       },
       {
        "name": "메릴린치",
-       "qty": 1804516.0
-      },
-      {
-       "name": "UBS",
-       "qty": 1739336.0
-      },
-      {
-       "name": "맥쿼리",
-       "qty": 1324441.0
+       "qty": 1211810.0
       }
      ]
     },
     "buy": {
-     "total": 9104228.0,
-     "foreign": 2201007.0,
-     "foreign_pct": 24.2,
+     "total": 5418529.0,
+     "foreign": 788565.0,
+     "foreign_pct": 14.6,
      "houses": [
       {
        "name": "JP모간",
-       "qty": 2201007.0
+       "qty": 788565.0
       }
      ]
     },
-    "net_foreign_qty": -5510997.0,
-    "foreign_share_pct": 53.0
+    "net_foreign_qty": -1723089.0,
+    "foreign_share_pct": 30.3
    }
   },
   "hynix": {
@@ -70,28 +62,33 @@
    },
    "brokers": {
     "sell": {
-     "total": 1372905.0,
-     "foreign": 698946.0,
-     "foreign_pct": 50.9,
+     "total": 968073.0,
+     "foreign": 179406.0,
+     "foreign_pct": 18.5,
      "houses": [
       {
-       "name": "UBS",
-       "qty": 414938.0
-      },
-      {
        "name": "JP모간",
-       "qty": 284008.0
+       "qty": 179406.0
       }
      ]
     },
     "buy": {
-     "total": 1910844.0,
-     "foreign": 0.0,
-     "foreign_pct": 0.0,
-     "houses": []
+     "total": 1351944.0,
+     "foreign": 212473.0,
+     "foreign_pct": 15.7,
+     "houses": [
+      {
+       "name": "모간서울",
+       "qty": 108800.0
+      },
+      {
+       "name": "JP모간",
+       "qty": 103673.0
+      }
+     ]
     },
-    "net_foreign_qty": -698946.0,
-    "foreign_share_pct": 21.3
+    "net_foreign_qty": 33067.0,
+    "foreign_share_pct": 16.9
    }
   }
  },
