@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-17 01:39",
+ "ts_kst": "12-17 01:49",
  "n_items": 103,
  "by_source": {
   "kr": 73,
@@ -13,17 +13,7 @@
   "R-LEVERAGE": 14
  },
  "unassigned": 64,
- "alerts": [
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "SK하이닉스 '20조 자사주 매입' 마무리 수순…관심은 증안펀드로 - 연합인포맥스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  }
- ],
+ "alerts": [],
  "items": [
   {
    "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+] - 한국경제",
@@ -392,11 +382,45 @@
    "agents": []
   },
   {
+   "title": "코스피 1조 넘는 외국인 순매도+수급구조 불안에 급락 - 베이비타임즈",
+   "pub": "Tue, 15 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
    "title": "'외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+] - 한국경제",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
+  },
+  {
+   "title": "[오전시황] 코스피 5,000선 회복, 상한가 7종목...외국인 9거래일째 순매도 - 중기이코노미",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 5000선 또 붕괴…외국인 9일째 ‘팔자’ - 전남일보|진일보",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 외국인 순매도 속 1%대 상승 마감 - 아시아경제",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
   },
   {
    "title": "코스피 5000선 다시 붕괴…외국인 9거래일째 순매도 - 애드뉴스인천",
@@ -415,31 +439,6 @@
    "agents": []
   },
   {
-   "title": "외국인 매도 14조→7조원대로 줄었다…코스피 진짜 바닥 찍었나 - 데일리25",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "코스피, 외국인 순매도 속 1%대 상승 마감 - 아시아경제",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "코스피 1조 넘는 외국인 순매도+수급구조 불안에 급락 - 베이비타임즈",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
    "title": "코스피, 외국인 2.8조 순매도에 2.36% 급락…5,000선 턱걸이 - 데일리굿뉴스",
    "pub": "Tue, 15 Dec 2026",
    "src": "kr",
@@ -449,20 +448,11 @@
    ]
   },
   {
-   "title": "코스피 5000선 방어…외국인 8700억 '팔자' vs 기타법인 9300억 '사자' - 이투데이",
+   "title": "코스피보단 코스닥, 대형주보단 중소형주?…증시 판도 바뀌나 - 매일경제 마켓",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
-  },
-  {
-   "title": "코스피 ‘5천피’ 간신히 사수… 외국인 2.8조 순매도(종합) - 천지일보",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
   },
   {
    "title": "'빚투' 신용잔고 25조 원 밑으로…반대매매는 하루 새 3배 이상 - 매일경제TV",
@@ -605,6 +595,15 @@
    "agents": []
   },
   {
+   "title": "Why Micron Stock Popped Again Today",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Micron Commits $90 Million to Accelerate Lake Hazel Road Extension and Orchard Street Realignment Projects in Boise",
    "pub": "Wed, 16 Dec 2026",
    "src": "en",
@@ -642,15 +641,6 @@
   },
   {
    "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
    "pub": "Wed, 16 Dec 2026",
    "src": "en",
    "q": "MU",
