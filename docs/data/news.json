@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-17 01:49",
+ "ts_kst": "12-17 02:00",
  "n_items": 103,
  "by_source": {
   "kr": 73,
@@ -7,13 +7,23 @@
  },
  "routed": {
   "C-BUYBACK": 2,
-  "M-CYCLE": 15,
+  "M-CYCLE": 14,
   "C-CHINA": 2,
   "F-ACTIVE": 7,
   "R-LEVERAGE": 14
  },
- "unassigned": 64,
- "alerts": [],
+ "unassigned": 65,
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "수주",
+   "src": "kr",
+   "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대 - 한국경제",
+   "agents": [
+    "M-CYCLE"
+   ]
+  }
+ ],
  "items": [
   {
    "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+] - 한국경제",
@@ -62,7 +72,7 @@
    "agents": []
   },
   {
-   "title": "“SK하이닉스, 日 미야기현에 반도체 후공정 공장 건설 추진” - 동아일보",
+   "title": "“SK하이닉스, 日 미야기현에 반도체 후공정 공장 건설 추진” - 동아비즈니스리뷰",
    "pub": "Tue, 15 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -176,6 +186,22 @@
    "agents": []
   },
   {
+   "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대 - 한국경제",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "삼성전자, 美 텍사스 투자 1330억달러로 확대…공장 3곳 추가 - 파이낸셜뉴스",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "삼성전자 글로벌 전략회의…완제품 부진 돌파구 찾을까 - 매일경제 마켓",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
@@ -206,20 +232,6 @@
   {
    "title": "삼성전자 반도체 공장, AI 안경 반입 일시적 제한... 보안 강화 - 세계일보",
    "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 반도체 부문, 스마트글래스 반입 제한…보안 강화 - 연합뉴스",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 내년 임단협 '험로' … 쪼개진 노조, 반도체 성과급 두고 소송전 예고 - 뉴데일리 경제",
-   "pub": "Tue, 15 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -382,45 +394,11 @@
    "agents": []
   },
   {
-   "title": "코스피 1조 넘는 외국인 순매도+수급구조 불안에 급락 - 베이비타임즈",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
    "title": "'외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+] - 한국경제",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
-  },
-  {
-   "title": "[오전시황] 코스피 5,000선 회복, 상한가 7종목...외국인 9거래일째 순매도 - 중기이코노미",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "코스피 5000선 또 붕괴…외국인 9일째 ‘팔자’ - 전남일보|진일보",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "코스피, 외국인 순매도 속 1%대 상승 마감 - 아시아경제",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
   },
   {
    "title": "코스피 5000선 다시 붕괴…외국인 9거래일째 순매도 - 애드뉴스인천",
@@ -439,6 +417,31 @@
    "agents": []
   },
   {
+   "title": "외국인 매도 14조→7조원대로 줄었다…코스피 진짜 바닥 찍었나 - 데일리25",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 외국인 순매도 속 1%대 상승 마감 - 아시아경제",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 1조 넘는 외국인 순매도+수급구조 불안에 급락 - 베이비타임즈",
+   "pub": "Tue, 15 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
    "title": "코스피, 외국인 2.8조 순매도에 2.36% 급락…5,000선 턱걸이 - 데일리굿뉴스",
    "pub": "Tue, 15 Dec 2026",
    "src": "kr",
@@ -448,7 +451,16 @@
    ]
   },
   {
-   "title": "코스피보단 코스닥, 대형주보단 중소형주?…증시 판도 바뀌나 - 매일경제 마켓",
+   "title": "코스피 ‘5천피’ 간신히 사수… 외국인 2.8조 순매도(종합) - 천지일보",
+   "pub": "Tue, 15 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 5000선 방어…외국인 8700억 '팔자' vs 기타법인 9300억 '사자' - 이투데이",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
@@ -588,7 +600,21 @@
    "agents": []
   },
   {
+   "title": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": []
+  },
+  {
    "title": "Checking the pulse of semiconductor ETF performances",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": []
+  },
+  {
+   "title": "Why Sandisk Stock Popped Again Today",
    "pub": "Wed, 16 Dec 2026",
    "src": "en",
    "q": "MU",
@@ -623,24 +649,6 @@
   },
   {
    "title": "Memory Buyers “Can’t Pay Whatever They Want” Anymore, per Sarah Hunt. Micron’s Pricing May Have a Ceiling",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
    "pub": "Wed, 16 Dec 2026",
    "src": "en",
    "q": "MU",
