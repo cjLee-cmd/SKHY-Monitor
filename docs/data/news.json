@@ -1,25 +1,25 @@
 {
- "ts_kst": "12-17 19:41",
+ "ts_kst": "12-17 19:51",
  "n_items": 104,
  "by_source": {
   "kr": 74,
   "en": 30
  },
  "routed": {
-  "C-BUYBACK": 2,
-  "M-CYCLE": 14,
+  "C-BUYBACK": 3,
+  "M-CYCLE": 15,
   "C-CHINA": 2,
   "F-ACTIVE": 11,
   "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 62,
+ "unassigned": 60,
  "alerts": [
   {
    "level": "info",
    "kw": "자사주+매입",
    "src": "kr",
-   "title": "SK하이닉스, 총 60조 규모 자사주 매입 완료…당분간 매수 공백 - 이데일리",
+   "title": "SK하이닉스, 20조 자사주 샀다…2차 매입 종료 - 연합인포맥스",
    "agents": [
     "C-BUYBACK"
    ]
@@ -87,11 +87,13 @@
    ]
   },
   {
-   "title": "SK하이닉스 안현 사장·이강욱 부사장, 81억 스톡옵션 행사…차익 실현 대신 주식 보유, 책임 경영 의지 - 뉴시스",
+   "title": "SK하이닉스, 20조 자사주 샀다…2차 매입 종료 - 연합인포맥스",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": []
+   "agents": [
+    "C-BUYBACK"
+   ]
   },
   {
    "title": "AI 서비스마다 최적 HBM 메모리 다르다…SK하이닉스, 성능 검증 플랫폼 공개 - 동아일보",
@@ -231,8 +233,8 @@
    "agents": []
   },
   {
-   "title": "삼성전자도 TSMC도…美 텍사스로 몰리는 반도체 기업들 - 아이뉴스24",
-   "pub": "Wed, 16 Dec 2026",
+   "title": "삼성전자 텍사스 반도체 투자 181조원 확대 - 세이프머니",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -356,15 +358,6 @@
    "agents": []
   },
   {
-   "title": "코스피, 외국인 순매도 전환에도 1.6%대 강세…기관 7000억 매수 - 이투데이",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
    "title": "외국인 8거래일간 10조 순매도…코스피 떠받칠 매수 주체는 - 뉴스투데이",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
@@ -374,67 +367,8 @@
    ]
   },
   {
-   "title": "“코스피 5000선 가까스로 지켰다”…외국인 2.8조원 순매도 - 디지털데일리",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "외국인 220조원 팔아도 올랐다···달라진 코스피 수급 지도 - 뉴스웨이",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "코스피, 美 기술주 약세에 하락 출발…외국인 3200억원 순매도 - www.ebn.co.kr",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "코스피, 외국인 순매도 뚫고 1%대 반등…코스닥은 3.71% 상승 - 더나은미래",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "외국인 팔자에도…코스피, 기관 사자에 5000선 ‘턱걸이’ [시황] - 데일리안",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "[장중시황] 코스피, 외국인 9200억 순매도…12거래일 만에 장중 5000선 붕괴 - 아주경제",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "코스피, 외국인 2.8조 순매도에 2.36% 급락…5,000선 턱걸이 - 데일리굿뉴스",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "코스피, 외국인 4300억 순매도에 5100선 내줘…삼성전자·SK하이닉스 동반 약세 - 이투데이",
-   "pub": "Tue, 15 Dec 2026",
+   "title": "코스피, 외국인 순매도 전환에도 1.6%대 강세…기관 7000억 매수 - 이투데이",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -451,8 +385,8 @@
    ]
   },
   {
-   "title": "코스피, 기관 '사자'에 5150선 탈환...외국인 열흘째 순매도 - 증권일보",
-   "pub": "Thu, 17 Dec 2026",
+   "title": "코스피, 외국인 순매도 뚫고 1%대 반등…코스닥은 3.71% 상승 - 더나은미래",
+   "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -460,11 +394,61 @@
    ]
   },
   {
-   "title": "메리츠證 \"코스피 급락은 글로벌 반도체주 재평가 여파\" - KB Think",
+   "title": "11조 폭탄 던진 외국인, '이 종목'은 조용히 쓸어 담았다 [분석+] - 한국경제",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
+  },
+  {
+   "title": "[증시분석] 코스피 반등에도 외국인은 왜 팔까…5,000선 회복의 조건 - 강릉뉴스",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "외국인 9일 연속 11.5조 순매도… \"저가매수 서두르지 마라\"-메리츠 - 머니투데이",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피, 외국인 순매도에도 5000선 지켜내…코스닥은 하락 [마감시황] - 에너지경제신문",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 1조 넘는 외국인 순매도+수급구조 불안에 급락 - 베이비타임즈",
+   "pub": "Tue, 15 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "외국인, 9거래일 연속 코스피 '팔자'…EWY 분배금 지나면 매도세 잦아들까 - 연합인포맥스",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 2.26% 오른 5153.66 마감… 외국인은 10거래일째 순매도 - 한국면세뉴스",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
   },
   {
    "title": "코스피 2%대 급등…반도체·보험주 강세에 5,150선 돌파 - 산경투데이",
@@ -474,8 +458,26 @@
    "agents": []
   },
   {
-   "title": "외국인 9일 연속 11.5조 순매도… \"저가매수 서두르지 마라\"-메리츠 - 머니투데이",
-   "pub": "Wed, 16 Dec 2026",
+   "title": "코스피, 기관 '사자'에 5150선 탈환...외국인 열흘째 순매도 - 증권일보",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "“코스피 5000선 가까스로 지켰다”…외국인 2.8조원 순매도 - 디지털데일리",
+   "pub": "Tue, 15 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피, 외국인 순매도 속 1%대 상승 마감 - 아시아경제",
+   "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -528,6 +530,24 @@
    ]
   },
   {
+   "title": "증시 불확실성에 ‘빚투’ 감소…신용잔고 25조원 밑돌아 - 전남일보|진일보",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "'빚투' 신용잔고 11개월 만에 25조원 하회 - SBS Biz",
+   "pub": "Tue, 01 Dec 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
    "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
    "pub": "Sat, 07 Nov 2026",
    "src": "kr",
@@ -546,8 +566,8 @@
    ]
   },
   {
-   "title": "증시 불확실성에 ‘빚투’ 감소…신용잔고 25조원 밑돌아 - 전남일보|진일보",
-   "pub": "Mon, 30 Nov 2026",
+   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
+   "pub": "Tue, 20 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -564,30 +584,21 @@
    ]
   },
   {
-   "title": "'5000피' 복귀 하루 만에 사이드카 폭락…'빚투' 개미 강제청산 비명 - 더팩트",
-   "pub": "Wed, 25 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "M-RISK"
-   ]
-  },
-  {
-   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
-   "pub": "Tue, 20 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
    "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
    "pub": "Fri, 31 Jul 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
     "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "'5000피' 복귀 하루 만에 사이드카 폭락…'빚투' 개미 강제청산 비명 - 더팩트",
+   "pub": "Wed, 25 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "M-RISK"
    ]
   },
   {
@@ -600,23 +611,39 @@
    ]
   },
   {
-   "title": "'빚투' 신용잔고 11개월 만에 25조원 하회 - SBS Biz",
-   "pub": "Tue, 01 Dec 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "“한 달 새 4조원 넘게 빠졌다”…증시 급반등 뒤 드러난 개미들의 변화 - 데일리25",
-   "pub": "Mon, 30 Nov 2026",
+   "title": "증시 급락에 강제처분 주식 300억원대로 급증…전장 5배 넘어 - 연합뉴스",
+   "pub": "Tue, 10 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": []
   },
   {
    "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Focus",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": []
+  },
+  {
+   "title": "US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",
    "pub": "Thu, 17 Dec 2026",
    "src": "en",
    "q": "MU",
@@ -641,29 +668,6 @@
    "agents": [
     "M-CYCLE"
    ]
-  },
-  {
-   "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "Micron (MU) Stock Could Trade At A Discount On Cash Flow",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "MU, SNDK And SKHY Eye December Gains — JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into 2027",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
   }
  ],
  "guards": {
