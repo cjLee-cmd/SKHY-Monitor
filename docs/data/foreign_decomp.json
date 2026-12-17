@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-17 08:56",
+ "ts_kst": "12-17 09:06",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,19 +17,41 @@
    },
    "brokers": {
     "sell": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 1054670.0,
+     "foreign": 820454.0,
+     "foreign_pct": 77.8,
+     "houses": [
+      {
+       "name": "JP모간",
+       "qty": 395776.0
+      },
+      {
+       "name": "골드만",
+       "qty": 228911.0
+      },
+      {
+       "name": "모간서울",
+       "qty": 195767.0
+      }
+     ]
     },
     "buy": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 872614.0,
+     "foreign": 363280.0,
+     "foreign_pct": 41.6,
+     "houses": [
+      {
+       "name": "JP모간",
+       "qty": 220210.0
+      },
+      {
+       "name": "메릴린치",
+       "qty": 143070.0
+      }
+     ]
     },
-    "net_foreign_qty": 0.0,
-    "foreign_share_pct": 0
+    "net_foreign_qty": -457174.0,
+    "foreign_share_pct": 61.4
    }
   },
   "hynix": {
@@ -48,19 +70,45 @@
    },
    "brokers": {
     "sell": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 148780.0,
+     "foreign": 91021.0,
+     "foreign_pct": 61.2,
+     "houses": [
+      {
+       "name": "JP모간",
+       "qty": 58915.0
+      },
+      {
+       "name": "씨티그룹",
+       "qty": 32106.0
+      }
+     ]
     },
     "buy": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 121919.0,
+     "foreign": 107566.0,
+     "foreign_pct": 88.2,
+     "houses": [
+      {
+       "name": "JP모간",
+       "qty": 46603.0
+      },
+      {
+       "name": "UBS",
+       "qty": 27412.0
+      },
+      {
+       "name": "씨티그룹",
+       "qty": 17335.0
+      },
+      {
+       "name": "맥쿼리",
+       "qty": 16216.0
+      }
+     ]
     },
-    "net_foreign_qty": 0.0,
-    "foreign_share_pct": 0
+    "net_foreign_qty": 16545.0,
+    "foreign_share_pct": 73.4
    }
   }
  },
