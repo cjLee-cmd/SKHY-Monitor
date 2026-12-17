@@ -1,19 +1,44 @@
 {
- "ts_kst": "12-17 09:47",
- "n_items": 89,
+ "ts_kst": "12-17 12:01",
+ "n_items": 75,
  "by_source": {
-  "kr": 59,
+  "kr": 45,
   "en": 30
  },
  "routed": {
-  "C-BUYBACK": 1,
-  "F-ACTIVE": 8,
+  "F-ACTIVE": 9,
   "R-LEVERAGE": 14,
-  "M-CYCLE": 8
+  "M-CYCLE": 10
  },
- "unassigned": 58,
- "alerts": [],
+ "unassigned": 42,
+ "alerts": [
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  }
+ ],
  "items": [
+  {
+   "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류 - 디일렉",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
   {
    "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+] - 한국경제",
    "pub": "Wed, 16 Dec 2026",
@@ -22,51 +47,7 @@
    "agents": []
   },
   {
-   "title": "“10조 더 사나”…하이닉스 자사주 매입 끝 아니다 - 이데일리",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
-   "title": "코스피 폭락 버텼는데…'단 하루 남았다' 개미들 긴장한 까닭 [분석+] - 한국경제",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "“외국인 삼전·닉스 이달 6조 팔았다”…20조 버팀목 사라지는 증시, 앞날은 - 매일경제 마켓",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "특징주, 삼성생명-S7(삼성전자/SK하이닉스 등) 테마 상승세에 5.03% ↑ - 매일경제 마켓",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "\"2028년 감익 우려까지 선반영\"…내년 삼성전자·SK하이닉스 재평가 기대하는 이유 - 뉴시스",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[특징주] 삼성전자·SK하이닉스 동반 강세…美 반도체주 급등 영향 - 브릿지경제",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[특징주] 삼전·닉스, 美반도체 급반등에 장 초반 2∼3%대 강세 - 연합뉴스",
+   "title": "초고수들, 반도체 두고 엇갈린 선택…삼성전자 이틀 연속 사고, SK하이닉스 팔아 - 한국경제",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -94,6 +75,27 @@
    "agents": []
   },
   {
+   "title": "특징주, 삼성생명-S7(삼성전자/SK하이닉스 등) 테마 상승세에 5.03% ↑ - 매일경제 마켓",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "외국인, 이틀간 '삼전닉스' 2.5조 던졌지만…반도체 ETF는 샀다 - 연합뉴스",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "\"2028년 감익 우려까지 선반영\"…내년 삼성전자·SK하이닉스 재평가 기대하는 이유 - 뉴시스",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "[연금] 삼성전자, SK하이닉스 44조 배당... KODEX 삼성전자SK하이닉스채권혼합50 ETF 분배금 52만원이 들어왔다. - 네이버 프리미엄콘텐츠",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
@@ -108,115 +110,31 @@
    "agents": []
   },
   {
-   "title": "기업들 역대급 실적이라는데…삼전·SK하이닉스 빼봤더니 - 머니투데이",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "3분기 기업 영업이익률 18.2%…삼성전자·SK하이닉스 빼면 '뚝' - 뉴스웍스",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\" - 지디넷코리아",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "695조 '반도체' 매출 절반 휩쓴 '메모리'..삼전닉스 존재감 더 커졌다 - 머니투데이",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "반도체 훈풍에 프리마켓부터 들썩…SK하이닉스 5%·삼성전자 4% 급등 - 국제뉴스",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "‘180조 텍사스 베팅’ 셈법은…베이스다이 품는 삼성 - 에너지경제신문",
+   "title": "[특징주] 삼성전자·SK하이닉스 동반 강세…美 반도체주 급등 영향 - 브릿지경제",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
-   "q": "삼성전자 반도체",
+   "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "\"반도체 공급과잉 걱정 마라\"…삼성전자 53만원 간다는데 - 이데일리",
+   "title": "삼성전자·SK하이닉스, AI 우려 딛고 동반 1%대 반등[핫스탁](종합) - 뉴시스",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
-   "q": "삼성전자 반도체",
+   "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "삼성전자, 반도체 훈풍에 평택 P5 투자 속도…국내 소부장 수혜 폭은 - Daum",
-   "pub": "Tue, 15 Dec 2026",
+   "title": "코스피 3%대 급등 출발…삼전·하이닉스 장 초반 5%대 강세 - 제민일보",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
-   "q": "삼성전자 반도체",
+   "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "삼성전자 내년 임단협 '험로' … 쪼개진 노조, 반도체 성과급 두고 소송전 예고 - 뉴데일리 경제",
-   "pub": "Tue, 15 Dec 2026",
+   "title": "삼성전자·SK하이닉스 시총 비중 7개월 만에 최저 - 경북매일",
+   "pub": "Sat, 12 Dec 2026",
    "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 반도체 공장, AI 안경 반입 일시적 제한... 보안 강화 - 세계일보",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 반도체 부문, 스마트 안경 사내 반입 제한…산업기밀 유출 우려 - 조선일보",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 반도체 사업장에 'AI 안경' 반입 금지…DX는 조건부 허용 - 데일리안",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[모덱서스 M&A] 삼성의 반도체 빅딜…텐스토렌트·엘리얀·아비세나 주목 - 딜사이트",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자, 반도체 호황 속 DX 임원 전원 연봉 동결 - https://www.ppss.kr/",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "서울시립대·삼성전자, 반도체에 더 많은 정보 담을 길 찾았다 - 뉴스1",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자도 TSMC도…美 텍사스로 몰리는 반도체 기업들 - 아이뉴스24",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
+   "q": "SK하이닉스",
    "agents": []
   },
   {
@@ -261,11 +179,13 @@
    "agents": []
   },
   {
-   "title": "코스피, 외국인 9400억원 매도에도 반등…5030선 회복 - 미디어펜",
-   "pub": "Wed, 16 Dec 2026",
+   "title": "코스피, 외국인 1조원 가까운 순매도에도 저가매수세에 5130선 회복…코스닥 3%대 급등 [투자360] - 헤럴드경제",
+   "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": []
+   "agents": [
+    "F-ACTIVE"
+   ]
   },
   {
    "title": "“코스피 5000선 가까스로 지켰다”…외국인 2.8조원 순매도 - 디지털데일리",
@@ -277,15 +197,8 @@
    ]
   },
   {
-   "title": "외국인 또 2.8조 던졌다...코스피, 5000선 간신히 턱걸이 - 비즈워치",
-   "pub": "Tue, 15 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "외국인 9일 연속 11.5조 순매도… \"저가매수 서두르지 마라\"-메리츠 - 머니투데이",
-   "pub": "Wed, 16 Dec 2026",
+   "title": "외국인 9일째 순매도…\"더 팔 수 있다\" 전망 나온 이유 [분석+] - 한국경제",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -302,11 +215,13 @@
    ]
   },
   {
-   "title": "외국인, 9거래일 연속 코스피 '팔자'…EWY 분배금 지나면 매도세 잦아들까 - 연합인포맥스",
+   "title": "외국인 9일 연속 11.5조 순매도… \"저가매수 서두르지 마라\"-메리츠 - 머니투데이",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": []
+   "agents": [
+    "F-ACTIVE"
+   ]
   },
   {
    "title": "코스피, 외국인 순매도 뚫고 1%대 반등…코스닥은 3.71% 상승 - 더나은미래",
@@ -318,40 +233,36 @@
    ]
   },
   {
-   "title": "코스피 장마감 채점: 종가 5,040, 외국인 -0.9조 원… 아침에 정한 두 칸, 두 칸 다 켜짐 - 네이버 프리미엄콘텐츠",
+   "title": "외국인, 9거래일 연속 코스피 '팔자'…EWY 분배금 지나면 매도세 잦아들까 - 연합인포맥스",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
   },
   {
-   "title": "코스피, 낙폭 만회하며 5000선 회복...외국인은 9일째 ‘팔자’ - 조선일보",
-   "pub": "Wed, 16 Dec 2026",
+   "title": "코스피, 美 반도체 훈풍에 5,100선 회복…외국인 10거래일째 매도 - 산경투데이",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
   },
   {
-   "title": "코스피 1조 넘는 외국인 순매도+수급구조 불안에 급락 - 베이비타임즈",
-   "pub": "Tue, 15 Dec 2026",
+   "title": "외국인 11조원 매도에 흔들린 코스피…“반등 열쇠는 美 반도체지수” - 센머니",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
+   "agents": []
+  },
+  {
+   "title": "메리츠證 \"코스피 급락은 글로벌 반도체주 재평가 여파\" - KB Think",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "'빚투' 신용잔고 25조 원 밑으로…반대매매는 하루 새 3배 이상 - 매일경제TV",
    "pub": "Mon, 14 Dec 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
-   "pub": "Mon, 30 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -368,7 +279,7 @@
    ]
   },
   {
-   "title": "증시 불확실성에…'빚투' 신용잔고 11개월만에 25조 하회 - 연합뉴스",
+   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
    "pub": "Mon, 30 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
@@ -386,17 +297,8 @@
    ]
   },
   {
-   "title": "증시 불확실성에 ‘빚투’ 감소…신용잔고 25조원 밑돌아 - 전남일보|진일보",
+   "title": "증시 불확실성에…'빚투' 신용잔고 11개월만에 25조 하회 - 연합뉴스",
    "pub": "Mon, 30 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "'빚투' 신용잔고 11개월 만에 25조원 하회 - SBS Biz",
-   "pub": "Tue, 01 Dec 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -413,8 +315,8 @@
    ]
   },
   {
-   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
-   "pub": "Tue, 20 Oct 2026",
+   "title": "증시 불확실성에 ‘빚투’ 감소…신용잔고 25조원 밑돌아 - 전남일보|진일보",
+   "pub": "Mon, 30 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -431,8 +333,35 @@
    ]
   },
   {
+   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
+   "pub": "Tue, 20 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
+   "pub": "Thu, 15 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
    "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
    "pub": "Fri, 31 Jul 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "'빚투' 신용잔고 11개월 만에 25조원 하회 - SBS Biz",
+   "pub": "Tue, 01 Dec 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -456,8 +385,8 @@
    ]
   },
   {
-   "title": "[심층분석] 빚투 13.6조 줄어도 반도체에 6.9조…삼성전자·SK하이닉스 급락에 반대매매 우려 - 굿모닝경제",
-   "pub": "Wed, 18 Nov 2026",
+   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
+   "pub": "Thu, 15 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -465,16 +394,25 @@
    ]
   },
   {
-   "title": "‘빚투’ 속출에도 삼전·닉스 신용잔고율 그대로 … ‘반대매매 vs 저가 매수’ 팽팽 - 뉴데일리 경제",
-   "pub": "Fri, 24 Jul 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
+   "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "MU",
    "agents": [
-    "R-LEVERAGE"
+    "M-CYCLE"
    ]
   },
   {
-   "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+   "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
    "pub": "Thu, 17 Dec 2026",
    "src": "en",
    "q": "MU",
@@ -544,17 +482,10 @@
    ]
   },
   {
-   "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-   "pub": "Wed, 16 Dec 2026",
+   "title": "Nvidia's secret weapon, ASML, is suddenly in trouble",
+   "pub": "Thu, 17 Dec 2026",
    "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "en",
-   "q": "MU",
+   "q": "ASML",
    "agents": []
   },
   {
@@ -607,13 +538,6 @@
    "agents": []
   },
   {
-   "title": "ASML reports transactions under its current share buyback program",
-   "pub": "Mon, 14 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
    "title": "SK Hynix Yields “a 39% FCF Yield” on 2027 Estimates, Sandisk 35%, Micron 23%. Micron Isn’t the Cheapest",
    "pub": "Wed, 16 Dec 2026",
    "src": "en",
@@ -630,8 +554,71 @@
    "agents": []
   },
   {
+   "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
    "title": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More",
    "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
+   "title": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
+   "title": "Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
+   "title": "TSMC Is Bringing Its $23 Billion Chip Factory to Texas",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
+   "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
+   "title": "3 Unstoppable AI Stocks to Buy Hand Over Fist in December",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
+   "title": "Texas offers TSMC $261M in grants for $23B Aggieland chip plant",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
+   "title": "TSMC plans $22.6B Texas chip plant, bringing more than 2,000 jobs",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
+  },
+  {
+   "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
+   "pub": "Thu, 17 Dec 2026",
    "src": "en",
    "q": "TSM",
    "agents": []
