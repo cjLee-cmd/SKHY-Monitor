@@ -1,18 +1,28 @@
 {
- "ts_kst": "12-17 09:47",
+ "ts_kst": "12-17 12:10",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 177900.0,
-   "chg_pct": 2.24,
-   "slot": "1",
-   "foreign_qty": -247000.0,
-   "foreign_eok": -439.4,
-   "inst_qty": 0.0,
-   "inst_eok": 0.0,
-   "retail_qty": 247000.0,
-   "retail_eok": 439.4,
+   "price": 177600.0,
+   "chg_pct": 2.07,
+   "slot": "3",
+   "foreign_qty": -1625000.0,
+   "foreign_eok": -2886.0,
+   "inst_qty": 780000.0,
+   "inst_eok": 1385.3,
+   "retail_qty": 845000.0,
+   "retail_eok": 1500.7,
    "slots": [
+    {
+     "slot": "3",
+     "frgn": -1625000.0,
+     "orgn": 780000.0
+    },
+    {
+     "slot": "2",
+     "frgn": -975000.0,
+     "orgn": 340000.0
+    },
     {
      "slot": "1",
      "frgn": -247000.0,
@@ -22,16 +32,26 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1224000.0,
-   "chg_pct": 4.08,
-   "slot": "1",
-   "foreign_qty": 54000.0,
-   "foreign_eok": 661.0,
-   "inst_qty": 0.0,
-   "inst_eok": 0.0,
-   "retail_qty": -54000.0,
-   "retail_eok": -661.0,
+   "price": 1225000.0,
+   "chg_pct": 4.17,
+   "slot": "3",
+   "foreign_qty": -16000.0,
+   "foreign_eok": -196.0,
+   "inst_qty": 102000.0,
+   "inst_eok": 1249.5,
+   "retail_qty": -86000.0,
+   "retail_eok": -1053.5,
    "slots": [
+    {
+     "slot": "3",
+     "frgn": -16000.0,
+     "orgn": 102000.0
+    },
+    {
+     "slot": "2",
+     "frgn": 28000.0,
+     "orgn": 50000.0
+    },
     {
      "slot": "1",
      "frgn": 54000.0,
@@ -41,19 +61,8 @@
   }
  },
  "method": "KIS investor-trend-estimate / HHPTJ04160200 / MKSC_SHRN_ISCD",
- "triggers": [
-  {
-   "stock": "SK하이닉스",
-   "level": "high",
-   "text": "역할 전환 — 외국인 매수 +661억 / 개인 매도 -661억"
-  }
- ],
+ "triggers": [],
  "log": [
-  {
-   "ts": "11-22 16:55",
-   "samsung": -4424.8,
-   "hynix": -3223.0
-  },
   {
    "ts": "11-22 17:05",
    "samsung": -4424.8,
@@ -2870,6 +2879,11 @@
    "ts": "12-17 09:47",
    "samsung": -439.4,
    "hynix": 661.0
+  },
+  {
+   "ts": "12-17 12:10",
+   "samsung": -2886.0,
+   "hynix": -196.0
   }
  ]
 }
