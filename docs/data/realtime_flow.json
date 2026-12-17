@@ -1,17 +1,17 @@
 {
- "ts_kst": "12-17 09:37",
+ "ts_kst": "12-17 09:47",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 178000.0,
-   "chg_pct": 2.3,
+   "price": 177900.0,
+   "chg_pct": 2.24,
    "slot": "1",
    "foreign_qty": -247000.0,
-   "foreign_eok": -439.7,
+   "foreign_eok": -439.4,
    "inst_qty": 0.0,
    "inst_eok": 0.0,
    "retail_qty": 247000.0,
-   "retail_eok": 439.7,
+   "retail_eok": 439.4,
    "slots": [
     {
      "slot": "1",
@@ -22,15 +22,15 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1218000.0,
-   "chg_pct": 3.57,
+   "price": 1224000.0,
+   "chg_pct": 4.08,
    "slot": "1",
    "foreign_qty": 54000.0,
-   "foreign_eok": 657.7,
+   "foreign_eok": 661.0,
    "inst_qty": 0.0,
    "inst_eok": 0.0,
    "retail_qty": -54000.0,
-   "retail_eok": -657.7,
+   "retail_eok": -661.0,
    "slots": [
     {
      "slot": "1",
@@ -45,15 +45,10 @@
   {
    "stock": "SK하이닉스",
    "level": "high",
-   "text": "역할 전환 — 외국인 매수 +658억 / 개인 매도 -658억"
+   "text": "역할 전환 — 외국인 매수 +661억 / 개인 매도 -661억"
   }
  ],
  "log": [
-  {
-   "ts": "11-22 11:46",
-   "samsung": -4424.8,
-   "hynix": -3223.0
-  },
   {
    "ts": "11-22 16:55",
    "samsung": -4424.8,
@@ -2870,6 +2865,11 @@
    "ts": "12-17 09:37",
    "samsung": -439.7,
    "hynix": 657.7
+  },
+  {
+   "ts": "12-17 09:47",
+   "samsung": -439.4,
+   "hynix": 661.0
   }
  ]
 }
