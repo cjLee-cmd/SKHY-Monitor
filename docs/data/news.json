@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-18 07:19",
+ "ts_kst": "12-18 07:30",
  "n_items": 104,
  "by_source": {
   "kr": 75,
@@ -10,30 +10,11 @@
   "C-BUYBACK": 3,
   "C-CHINA": 2,
   "F-ACTIVE": 11,
-  "R-LEVERAGE": 14,
+  "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 55,
- "alerts": [
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료 - 연합뉴스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  }
- ],
+ "unassigned": 56,
+ "alerts": [],
  "items": [
   {
    "title": "AI 서비스마다 최적 HBM 메모리 다르다…SK하이닉스, 성능 검증 플랫폼 공개 - 동아일보",
@@ -47,13 +28,6 @@
   {
    "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+] - 한국경제",
    "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "\"18만전자·120만닉스 회복 30년 걸릴 수도\"…또 비관적 전망 쏟아낸 이주완 - 파이낸셜뉴스",
-   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -149,6 +123,13 @@
    "agents": []
   },
   {
+   "title": "\"삼성전자·SK하이닉스 등 메모리 3사 재고 3주치 불과\" - 연합인포맥스",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설 - 경향신문",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
@@ -170,14 +151,14 @@
    "agents": []
   },
   {
-   "title": "‘이재용의 승부수’ 삼성전자, 美 반도체 투자 늘려 TSMC 추격 - 매일일보",
+   "title": "삼성전자, 텍사스에 반도체 공장 3개 추가‥한미정상회담 앞두고 181조 원 투자 확정 - MBC 뉴스",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "삼성전자 美 1330억 달러 투자 AI 반도체 거점 확대 - 뉴스톱",
+   "title": "‘이재용의 승부수’ 삼성전자, 美 반도체 투자 늘려 TSMC 추격 - 매일일보",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -193,8 +174,8 @@
    ]
   },
   {
-   "title": "삼성전자 반도체 부문 \"스마트안경 기준 충족 시 반입 허용 예정\" - 연합뉴스TV",
-   "pub": "Mon, 14 Dec 2026",
+   "title": "삼성전자 美 1330억 달러 투자 AI 반도체 거점 확대 - 뉴스톱",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -202,6 +183,13 @@
   {
    "title": "파운드리 넘어 첨단 패키징까지…삼성전자, 美 반도체 승부수 - 머니투데이",
    "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "삼성전자 반도체 부문 \"스마트안경 기준 충족 시 반입 허용 예정\" - 연합뉴스TV",
+   "pub": "Mon, 14 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -249,10 +237,10 @@
    "agents": []
   },
   {
-   "title": "삼성, 美 반도체 투자 180조원으로 확대 - 조선일보",
+   "title": "‘반도체 기술 중국 유출 정황’ 제보한 삼성전자 출신 한국인 기술자, 중국 첫 반간첩법 적용돼 징역 8년 - 경향신문",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
-   "q": "삼성전자 반도체",
+   "q": "메모리 반도체 중국",
    "agents": []
   },
   {
@@ -362,13 +350,6 @@
   {
    "title": "\"반도체 성장 무한하지 않다\"...메모리 증설 전쟁, 문제는 '중국' [굿모닝경제] - YTN",
    "pub": "Thu, 09 Jul 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": []
-  },
-  {
-   "title": "메모리 반도체 중국 추격 거세…AI 반도체는 한국 앞질렀다 - 이데일리",
-   "pub": "Fri, 23 Oct 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": []
@@ -510,8 +491,8 @@
    ]
   },
   {
-   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
-   "pub": "Mon, 23 Nov 2026",
+   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
+   "pub": "Mon, 30 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -519,8 +500,8 @@
    ]
   },
   {
-   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
-   "pub": "Mon, 30 Nov 2026",
+   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
+   "pub": "Mon, 23 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -627,13 +608,11 @@
    ]
   },
   {
-   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
-   "pub": "Thu, 15 Oct 2026",
+   "title": "하락 일단 멈췄지만 … 코스피 빚투는 부담 - 매일경제 마켓",
+   "pub": "Fri, 16 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
+   "agents": []
   },
   {
    "title": "Micron earnings: What they reveal about the AI boom",
@@ -663,7 +642,7 @@
    ]
   },
   {
-   "title": "Micron Provides Strong Financial Outlook, Flags Demand Headwinds",
+   "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
    "pub": "Thu, 17 Dec 2026",
    "src": "en",
    "q": "MU",
@@ -672,7 +651,7 @@
    ]
   },
   {
-   "title": "Micron Tops Views On AI-Driven Demand, But Stock Drops Late",
+   "title": "Micron Provides Strong Financial Outlook, Flags Demand Headwinds",
    "pub": "Thu, 17 Dec 2026",
    "src": "en",
    "q": "MU",
