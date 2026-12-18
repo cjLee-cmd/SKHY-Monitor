@@ -1,20 +1,30 @@
 {
- "ts_kst": "12-18 16:17",
+ "ts_kst": "12-18 16:27",
  "n_items": 100,
  "by_source": {
   "kr": 72,
   "en": 28
  },
  "routed": {
+  "C-BUYBACK": 3,
   "M-CYCLE": 15,
-  "C-BUYBACK": 2,
   "C-CHINA": 2,
   "F-ACTIVE": 12,
   "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 56,
- "alerts": [],
+ "unassigned": 55,
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "자사주+매입",
+   "src": "kr",
+   "title": "자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오 - 한국경제",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  }
+ ],
  "items": [
   {
    "title": "삼성전자, SK하이닉스에 뺏겼던 D램 1위 탈환 - 조선일보",
@@ -59,11 +69,38 @@
    "agents": []
   },
   {
-   "title": "기획처, SK하이닉스와 '탄소제거 산업 육성' 업무협약 체결 - 매일경제 마켓",
+   "title": "삼성 180조 美 투자 승부수…SK하이닉스도 고객 곁으로 가나 - 이데일리",
    "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
+  },
+  {
+   "title": "SK하이닉스, 20조 자사주 샀다…2차 매입 종료 - 연합인포맥스",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 총 60조 규모 자사주 매입 완료 - 이데일리",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  },
+  {
+   "title": "자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오 - 한국경제",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "C-BUYBACK"
+   ]
   },
   {
    "title": "삼전, 마이크론 '셀온' 영향속 소폭 하락…SK하이닉스는 강보합(종합) - 연합뉴스",
@@ -105,31 +142,6 @@
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
-  },
-  {
-   "title": "SK하이닉스, 용인 반도체 생산기지 환경 안전망 구축…안성 주민과 상생 강화 - 제민일보",
-   "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스, 20조 자사주 샀다…2차 매입 종료 - 연합인포맥스",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
-   "title": "SK하이닉스, 총 60조 규모 자사주 매입 완료 - 이데일리",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
   },
   {
    "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설 - 경향신문",
