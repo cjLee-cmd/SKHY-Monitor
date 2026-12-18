@@ -1,12 +1,12 @@
 {
- "ts_kst": "12-18 16:58",
- "n_items": 100,
+ "ts_kst": "12-18 17:08",
+ "n_items": 99,
  "by_source": {
-  "kr": 72,
+  "kr": 71,
   "en": 28
  },
  "routed": {
-  "M-CYCLE": 15,
+  "M-CYCLE": 14,
   "C-BUYBACK": 3,
   "C-CHINA": 2,
   "F-ACTIVE": 12,
@@ -14,7 +14,17 @@
   "M-RISK": 1
  },
  "unassigned": 55,
- "alerts": [],
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "자사주+매입",
+   "src": "kr",
+   "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료 - 연합뉴스",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  }
+ ],
  "items": [
   {
    "title": "삼성전자, SK하이닉스에 뺏겼던 D램 1위 탈환 - 조선일보",
@@ -77,7 +87,7 @@
    "agents": []
   },
   {
-   "title": "용인 반도체 방류수, 고삼저수지 비켜 간다…SK하이닉스·안성시 등 수질·농업환경 보호 맞손 - 아시아경제",
+   "title": "용인 첫 클린룸 앞두고…SK하이닉스, 방류수 ‘안성 고삼저수지 우회’ 추진 - 동아일보",
    "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -100,7 +110,7 @@
    ]
   },
   {
-   "title": "SK하이닉스, 총 60조 규모 자사주 매입 완료 - 이데일리",
+   "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료 - 연합뉴스",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -125,7 +135,7 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스, TSMC·ASML과 반도체 기술 동맹…차세대 EUV 공정 혁신 가속 - 제민일보",
+   "title": "SK하이닉스, 기획예산처와 탄소제거 산업 육성...'환경성과 크레딧' 확대 - 파이낸셜뉴스",
    "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -167,13 +177,6 @@
    "agents": []
   },
   {
-   "title": "[ETF 시황] 美 반도체 ETF 7% 뛰는데 삼성전자 레버리지는 역주행 - 뉴스핌",
-   "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "삼성E&A, 삼성 반도체 증설 타고…하나證 \"3년간 계열사 수주 28조\" - 파이낸셜뉴스",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
@@ -181,15 +184,15 @@
    "agents": []
   },
   {
-   "title": "삼성전자 8인치 파운드리 철수로 가격 오르는데, 한진만 첨단공정 집중 전략 시험대 올라 - 비즈니스포스트",
-   "pub": "Wed, 16 Dec 2026",
+   "title": "[ETF 시황] 美 반도체 ETF 7% 뛰는데 삼성전자 레버리지는 역주행 - 뉴스핌",
+   "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체 훈풍.. '강세' - 글로벌이코노믹",
-   "pub": "Thu, 17 Dec 2026",
+   "title": "삼성전자 8인치 파운드리 철수로 가격 오르는데, 한진만 첨단공정 집중 전략 시험대 올라 - 비즈니스포스트",
+   "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -216,20 +219,18 @@
    "agents": []
   },
   {
-   "title": "삼성전자, 美서 ‘AI 반도체 원스톱’ 승부수…대규모 투자의 향방은 - 이코리아",
-   "pub": "Fri, 18 Dec 2026",
+   "title": "삼성전자 반도체 명장이 안성에 온다··23일 전략산업 성장 포럼 - 안성뉴스",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "왕좌로 돌아온 삼성전자, 'D램 1위' 전망…범용·HBM '쌍끌이' - 블로터",
+   "title": "삼성전자, 美서 ‘AI 반도체 원스톱’ 승부수…대규모 투자의 향방은 - 이코리아",
    "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
-   "agents": [
-    "M-CYCLE"
-   ]
+   "agents": []
   },
   {
    "title": "中 빅테크 3사, 삼성·SK하이닉스에 메모리 반도체 주문 축소 추진 - 뉴스핌",
@@ -652,6 +653,15 @@
   },
   {
    "title": "Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "What Micron Technology (MU) Said on Its Q1 Earnings Call",
    "pub": "Fri, 18 Dec 2026",
    "src": "en",
    "q": "MU",
