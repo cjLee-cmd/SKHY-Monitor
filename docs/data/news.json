@@ -1,20 +1,28 @@
 {
- "ts_kst": "12-18 11:00",
- "n_items": 103,
+ "ts_kst": "12-18 11:10",
+ "n_items": 102,
  "by_source": {
-  "kr": 74,
+  "kr": 73,
   "en": 29
  },
  "routed": {
-  "M-CYCLE": 19,
+  "M-CYCLE": 21,
   "C-BUYBACK": 1,
   "C-CHINA": 3,
   "F-ACTIVE": 10,
   "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 58,
- "alerts": [],
+ "unassigned": 55,
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "수주",
+   "src": "kr",
+   "title": "테일러팹 양산 전에 판 키우는 삼성…빅테크 수주 ‘승부수’ - 메트로신문",
+   "agents": []
+  }
+ ],
  "items": [
   {
    "title": "AI 서비스마다 최적 HBM 메모리 다르다…SK하이닉스, 성능 검증 플랫폼 공개 - 동아일보",
@@ -63,21 +71,34 @@
    "agents": []
   },
   {
-   "title": "KB證 “2028년 메모리 공급과잉 우려 시기상조⋯삼성전자·SK하이닉스 최선호” - 이투데이",
+   "title": "美 마이크론 \"내년 HBM 시장, 3배 커진다\"···삼성전자·SK하이닉스 '기대감' - 서울파이낸스",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "마이크론 PER 4.5배·SK하이닉스 3.4배…저평가 주장에 매수 적기론 부상 - 글로벌이코노믹",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니 - 매일경제",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": []
+   "agents": [
+    "M-CYCLE"
+   ]
   },
   {
-   "title": "KB증권, “2028년 반도체 공급 과잉 우려는 시기상조” - Chosunbiz",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "\"삼성전자·SK하이닉스 등 메모리 3사 재고 3주치 불과\" - 연합인포맥스",
+   "title": "中빅테크 3사, 삼성전자·SK하이닉스에 메모리 구매 축소 요구 - KPI뉴스",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -119,13 +140,6 @@
    "agents": []
   },
   {
-   "title": "반도체 설비 늘자 사고 위험↑ …노동부, 삼성·SK하이닉스 점검 - 뉴스1",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설 - 경향신문",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
@@ -140,8 +154,8 @@
    "agents": []
   },
   {
-   "title": "삼성 '턴키'vsTSMC·SK하이닉스 '협업'…美 AI 반도체 경쟁 새 국면 - 아이뉴스24",
-   "pub": "Thu, 17 Dec 2026",
+   "title": "\"반도체 공급과잉 걱정 마라\"…삼성전자 53만원 간다는데 - 이데일리",
+   "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -154,13 +168,11 @@
    "agents": []
   },
   {
-   "title": "삼성전자 'HBM 두뇌' 베이스다이 시장서 TSMC에 싸움 걸었다, 전영현 엔비디아·AMD 고객 영입 총력 - 비즈니스포스트",
+   "title": "27년 삼성 반도체 이끈 조태제 교수, 나노종합기술원장으로 - 헬로디디",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
-   "agents": [
-    "M-CYCLE"
-   ]
+   "agents": []
   },
   {
    "title": "삼성전자, 美텍사스에 181조원 쏟는다…반도체 공장 3곳 더 짓는다 - 중앙일보",
@@ -170,7 +182,14 @@
    "agents": []
   },
   {
-   "title": "27년 삼성 반도체 이끈 조태제 교수, 나노종합기술원장으로 - 헬로디디",
+   "title": "삼성전자 8인치 파운드리 철수로 가격 오르는데, 한진만 첨단공정 집중 전략 시험대 올라 - 비즈니스포스트",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "테일러팹 양산 전에 판 키우는 삼성…빅테크 수주 ‘승부수’ - 메트로신문",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -200,20 +219,6 @@
   {
    "title": "[단독] 삼성 “반도체 공장 무인화”… 로봇팀 꾸렸다 - 전자신문",
    "pub": "Thu, 26 Nov 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\" - 지디넷코리아",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "반도체 호황 정점론 속 삼성전자•SK하이닉스•TSMC, 해외 투자 확대 왜 - 브릿지경제",
-   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -649,6 +654,15 @@
   },
   {
    "title": "Micron CEO Sanjay Mehrotra Just Delivered Fantastic News to Shareholders. But the Stock Is Down Anyway.",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Micron (MU) Q1 2027 Call: 87% Margin, $36B Free Cash Flow",
    "pub": "Fri, 18 Dec 2026",
    "src": "en",
    "q": "MU",
