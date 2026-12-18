@@ -1,49 +1,42 @@
 {
- "ts_kst": "12-18 15:26",
- "n_items": 100,
+ "ts_kst": "12-18 15:36",
+ "n_items": 87,
  "by_source": {
-  "kr": 72,
+  "kr": 59,
   "en": 28
  },
  "routed": {
-  "M-CYCLE": 13,
   "C-BUYBACK": 3,
+  "M-CYCLE": 12,
   "C-CHINA": 2,
   "F-ACTIVE": 10,
   "R-LEVERAGE": 13,
   "M-RISK": 1
  },
- "unassigned": 59,
- "alerts": [
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "SK하이닉스, 총 60조 규모 자사주 매입 완료 - 이데일리",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료 - 연합뉴스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오 - 한국경제",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  }
- ],
+ "unassigned": 47,
+ "alerts": [],
  "items": [
+  {
+   "title": "삼성전자, 올해 D램 시장 1위 탈환 전망…SK하이닉스와 10%p 격차 - 연합인포맥스",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "삼성전자, SK하이닉스에 뺏겼던 D램 1위 탈환 - 조선일보",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위 - 연합뉴스",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
   {
    "title": "中빅테크 3사, 삼성전자·SK하이닉스에 메모리 구매 축소 요구 - KPI뉴스",
    "pub": "Thu, 17 Dec 2026",
@@ -61,29 +54,6 @@
   {
    "title": "D램 가격 꺾이자…\"中빅테크, 삼성·SK 메모리 물량 축소\" - 이데일리",
    "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "AI 서비스별 최적 차세대 메모리는…SK하이닉스 국제학회 논문 - 연합뉴스",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "AI 서비스마다 최적 HBM 메모리 다르다…SK하이닉스, 성능 검증 플랫폼 공개 - 동아일보",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "\"지나친 흥분은 금물\"…삼성전자·SK하이닉스, 연속 급등 어려운 이유 - 뉴시스",
-   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -124,7 +94,7 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스, 총 60조 규모 자사주 매입 완료 - 이데일리",
+   "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료 - 연합뉴스",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -133,7 +103,7 @@
    ]
   },
   {
-   "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료 - 연합뉴스",
+   "title": "SK하이닉스, 총 60조 규모 자사주 매입 완료 - 이데일리",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -158,106 +128,15 @@
    "agents": []
   },
   {
-   "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설 - 경향신문",
-   "pub": "Thu, 17 Dec 2026",
+   "title": "中 빅테크 3사, 삼성·SK하이닉스에 메모리 반도체 주문 축소 추진 - 뉴스핌",
+   "pub": "Fri, 18 Dec 2026",
    "src": "kr",
-   "q": "삼성전자 반도체",
+   "q": "메모리 반도체 중국",
    "agents": []
   },
   {
    "title": "‘반도체 기술 중국 유출 정황’ 제보한 삼성전자 출신 한국인 기술자, 중국 첫 반간첩법 적용돼 징역 8년 - 경향신문",
    "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "\"반도체 공급과잉 걱정 마라\"…삼성전자 53만원 간다는데 - 이데일리",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "노동부, 삼성전자·SK하이닉스 등 반도체업계 안전투자 확대 요청 - 연합뉴스",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "27년 삼성 반도체 이끈 조태제 교수, 나노종합기술원장으로 - 헬로디디",
-   "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "\"2028년 감익 우려까지 선반영\"…내년 삼성전자·SK하이닉스 재평가 기대하는 이유 - 파이낸셜뉴스",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체 훈풍.. '강세' - 글로벌이코노믹",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자, 美텍사스에 181조원 쏟는다…반도체 공장 3곳 더 짓는다 - 중앙일보",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[단독] 삼성 “반도체 공장 무인화”… 로봇팀 꾸렸다 - 전자신문",
-   "pub": "Thu, 26 Nov 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다 - 조선일보",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자, 美 반도체 투자 최대 180조 원으로 확대…‘2나노·첨단 패키징’ 승부수 - 뉴스21 통신",
-   "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자, 미국에 최대 180조원 쏟는다…TSMC와 반도체 패권 정면승부 - 데일리25",
-   "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자 반도체 명장이 안성에 온다··23일 전략산업 성장 포럼 - 안성뉴스",
-   "pub": "Thu, 17 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자, 美서 ‘AI 반도체 원스톱’ 승부수…대규모 투자의 향방은 - 이코리아",
-   "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "中 빅테크 3사, 삼성·SK하이닉스에 메모리 반도체 주문 축소 추진 - 뉴스핌",
-   "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": []
@@ -460,15 +339,15 @@
    ]
   },
   {
-   "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재 - 매일경제 마켓",
-   "pub": "Thu, 17 Dec 2026",
+   "title": "외국인, 9거래일 연속 코스피 '팔자'…EWY 분배금 지나면 매도세 잦아들까 - 연합인포맥스",
+   "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
   },
   {
-   "title": "외국인, 9거래일 연속 코스피 '팔자'…EWY 분배금 지나면 매도세 잦아들까 - 연합인포맥스",
-   "pub": "Wed, 16 Dec 2026",
+   "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재 - 매일경제 마켓",
+   "pub": "Thu, 17 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
@@ -678,6 +557,105 @@
    "agents": [
     "M-CYCLE"
    ]
+  },
+  {
+   "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "ASML Holding (ASML) Knows What It Will Ship in 2028. That Is Why It Does Not Need to Borrow",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Holding N. V’s (ASML) Edge Lithography Monopoly Continues to Drive Growth",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Holding N.V. (ASML) is Attracting Investor Attention: Here is What You Should Know",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "Nvidia's secret weapon, ASML, is suddenly in trouble",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Micron Sinks 6% After Record Quarter as CEO Cites “Factors Impacting Our Demand Outlook”",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "en",
+   "q": "TSM",
+   "agents": []
   }
  ],
  "guards": {
