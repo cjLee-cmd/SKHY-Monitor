@@ -1,19 +1,30 @@
 {
- "ts_kst": "12-20 08:47",
- "n_items": 102,
+ "ts_kst": "12-20 09:29",
+ "n_items": 103,
  "by_source": {
-  "kr": 72,
+  "kr": 73,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 18,
+  "C-BUYBACK": 1,
   "P-ADR": 1,
+  "M-CYCLE": 17,
   "C-CHINA": 2,
-  "F-ACTIVE": 10,
+  "F-ACTIVE": 11,
   "R-LEVERAGE": 14
  },
  "unassigned": 59,
- "alerts": [],
+ "alerts": [
+  {
+   "level": "info",
+   "kw": "자사주+매입",
+   "src": "kr",
+   "title": "외국인 9,400억 팔았는데 코스피는 5,039로 올랐다…SK하이닉스 자사주 매입 끝나면 누가 받나 - 네이버 프리미엄콘텐츠",
+   "agents": [
+    "C-BUYBACK"
+   ]
+  }
+ ],
  "items": [
   {
    "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜? - 매일경제",
@@ -58,12 +69,26 @@
    "agents": []
   },
   {
-   "title": "[2026결산/반도체] 사상 최대 실적 쓴 K-반도체… `HBM4·비메모리·인프라` 3色 승부수 - 디지털데일리",
+   "title": "삼전·SK하닉이 바꾼 수급 지형…기타법인 순매수 90조 돌파 눈앞 - 이투데이",
    "pub": "Sat, 19 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "반도체 투톱 9조 던진 외국인…삼전 지분율 17년 반 만에 최저 - 매일경제",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "외국인 9,400억 팔았는데 코스피는 5,039로 올랐다…SK하이닉스 자사주 매입 끝나면 누가 받나 - 네이버 프리미엄콘텐츠",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
    "agents": [
-    "M-CYCLE"
+    "C-BUYBACK"
    ]
   },
   {
@@ -97,29 +122,15 @@
    "agents": []
   },
   {
-   "title": "충북·SK하이닉스 등 9개 민관 ‘원팀’… “반도체 클러스터 지정 총력” - 세계일보",
+   "title": "SK하이닉스, 용인 반도체 생산기지 환경 안전망 구축…안성 주민과 상생 강화 - 제민일보",
    "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "수출 1조달러 시대 연 반도체 투톱 - 매일경제",
-   "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인 - 녹색경제신문",
+   "title": "경기도, SK하이닉스 방류수 기준 대폭 강화…고삼저수지 우회 방류 - 메트로신문",
    "pub": "Sat, 19 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도 - 전자신문",
-   "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -155,6 +166,13 @@
    "agents": []
   },
   {
+   "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도 - 전자신문",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "中빅테크 3사, 삼성전자·SK하이닉스에 메모리 구매 축소 요구 - KPI뉴스",
    "pub": "Thu, 17 Dec 2026",
    "src": "kr",
@@ -169,8 +187,8 @@
    "agents": []
   },
   {
-   "title": "27년 삼성 반도체 이끈 조태제 교수, 나노종합기술원장으로 - 헬로디디",
-   "pub": "Thu, 17 Dec 2026",
+   "title": "[연말기획 / 반도체 호황의 몫①] 파업 문턱 넘긴 삼성, 왜 다시 성과급 갈등인가 - 서울파이낸스",
+   "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -232,21 +250,21 @@
    "agents": []
   },
   {
-   "title": "미국 정부에 중국 창신메모리·양쯔메모리 반도체도 살 수 있게 해 달라고 로비 중인 미국 기업은 어디일까요? - 스브스프리미엄",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": [
-    "C-CHINA"
-   ]
-  },
-  {
    "title": "중국 메모리반도체 삼성전자와 SK하이닉스의 HBM 추격 멀었다, \"일러도 2028년 양산\" - 비즈니스포스트",
    "pub": "Thu, 26 Nov 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": [
     "M-CYCLE"
+   ]
+  },
+  {
+   "title": "미국 정부에 중국 창신메모리·양쯔메모리 반도체도 살 수 있게 해 달라고 로비 중인 미국 기업은 어디일까요? - 스브스프리미엄",
+   "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": [
+    "C-CHINA"
    ]
   },
   {
@@ -371,6 +389,15 @@
    ]
   },
   {
+   "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도 - 연합뉴스",
+   "pub": "Thu, 17 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
    "title": "코스피, 외국인 순매도에도 5000선 지켜내…코스닥은 하락 [마감시황] - 에너지경제신문",
    "pub": "Wed, 16 Dec 2026",
    "src": "kr",
@@ -437,13 +464,6 @@
    "agents": [
     "F-ACTIVE"
    ]
-  },
-  {
-   "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합) - 연합뉴스",
-   "pub": "Wed, 16 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
   },
   {
    "title": "5200선 찍고 밀린 코스피…외국인 11거래일째 ‘팔자’ - 서울신문",
@@ -595,6 +615,15 @@
    ]
   },
   {
+   "title": "Why Is Micron Technology (MU) Spending $25 Billion On U.S. HBM Packaging?",
+   "pub": "Sun, 20 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
    "pub": "Sat, 19 Dec 2026",
    "src": "en",
@@ -632,24 +661,6 @@
   },
   {
    "title": "3 Things Investors Should Know About Micron's Q1",
-   "pub": "Sat, 19 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "“About Half of Our Volume” for Fiscal 2028 Is Already Contracted, Says Micron’s CEO. The 2028 Bears Have Less Room",
-   "pub": "Sat, 19 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Is Sandisk Stock a Buy After What Micron Just Said About the Flash Market?",
    "pub": "Sat, 19 Dec 2026",
    "src": "en",
    "q": "MU",
