@@ -1,58 +1,28 @@
 {
- "ts_kst": "12-20 21:11",
- "n_items": 102,
+ "ts_kst": "12-20 21:21",
+ "n_items": 104,
  "by_source": {
-  "kr": 72,
+  "kr": 74,
   "en": 30
  },
  "routed": {
   "P-ADR": 1,
-  "C-BUYBACK": 1,
-  "M-CYCLE": 16,
+  "M-CYCLE": 15,
   "C-CHINA": 2,
   "F-ACTIVE": 9,
+  "C-BUYBACK": 1,
   "R-LEVERAGE": 14
  },
- "unassigned": 61,
+ "unassigned": 64,
  "alerts": [
   {
    "level": "critical",
    "kw": "반대매매",
    "src": "kr",
-   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
+   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
    "agents": [
     "R-LEVERAGE"
    ]
-  },
-  {
-   "level": "high",
-   "kw": "적자",
-   "src": "kr",
-   "title": "삼성전자 영업이익 107조원의 이면…99%가 반도체, 스마트폰·가전은 적자 - 데일리25",
-   "agents": []
-  },
-  {
-   "level": "info",
-   "kw": "증설",
-   "src": "kr",
-   "title": "삼성전자는 투자 확대, 마이크론은 첫 HBM 패키징…‘첨단 반도체 제조거점’ 미국 내 증설 경쟁 고조 - 경향신문",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "level": "info",
-   "kw": "수주",
-   "src": "kr",
-   "title": "150조 빅딜까지 등장…삼성전자도 뛰어든 ‘빛의 반도체’, 수주·M&A 경쟁 본격화 [칩칩팹팹] - 헤럴드경제",
-   "agents": []
-  },
-  {
-   "level": "info",
-   "kw": "증설",
-   "src": "kr",
-   "title": "삼성·TSMC, 美 텍사스에 팹 증설…반도체 인력 쟁탈전 본격화 - 글로벌이코노믹",
-   "agents": []
   }
  ],
  "items": [
@@ -99,14 +69,14 @@
    "agents": []
   },
   {
-   "title": "농업용수 오염 우려부터 방류수 관리 공백까지…경기도, 하이닉스 협약으로 안전장치 마련 - 경기일보",
-   "pub": "Sun, 20 Dec 2026",
+   "title": "추미애 5개월 요구 담겼다…SK하이닉스 방류수 기준 55개 강화·고삼저수지 우회 - 이투데이",
+   "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "[사설] 반도체 방류수관리 상생협약 기대된다 - 인천일보",
+   "title": "농업용수 오염 우려부터 방류수 관리 공백까지…경기도, 하이닉스 협약으로 안전장치 마련 - 경기일보",
    "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -150,16 +120,14 @@
    ]
   },
   {
-   "title": "내년에도 자사주가 떠받치고 외국인은 계속 팔까 - 조선일보",
-   "pub": "Sat, 19 Dec 2026",
+   "title": "맥쿼리 “삼전·하이닉스, 이익 40% 줄어도 PER 3.3배…무조건 AI 투자할 때는 아냐” - Chosunbiz",
+   "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
+   "agents": []
   },
   {
-   "title": "삼성전자·SK하이닉스 중국 낸드공장 첨단화 '먹구름', 미국 장비 규제 탓에 수익성 발목 잡히나 - 비즈니스포스트",
+   "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+] - 한국경제",
    "pub": "Sat, 19 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -189,6 +157,13 @@
    "agents": []
   },
   {
+   "title": "건설경기 죽을 판인데…또다른 '반도체 잭팟' 삼성 E&A '훨훨' [분석+] - 한국경제",
+   "pub": "Sun, 20 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "삼성전자 텍사스에 181조 투자 확대...\"HBM 공급망 강화\" - YTN 사이언스",
    "pub": "Fri, 18 Dec 2026",
    "src": "kr",
@@ -196,6 +171,13 @@
    "agents": [
     "M-CYCLE"
    ]
+  },
+  {
+   "title": "삼성전자·SK하이닉스 중국 낸드공장 첨단화 '먹구름', 미국 장비 규제 탓에 수익성 발목 잡히나 - 비즈니스포스트",
+   "pub": "Sat, 19 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
   },
   {
    "title": "[ETF 시황] 美 반도체 ETF 7% 뛰는데 삼성전자 레버리지는 역주행 - 뉴스핌",
@@ -214,13 +196,6 @@
   {
    "title": "삼성은 베트남, SK는 말레이… 반도체 후공정 '동남아'로 이동 - 파이낸셜뉴스",
    "pub": "Sun, 20 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수 - 뉴스투데이",
-   "pub": "Fri, 18 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -247,14 +222,14 @@
    "agents": []
   },
   {
-   "title": "삼성·TSMC, 美 텍사스에 팹 증설…반도체 인력 쟁탈전 본격화 - 글로벌이코노믹",
+   "title": "반도체 '기흥 3라인'의 비극‥아이들도 아프다 - MBC 뉴스",
    "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "건설경기 죽을 판인데…또다른 '반도체 잭팟' 삼성 E&A '훨훨' [분석+] - 한국경제",
+   "title": "삼성·TSMC, 美 텍사스에 팹 증설…반도체 인력 쟁탈전 본격화 - 글로벌이코노믹",
    "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -361,17 +336,15 @@
    "agents": []
   },
   {
-   "title": "중국 반도체 투톱 ‘솽창’의 10년…‘D램·낸드’ 삼전닉스 맹추격 - 한겨레",
-   "pub": "Tue, 17 Nov 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
    "title": "반도체 피크아웃? 중국 추격은 현실, 기술 추월은 과장 - 중앙일보",
    "pub": "Sun, 25 Oct 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "메모리 반도체 중국 추격 거세…AI 반도체는 한국 앞질렀다 - 이데일리",
+   "pub": "Fri, 23 Oct 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": []
@@ -478,11 +451,13 @@
    ]
   },
   {
-   "title": "\"11거래일간 12조 매도\"…외국인, 내년 코스피 향방 가른다 - 데일리안",
-   "pub": "Sun, 20 Dec 2026",
+   "title": "내년에도 자사주가 떠받치고 외국인은 계속 팔까 - 조선일보",
+   "pub": "Sat, 19 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": []
+   "agents": [
+    "C-BUYBACK"
+   ]
   },
   {
    "title": "코스피, 외국인 11거래일째 순매도에 소폭 하락…5151 마감 - 코리아리포트",
@@ -492,6 +467,13 @@
    "agents": [
     "F-ACTIVE"
    ]
+  },
+  {
+   "title": "5200선 찍고 밀린 코스피…외국인 11거래일째 ‘팔자’ - 서울신문",
+   "pub": "Fri, 18 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
@@ -618,7 +600,7 @@
    ]
   },
   {
-   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
+   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
    "pub": "Thu, 15 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
@@ -669,24 +651,6 @@
   },
   {
    "title": "HBM Is “Not a Commodity,” per Bryn Talkington. Yet Micron’s Phone Memory Earns 90% Margins Too. So What’s the Catch?",
-   "pub": "Sun, 20 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron Stock Slides Nearly 7% Overnight: Sanjay Mehrotra Calls Memory Market ‘Totally Undersupplied’ Through 2028",
-   "pub": "Sun, 20 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron Trimmed Its First-Half Capex to $24 Billion From $25 Billion. Holding Back Supply Protects Its Pricing",
    "pub": "Sun, 20 Dec 2026",
    "src": "en",
    "q": "MU",
