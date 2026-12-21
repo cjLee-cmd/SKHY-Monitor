@@ -1,29 +1,19 @@
 {
- "ts_kst": "12-21 10:55",
- "n_items": 104,
+ "ts_kst": "12-21 11:05",
+ "n_items": 103,
  "by_source": {
-  "kr": 74,
+  "kr": 73,
   "en": 30
  },
  "routed": {
-  "C-BUYBACK": 5,
   "M-CYCLE": 18,
   "C-CHINA": 2,
+  "C-BUYBACK": 2,
   "F-ACTIVE": 4,
   "R-LEVERAGE": 13
  },
- "unassigned": 64,
- "alerts": [
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "자사주 매입으로 버틴 코스피…내년 반등은 외국인에 달렸다 - 뉴스1",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  }
- ],
+ "unassigned": 66,
+ "alerts": [],
  "items": [
   {
    "title": "SK하이닉스는 딱 1년 군림… 삼성전자, 다시 D램 왕좌에 - 조선일보",
@@ -54,34 +44,14 @@
    "agents": []
   },
   {
-   "title": "하이닉스 자사주 매입 종료 후폭풍…썰렁해진 기타법인 장바구니 - 뉴시스",
-   "pub": "Mon, 21 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
-   "title": "‘삼전닉스’ 자사주 매입 효과…기타법인 올해 90조 사들였다 [줍줍리포트] - 서울경제",
+   "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래 - 한국경제",
    "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
+   "agents": []
   },
   {
-   "title": "자사주 매입 100조 시대…85%는 삼전닉스 [데이터로 보는 세상] - 매일경제",
-   "pub": "Fri, 18 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
-   "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래 - 한국경제",
+   "title": "\"본전 기다리다 기회 놓친다\"…삼성전자·SK하이닉스 고점 매수자 대응법 - 뉴시스",
    "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -95,7 +65,7 @@
    "agents": []
   },
   {
-   "title": "[증시키워드] 삼성전자·SK하이닉스 혼조…안랩 5%대 급등·두산에너빌리티 원전 수주 기대 - 이투데이",
+   "title": "[주간수급리포트] 3대 수급 주체 모두 외면…SK하이닉스 2.5조 순매도 - 이투데이",
    "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -131,6 +101,20 @@
   },
   {
    "title": "“삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능” - Chosunbiz",
+   "pub": "Sun, 20 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체 수출 규제.. '혼조세' - 글로벌이코노믹",
+   "pub": "Mon, 21 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "삼성·SK하이닉스, 올해 설비투자 120조 쏟아붓는다 - 서울경제TV",
    "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -239,13 +223,6 @@
    "agents": [
     "M-CYCLE"
    ]
-  },
-  {
-   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체 수출 규제.. '혼조세' - 글로벌이코노믹",
-   "pub": "Mon, 21 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
   },
   {
    "title": "中 빅테크 3사, 삼성·SK하이닉스 메모리 반도체 주문량 축소 추진 - 뉴스핌",
@@ -420,6 +397,13 @@
    "agents": []
   },
   {
+   "title": "코스피, 외국인 매도에도 상승…현대차그룹주 급등 - 애드뉴스인천",
+   "pub": "Mon, 21 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
    "title": "`산타` 기다리는 코스피…외국인 귀환에 달린 연말 증시 - 매일신문",
    "pub": "Mon, 21 Dec 2026",
    "src": "kr",
@@ -462,13 +446,6 @@
   },
   {
    "title": "11거래일 연속 12조 팔아치운 외국인…언제 돌아오나 물었더니 [코주부] - 서울경제",
-   "pub": "Sun, 20 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "[AI MY 증시전망] 코스피, 美 기술주 강세에 반등 전망…외국인 수급 주목 - 뉴스핌",
    "pub": "Sun, 20 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
@@ -650,6 +627,15 @@
   },
   {
    "title": "“80% of Our Volume” for Fiscal 2027 Is Already Committed, Says Micron’s CEO. Bears Are Fighting Over the Last 20%",
+   "pub": "Sun, 20 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
    "pub": "Sun, 20 Dec 2026",
    "src": "en",
    "q": "MU",
