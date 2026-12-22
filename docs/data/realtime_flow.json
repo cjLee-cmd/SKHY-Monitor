@@ -1,18 +1,33 @@
 {
- "ts_kst": "12-22 10:19",
+ "ts_kst": "12-22 14:49",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 180400.0,
-   "chg_pct": -2.8,
-   "slot": "2",
-   "foreign_qty": -706000.0,
-   "foreign_eok": -1273.6,
-   "inst_qty": -275000.0,
-   "inst_eok": -496.1,
-   "retail_qty": 981000.0,
-   "retail_eok": 1769.7,
+   "price": 178400.0,
+   "chg_pct": -3.88,
+   "slot": "5",
+   "foreign_qty": -2207000.0,
+   "foreign_eok": -3937.3,
+   "inst_qty": -135000.0,
+   "inst_eok": -240.8,
+   "retail_qty": 2342000.0,
+   "retail_eok": 4178.1,
    "slots": [
+    {
+     "slot": "5",
+     "frgn": -2207000.0,
+     "orgn": -135000.0
+    },
+    {
+     "slot": "4",
+     "frgn": -1681000.0,
+     "orgn": -178000.0
+    },
+    {
+     "slot": "3",
+     "frgn": -1095000.0,
+     "orgn": -368000.0
+    },
     {
      "slot": "2",
      "frgn": -706000.0,
@@ -27,16 +42,31 @@
   },
   "hynix": {
    "name": "SK하이닉스",
-   "price": 1200000.0,
-   "chg_pct": -3.77,
-   "slot": "2",
-   "foreign_qty": -43000.0,
-   "foreign_eok": -516.0,
+   "price": 1177000.0,
+   "chg_pct": -5.61,
+   "slot": "5",
+   "foreign_qty": -172000.0,
+   "foreign_eok": -2024.4,
    "inst_qty": -34000.0,
-   "inst_eok": -408.0,
-   "retail_qty": 77000.0,
-   "retail_eok": 924.0,
+   "inst_eok": -400.2,
+   "retail_qty": 206000.0,
+   "retail_eok": 2424.6,
    "slots": [
+    {
+     "slot": "5",
+     "frgn": -172000.0,
+     "orgn": -34000.0
+    },
+    {
+     "slot": "4",
+     "frgn": -155000.0,
+     "orgn": -48000.0
+    },
+    {
+     "slot": "3",
+     "frgn": -106000.0,
+     "orgn": -55000.0
+    },
     {
      "slot": "2",
      "frgn": -43000.0,
@@ -53,11 +83,6 @@
  "method": "KIS investor-trend-estimate / HHPTJ04160200 / MKSC_SHRN_ISCD",
  "triggers": [],
  "log": [
-  {
-   "ts": "11-30 01:58",
-   "samsung": 3588.2,
-   "hynix": 3555.2
-  },
   {
    "ts": "11-30 07:38"
   },
@@ -2898,6 +2923,11 @@
    "ts": "12-22 10:19",
    "samsung": -1273.6,
    "hynix": -516.0
+  },
+  {
+   "ts": "12-22 14:49",
+   "samsung": -3937.3,
+   "hynix": -2024.4
   }
  ]
 }
