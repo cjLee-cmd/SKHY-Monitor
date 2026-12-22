@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-22 10:00",
+ "ts_kst": "12-22 10:10",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,24 +17,28 @@
    },
    "brokers": {
     "sell": {
-     "total": 2066209.0,
-     "foreign": 719082.0,
-     "foreign_pct": 34.8,
+     "total": 2313773.0,
+     "foreign": 1063315.0,
+     "foreign_pct": 46.0,
      "houses": [
       {
        "name": "메릴린치",
-       "qty": 719082.0
+       "qty": 809525.0
+      },
+      {
+       "name": "JP모간",
+       "qty": 253790.0
       }
      ]
     },
     "buy": {
-     "total": 1925009.0,
+     "total": 2196779.0,
      "foreign": 0.0,
      "foreign_pct": 0.0,
      "houses": []
     },
-    "net_foreign_qty": -719082.0,
-    "foreign_share_pct": 18.0
+    "net_foreign_qty": -1063315.0,
+    "foreign_share_pct": 23.6
    }
   },
   "hynix": {
@@ -53,24 +57,24 @@
    },
    "brokers": {
     "sell": {
-     "total": 164457.0,
-     "foreign": 31546.0,
-     "foreign_pct": 19.2,
+     "total": 196917.0,
+     "foreign": 39485.0,
+     "foreign_pct": 20.1,
      "houses": [
       {
        "name": "JP모간",
-       "qty": 31546.0
+       "qty": 39485.0
       }
      ]
     },
     "buy": {
-     "total": 188729.0,
+     "total": 220232.0,
      "foreign": 0.0,
      "foreign_pct": 0.0,
      "houses": []
     },
-    "net_foreign_qty": -31546.0,
-    "foreign_share_pct": 8.9
+    "net_foreign_qty": -39485.0,
+    "foreign_share_pct": 9.5
    }
   }
  },
