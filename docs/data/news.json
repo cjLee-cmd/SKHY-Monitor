@@ -1,8 +1,8 @@
 {
- "ts_kst": "12-22 10:10",
- "n_items": 103,
+ "ts_kst": "12-22 10:20",
+ "n_items": 102,
  "by_source": {
-  "kr": 74,
+  "kr": 73,
   "en": 29
  },
  "routed": {
@@ -12,97 +12,8 @@
   "C-BUYBACK": 1,
   "R-LEVERAGE": 14
  },
- "unassigned": 62,
- "alerts": [
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "\"7월 악몽 재현되나\"…폭락장에 다시 고개 든 '반대매매 공포' [분석+] - 한국경제",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "한 달 새 반대매매 5300억…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "\"반대매매에 빚투 청산까지…증시 급락에 증권사 '이중고'\" - 비즈월드",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "info",
-   "kw": "증설",
-   "src": "kr",
-   "title": "[메모리 초호황 이후] ② 빅테크 '영끌 투자'…삼성·SK 증설의 변수 - 뉴스핌",
-   "agents": []
-  }
- ],
+ "unassigned": 61,
+ "alerts": [],
  "items": [
   {
    "title": "\"본전 기다리다 기회 놓친다\"…삼성전자·SK하이닉스 고점 매수자 대응법 - 뉴시스",
@@ -119,8 +30,22 @@
    "agents": []
   },
   {
-   "title": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합) - 연합뉴스",
+   "title": "美 의회, 대중국 반도체 수출 빗장 더 죈다…삼성·SK하이닉스 영향은 - 전남일보|진일보",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합) - 매일경제 마켓",
    "pub": "Mon, 21 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "[특징주] 美 대중 반도체 규제 우려 확산…삼성전자·SK하이닉스 동반 약세 - 에너지경제신문",
+   "pub": "Tue, 22 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -147,11 +72,13 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스, 해외 ‘무기한 선물’ 11월 한달 98조…본주 거래액 맞먹어 - 세계일보",
+   "title": "“삼성전자가 SK하이닉스 앞설 것”…HBM 판도 바뀌나 - 매일경제",
    "pub": "Mon, 21 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": []
+   "agents": [
+    "M-CYCLE"
+   ]
   },
   {
    "title": "SK하이닉스 해외 무기한 선물 한달 98조원…본주 거래액 맞먹어 - 연합뉴스",
@@ -168,13 +95,11 @@
    "agents": []
   },
   {
-   "title": "“삼성전자가 SK하이닉스 앞설 것”…HBM 판도 바뀌나 - 매일경제",
+   "title": "SK하이닉스, 해외 ‘무기한 선물’ 11월 한달 98조…본주 거래액 맞먹어 - 세계일보",
    "pub": "Mon, 21 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
+   "agents": []
   },
   {
    "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대 전망 - Chosunbiz",
@@ -198,22 +123,6 @@
    "agents": []
   },
   {
-   "title": "[ESGX 이슈 5] 정부·SK하이닉스, 탄소제거 산업 육성…미래 실적 선구매 - 이투데이",
-   "pub": "Mon, 21 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "KB증권 \"삼성전자, 내년 HBM 시장 1위 탈환.. SK하이닉스 추월\" - 글로벌이코노믹",
-   "pub": "Mon, 21 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
    "title": "[게시판] 삼성전자 반도체, 협력사 임직원·가족 초청 영화관람 행사 - 매일경제 마켓",
    "pub": "Tue, 22 Dec 2026",
    "src": "kr",
@@ -230,13 +139,6 @@
   {
    "title": "삼성전자, 반도체 협력사 임직원·가족 6만명에 영화 선물 - 뉴스1",
    "pub": "Mon, 21 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[특징주] 美 대중 반도체 규제 우려 확산…삼성전자·SK하이닉스 동반 약세 - 에너지경제신문",
-   "pub": "Tue, 22 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -685,6 +587,33 @@
    ]
   },
   {
+   "title": "Micron’s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Chips’ Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron’s Bounce May Not Hold",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "AI Is “Absolutely Fundamentally Changing Our Business,” Says Micron’s CEO. Wall Street Still Calls It a Cycle. Who’s Right?",
    "pub": "Tue, 22 Dec 2026",
    "src": "en",
@@ -713,24 +642,6 @@
   },
   {
    "title": "Data Centers Are “Not Building Fast Enough” for Micron, and an 87% Margin Can’t Fix It",
-   "pub": "Mon, 21 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "OpenAI Grew 1% in November, Bloomberg’s Singh Says: “Pressure Even on the Frontier Labs.” Micron and Nvidia Should Worry",
-   "pub": "Mon, 21 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Here’s Why Micron's Profits Could Be Near Their Peak",
    "pub": "Mon, 21 Dec 2026",
    "src": "en",
    "q": "MU",
