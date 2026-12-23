@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-24 06:26",
+ "ts_kst": "12-24 06:36",
  "n_items": 104,
  "by_source": {
   "kr": 75,
@@ -13,29 +13,18 @@
   "R-LEVERAGE": 14
  },
  "unassigned": 71,
- "alerts": [],
+ "alerts": [
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "한 달 새 반대매매 5300억…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  }
+ ],
  "items": [
-  {
-   "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고 - 연합뉴스",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "용인 SK하이닉스 건설 현장서 끼임 사고…중상으로 병원 이송 - SBS 뉴스",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "용인 SK하이닉스 공사장서 40대 작업자 중상… 리프트 수리 중 끼임 사고 - Chosunbiz",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
   {
    "title": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축 - 연합인포맥스",
    "pub": "Tue, 22 Dec 2026",
@@ -58,6 +47,13 @@
    "agents": []
   },
   {
+   "title": "SK하이닉스, 솔리다임 인수 조건 해제 눈앞…낸드사업 더 유리해진다 - 블로터",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "14거래일 만에 돌아온 외국인…삼전·SK하닉부터 담았다 - 뉴시스",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
@@ -72,6 +68,27 @@
    "agents": [
     "C-BUYBACK"
    ]
+  },
+  {
+   "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고 - 연합뉴스",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "용인 SK하이닉스 건설 현장서 끼임 사고…중상으로 병원 이송 - SBS 뉴스",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "용인 SK하이닉스 공사장서 40대 작업자 중상… 리프트 수리 중 끼임 사고 - Chosunbiz",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
   },
   {
    "title": "[단독] “5년도 부족”…삼성·SK, 메모리 LTA 7년으로 - 서울경제",
@@ -103,13 +120,6 @@
   },
   {
    "title": "SK하이닉스, 2026 미래포럼…\"고객 시선서 새 가능성 찾자\" - 매일경제 마켓",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "삼전, 美반도체 급락에도 1%대 상승마감…SK하이닉스는 0.4%↓(종합) - 연합뉴스",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -165,20 +175,6 @@
    "agents": []
   },
   {
-   "title": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속 - 이투데이",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "삼성전자, 협력사 직원-가족들 6만명 초청 상영회…둠스데이-듄3 본다 - 동아일보",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "전영현 삼성전자 반도체 '턴키' 전략 시험대, 브로드컴 AI 칩 패키징 검증 통과가 관건 - 비즈니스포스트",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
@@ -186,7 +182,21 @@
    "agents": []
   },
   {
+   "title": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속 - 이투데이",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "한 달간 소외된 반도체株…삼성전자·대덕전자·디아이 이익 성장성 '두각' - 뉴스핌",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "삼성전자, 반도체 독주 속 스마트폰 적자 확대..4분기 영업이익 9.3% 하향 전망 - 한국정경신문",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -200,8 +210,8 @@
    "agents": []
   },
   {
-   "title": "삼성전자, 반도체 독주 속 스마트폰 적자 확대..4분기 영업이익 9.3% 하향 전망 - 한국정경신문",
-   "pub": "Wed, 23 Dec 2026",
+   "title": "삼성전자, AI반도체 딥엑스와 협업 사례 소개 - 부산일보",
+   "pub": "Tue, 22 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -515,7 +525,7 @@
    ]
   },
   {
-   "title": "\"한 달 새 반대매매 5300억\"…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
+   "title": "한 달 새 반대매매 5300억…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
    "pub": "Fri, 23 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
@@ -594,6 +604,15 @@
    "agents": []
   },
   {
+   "title": "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Micron Is “Sold Out Until the End of 2028,” per Stephanie Link. Even Micron’s CEO Doesn’t Claim That Much",
    "pub": "Wed, 23 Dec 2026",
    "src": "en",
@@ -613,15 +632,6 @@
   },
   {
    "title": "Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "The China Chip Bill Could Make Micron a “Major Beneficiary.” Slower Chinese Fabs Weaken the Memory Bears’ Best Argument",
    "pub": "Wed, 23 Dec 2026",
    "src": "en",
    "q": "MU",
