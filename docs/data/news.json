@@ -1,23 +1,23 @@
 {
- "ts_kst": "12-24 01:19",
+ "ts_kst": "12-24 01:29",
  "n_items": 104,
  "by_source": {
   "kr": 75,
   "en": 29
  },
  "routed": {
-  "M-CYCLE": 10,
+  "M-CYCLE": 11,
   "C-CHINA": 2,
   "F-ACTIVE": 6,
   "R-LEVERAGE": 14
  },
- "unassigned": 72,
+ "unassigned": 71,
  "alerts": [
   {
    "level": "critical",
    "kw": "반대매매",
    "src": "kr",
-   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
+   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
    "agents": [
     "R-LEVERAGE"
    ]
@@ -398,14 +398,14 @@
    ]
   },
   {
-   "title": "외국인 연속 매도, 13일 만에 멈췄습니다(+107억, 사실상 안 판 날)… 13일 넘게 판 뒤 끝난 16번, 석 달 뒤 12번은 코스피가 더 높았지만 절반은 바로 다시 팔았습니다 - 네이버 프리미엄콘텐츠",
+   "title": "시황｜15조 팔았던 외국인 장 초반 ‘사자’…코스피 5300 눈앞 - OBC 뉴스",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
   },
   {
-   "title": "시황｜15조 팔았던 외국인 장 초반 ‘사자’…코스피 5300 눈앞 - OBC 뉴스",
+   "title": "외국인 연속 매도, 13일 만에 멈췄습니다(+107억, 사실상 안 판 날)… 13일 넘게 판 뒤 끝난 16번, 석 달 뒤 12번은 코스피가 더 높았지만 절반은 바로 다시 팔았습니다 - 네이버 프리미엄콘텐츠",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
@@ -483,17 +483,8 @@
    ]
   },
   {
-   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
-   "pub": "Thu, 15 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
-   "pub": "Tue, 20 Oct 2026",
+   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
+   "pub": "Mon, 23 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -503,6 +494,15 @@
   {
    "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
    "pub": "Sat, 07 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
+   "pub": "Tue, 20 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -605,6 +605,15 @@
    "agents": []
   },
   {
+   "title": "“Absolutely No Slowdown” in Micron’s HBM Pricing, per BofA’s Vivek Arya. NAND’s Cracks Haven’t Reached Micron’s Core",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Is Micron Stock Cheap at Under $810? Here's What Its Valuation Says.",
    "pub": "Wed, 23 Dec 2026",
    "src": "en",
@@ -624,15 +633,6 @@
   },
   {
    "title": "Opinion: DRAM Could See “80 to 100% Year-on-Year Price Revisions,” per BofA’s Vivek Arya. Micron’s Flat Margin Guide Looks Cautious",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Phillip Securities’ $1,800 Target Says Micron’s Selloff Went Too Far",
    "pub": "Wed, 23 Dec 2026",
    "src": "en",
    "q": "MU",
