@@ -1,23 +1,26 @@
 {
- "ts_kst": "12-24 00:38",
- "n_items": 89,
+ "ts_kst": "12-24 00:48",
+ "n_items": 104,
  "by_source": {
-  "kr": 60,
+  "kr": 75,
   "en": 29
  },
  "routed": {
   "M-CYCLE": 12,
   "C-CHINA": 2,
-  "R-LEVERAGE": 14
+  "F-ACTIVE": 6,
+  "R-LEVERAGE": 13
  },
- "unassigned": 61,
+ "unassigned": 71,
  "alerts": [
   {
-   "level": "high",
-   "kw": "적자",
+   "level": "critical",
+   "kw": "반대매매",
    "src": "kr",
-   "title": "삼성전자, '역대급 영업익' 반도체부문 성과급 100% 책정…'적자' 모바일은 25% - 뉴시스",
-   "agents": []
+   "title": "한 달 새 반대매매 5300억…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
+   "agents": [
+    "R-LEVERAGE"
+   ]
   }
  ],
  "items": [
@@ -99,13 +102,6 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스, 2026 미래포럼…\"고객 시선서 새 가능성 찾자\" - 매일경제 마켓",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "SK그룹, 서민금융 지원에 800억 원 출연…SK하이닉스 720억 원 부담 - 동아일보",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
@@ -121,6 +117,13 @@
   },
   {
    "title": "삼성 이어 SK도 미소금융 재원 800억 출연..SK하이닉스 720억 - 한국정경신문",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK하이닉스, 2026 미래포럼…\"고객 시선서 새 가능성 찾자\" - 매일경제 마켓",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -155,15 +158,15 @@
    "agents": []
   },
   {
-   "title": "삼성전자 반도체부문, 오늘 마라톤 전략회의…\"메모리 주도권·파운드리 흑전 정조준\" - 뉴시스",
-   "pub": "Tue, 22 Dec 2026",
+   "title": "[단독] 삼성 파운드리, '1.4나노 원팀' 꾸렸다 - 한국경제",
+   "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "[단독] 삼성 파운드리, '1.4나노 원팀' 꾸렸다 - 한국경제",
-   "pub": "Wed, 23 Dec 2026",
+   "title": "삼성전자 반도체부문, 오늘 마라톤 전략회의…\"메모리 주도권·파운드리 흑전 정조준\" - 뉴시스",
+   "pub": "Tue, 22 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -345,6 +348,123 @@
    "agents": []
   },
   {
+   "title": "코스피 2.21% 급락…외국인 13거래일 연속 순매도 - 서울경제",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수 - 전자신문",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "[마감시황] 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍 - 한국경제",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피 2%대 급반등…외국인 순매수 전환에 5300선 회복 - 전남일보|진일보",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "외국인 ‘14일 연속 팔자’ 올해 두 번째 최장…코스피 연말 반등 이어갈까 - 이투데이",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'(종합) - 매일경제 마켓",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "외국인 연속 매도, 13일 만에 멈췄습니다(+107억, 사실상 안 판 날)… 13일 넘게 판 뒤 끝난 16번, 석 달 뒤 12번은 코스피가 더 높았지만 절반은 바로 다시 팔았습니다 - 네이버 프리미엄콘텐츠",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "시황｜15조 팔았던 외국인 장 초반 ‘사자’…코스피 5300 눈앞 - OBC 뉴스",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "[마감시황] 코스피, 기관 순매수에 5220선 회복…코스닥은 하락 - 브릿지경제",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 외국인 1.1조 순매도에 2%대 하락…5100선 후퇴 - 대한경제",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "[증시분석] 외국인 14거래일 만에 돌아섰다…코스피 5,223, 반등의 시작인가 - 강릉뉴스",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "외국인 230조 팔고 개미는 90조 샀다…언제까지 버텨야 하나 - 머니투데이",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 외국인·기관 매수세에 2%대 급등…코스닥은 소폭 하락 - 뉴스21 통신",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 정책자금·외국인 매수에 0.97% 상승…5223선 마감 - 산경투데이",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환' - SBS 뉴스",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
    "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
    "pub": "Mon, 30 Nov 2026",
    "src": "kr",
@@ -356,6 +476,15 @@
   {
    "title": "증시 급락에 식어가는 빚투 열기…신용잔고 1년來 최저 - 마켓인",
    "pub": "Tue, 01 Dec 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
+   "pub": "Sat, 07 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -381,29 +510,11 @@
    ]
   },
   {
-   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
-   "pub": "Sat, 07 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
    "title": "증시 급락에 강제처분 주식 300억원대로 급증…전장 5배 넘어 - 연합뉴스",
    "pub": "Tue, 10 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": []
-  },
-  {
-   "title": "'빚투' 신용잔고 11개월 만에 25조원 하회 - SBS Biz",
-   "pub": "Tue, 01 Dec 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
   },
   {
    "title": "\"7월 악몽 재현되나\"…폭락장에 다시 고개 든 '반대매매 공포' [분석+] - 한국경제",
@@ -451,7 +562,7 @@
    ]
   },
   {
-   "title": "\"한 달 새 반대매매 5300억\"…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
+   "title": "한 달 새 반대매매 5300억…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
    "pub": "Fri, 23 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
@@ -476,6 +587,13 @@
    "agents": [
     "R-LEVERAGE"
    ]
+  },
+  {
+   "title": "하락 일단 멈췄지만 … 코스피 빚투는 부담 - 매일경제 마켓",
+   "pub": "Fri, 16 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": []
   },
   {
    "title": "Is Micron Stock Cheap at Under $810? Here's What Its Valuation Says.",
@@ -521,121 +639,6 @@
    "agents": [
     "M-CYCLE"
    ]
-  },
-  {
-   "title": "Micron vs. Sandisk: Which Memory Stock Has the Edge?",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron’s Chinese Rival Is Worth $376 Billion, Even Nearly 40% Below Its High",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Nvidia vs. Micron: What Is the AI Stock You Want to Own in 2027 (and Beyond)?",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron at $775: Why HBM4 Pricing Points to $1,200",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "The S&P 500 could hit 8,300 in 2027 — and your portfolio could still get 'smoked'",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "Congress Sends the Match Act to Trump by a Veto-Proof Margin. That’s Bad News for ASML’s China Sales",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "European stocks inch higher as oil price slide lifts travel stocks",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML Just Issued a Major Warning on the MATCH Act -- and It Could Be Great News for Micron Investors",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "ASML vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Trump signals skepticism on chip export bill in WSJ interview",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Here's Why ASML (ASML) Fell More Than Broader Market",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML (ENXTAM:ASML) Stock May Look Stretched Following Trillion Dollar Company Talk",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML China export curbs outlook: scenarios, odds, and key triggers",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5%",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
   }
  ],
  "guards": {
