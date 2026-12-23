@@ -1,35 +1,30 @@
 {
- "ts_kst": "12-24 06:56",
- "n_items": 103,
+ "ts_kst": "12-24 07:06",
+ "n_items": 104,
  "by_source": {
-  "kr": 74,
+  "kr": 75,
   "en": 29
  },
  "routed": {
   "C-BUYBACK": 1,
-  "M-CYCLE": 12,
+  "M-CYCLE": 11,
   "C-CHINA": 2,
-  "F-ACTIVE": 6,
+  "F-ACTIVE": 5,
   "R-LEVERAGE": 14
  },
- "unassigned": 69,
+ "unassigned": 71,
  "alerts": [
   {
-   "level": "high",
-   "kw": "적자",
+   "level": "info",
+   "kw": "자사주+매입",
    "src": "kr",
-   "title": "삼성전자, 반도체 독주 속 스마트폰 적자 확대..4분기 영업이익 9.3% 하향 전망 - 한국정경신문",
-   "agents": []
+   "title": "자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’ - 이데일리",
+   "agents": [
+    "C-BUYBACK"
+   ]
   }
  ],
  "items": [
-  {
-   "title": "SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다 - 에너지경제신문",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
   {
    "title": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축 - 연합인포맥스",
    "pub": "Tue, 22 Dec 2026",
@@ -38,8 +33,15 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스, 美 실리콘밸리에 AI 반도체 실증시설 구축 - 이투데이",
+   "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축 - 연합뉴스",
    "pub": "Tue, 22 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다 - 기후에너지데이터뱅크",
+   "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -59,7 +61,7 @@
    "agents": []
   },
   {
-   "title": "자사주 매입 100조면 뭐하나…38조는 삼전닉스 직원용 - 이데일리",
+   "title": "자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’ - 이데일리",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -124,8 +126,8 @@
    "agents": []
   },
   {
-   "title": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속 - 이투데이",
-   "pub": "Tue, 22 Dec 2026",
+   "title": "\"삼성전자·SK하이닉스, 메모리 기초기술 공동 연구해야\" - 연합인포맥스",
+   "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -173,8 +175,22 @@
    "agents": []
   },
   {
+   "title": "삼성전자 DS ’디펙트 에이전트’가 바꾸는 반도체 수율 관리 By FinancialPost - Investing.com 한국어",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
    "title": "전영현 삼성전자 반도체 '턴키' 전략 시험대, 브로드컴 AI 칩 패키징 검증 통과가 관건 - 비즈니스포스트",
    "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속 - 이투데이",
+   "pub": "Tue, 22 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -201,8 +217,8 @@
    "agents": []
   },
   {
-   "title": "삼성전자, AI반도체 딥엑스와 협업 사례 소개 - 부산일보",
-   "pub": "Tue, 22 Dec 2026",
+   "title": "삼성전자 반도체, 내년 영업익 500조원 후반대? - 아이뉴스24",
+   "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
@@ -216,13 +232,6 @@
   },
   {
    "title": "삼성전자 반도체 하반기 성과급 100%…스마트폰은 25% - 매일일보",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
-   "title": "[게시판] 삼성전자 반도체, 협력사 임직원·가족 초청 영화관람 행사 - 연합뉴스",
    "pub": "Tue, 22 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -397,6 +406,13 @@
    "agents": []
   },
   {
+   "title": "[마감시황] 코스피, 기관 순매수에 5220선 회복…코스닥은 하락 - 브릿지경제",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
    "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'(종합) - 매일경제 마켓",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
@@ -404,13 +420,6 @@
    "agents": [
     "F-ACTIVE"
    ]
-  },
-  {
-   "title": "[마감시황] 코스피, 기관 순매수에 5220선 회복…코스닥은 하락 - 브릿지경제",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
   },
   {
    "title": "[증시분석] 외국인 14거래일 만에 돌아섰다…코스피 5,223, 반등의 시작인가 - 강릉뉴스",
@@ -441,14 +450,11 @@
    "agents": []
   },
   {
-   "title": "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤 - 주간동아",
-   "pub": "Fri, 18 Dec 2026",
+   "title": "코스피, 美 반도체 급락 뚫고 반등…외국인 ‘매수 전환’에 5220선 상승 마감 - 더나은미래",
+   "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE",
-    "M-CYCLE"
-   ]
+   "agents": []
   },
   {
    "title": "코스피, 외국인·기관 매수세에 2%대 급등…코스닥은 소폭 하락 - 뉴스21 통신",
@@ -626,15 +632,6 @@
   },
   {
    "title": "Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "The China Chip Bill Could Make Micron a “Major Beneficiary.” Slower Chinese Fabs Weaken the Memory Bears’ Best Argument",
    "pub": "Wed, 23 Dec 2026",
    "src": "en",
    "q": "MU",
