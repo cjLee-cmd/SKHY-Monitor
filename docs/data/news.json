@@ -1,23 +1,23 @@
 {
- "ts_kst": "12-24 01:09",
+ "ts_kst": "12-24 01:19",
  "n_items": 104,
  "by_source": {
   "kr": 75,
   "en": 29
  },
  "routed": {
-  "M-CYCLE": 11,
+  "M-CYCLE": 10,
   "C-CHINA": 2,
   "F-ACTIVE": 6,
   "R-LEVERAGE": 14
  },
- "unassigned": 71,
+ "unassigned": 72,
  "alerts": [
   {
    "level": "critical",
    "kw": "반대매매",
    "src": "kr",
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
+   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
    "agents": [
     "R-LEVERAGE"
    ]
@@ -214,13 +214,6 @@
    "agents": []
   },
   {
-   "title": "삼성전자 반도체, 내년 영업익 500조원 후반대? - 아이뉴스24",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "삼성전자 반도체",
-   "agents": []
-  },
-  {
    "title": "삼성전자, 반도체 전략회의 돌입…HBM 왕좌 탈환·파운드리 반등 과제 [반도체레이다] - 디지털데일리",
    "pub": "Wed, 23 Dec 2026",
    "src": "kr",
@@ -231,6 +224,13 @@
   },
   {
    "title": "삼성전자 반도체 하반기 성과급 100%…스마트폰은 25% - 매일일보",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "[게시판] 삼성전자 반도체, 협력사 임직원·가족 초청 영화관람 행사 - 연합뉴스",
    "pub": "Tue, 22 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -412,13 +412,6 @@
    "agents": []
   },
   {
-   "title": "[마감시황] 코스피, 기관 순매수에 5220선 회복…코스닥은 하락 - 브릿지경제",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
    "title": "코스피, 외국인 1.1조 순매도에 2%대 하락…5100선 후퇴 - 대한경제",
    "pub": "Tue, 22 Dec 2026",
    "src": "kr",
@@ -426,6 +419,13 @@
    "agents": [
     "F-ACTIVE"
    ]
+  },
+  {
+   "title": "[마감시황] 코스피, 기관 순매수에 5220선 회복…코스닥은 하락 - 브릿지경제",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "[증시분석] 외국인 14거래일 만에 돌아섰다…코스피 5,223, 반등의 시작인가 - 강릉뉴스",
@@ -492,8 +492,8 @@
    ]
   },
   {
-   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
-   "pub": "Sat, 07 Nov 2026",
+   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
+   "pub": "Tue, 20 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -501,8 +501,8 @@
    ]
   },
   {
-   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
-   "pub": "Tue, 20 Oct 2026",
+   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
+   "pub": "Sat, 07 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -535,8 +535,8 @@
    ]
   },
   {
-   "title": "\"한 달 새 반대매매 5300억\"…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
-   "pub": "Fri, 23 Oct 2026",
+   "title": "\"반대매매에 빚투 청산까지…증시 급락에 증권사 '이중고'\" - 비즈월드",
+   "pub": "Thu, 29 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -553,26 +553,8 @@
    ]
   },
   {
-   "title": "\"반대매매에 빚투 청산까지…증시 급락에 증권사 '이중고'\" - 비즈월드",
-   "pub": "Thu, 29 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
    "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
    "pub": "Thu, 15 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "코스피 반등에 예탁금 89조원…신용잔고는 10거래일째 감소 - 더트래커",
-   "pub": "Wed, 02 Dec 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -589,13 +571,38 @@
    ]
   },
   {
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
-   "pub": "Tue, 27 Oct 2026",
+   "title": "\"한 달 새 반대매매 5300억\"…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
+   "pub": "Fri, 23 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
     "R-LEVERAGE"
    ]
+  },
+  {
+   "title": "코스피 반등에 예탁금 89조원…신용잔고는 10거래일째 감소 - 더트래커",
+   "pub": "Wed, 02 Dec 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
+   "pub": "Thu, 15 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "The Potential 2027 Market Superstar Nobody Is Talking About",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": []
   },
   {
    "title": "Is Micron Stock Cheap at Under $810? Here's What Its Valuation Says.",
@@ -626,15 +633,6 @@
   },
   {
    "title": "Phillip Securities’ $1,800 Target Says Micron’s Selloff Went Too Far",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Two Memory Cycles, One Verdict: Owning Micron or SanDisk Into Q2 2027",
    "pub": "Wed, 23 Dec 2026",
    "src": "en",
    "q": "MU",
