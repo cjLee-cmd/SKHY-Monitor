@@ -1,29 +1,18 @@
 {
- "ts_kst": "12-25 02:21",
- "n_items": 105,
+ "ts_kst": "12-25 02:31",
+ "n_items": 90,
  "by_source": {
-  "kr": 75,
+  "kr": 60,
   "en": 30
  },
  "routed": {
   "C-BUYBACK": 1,
   "M-CYCLE": 12,
   "C-CHINA": 2,
-  "F-ACTIVE": 6,
-  "R-LEVERAGE": 14
+  "F-ACTIVE": 6
  },
- "unassigned": 70,
- "alerts": [
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  }
- ],
+ "unassigned": 69,
+ "alerts": [],
  "items": [
   {
    "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자 - 경향신문",
@@ -161,14 +150,14 @@
    "agents": []
   },
   {
-   "title": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹 - 한국경제",
+   "title": "미국 중국 무역휴전 연장 뒤로 반도체 공급망 '세력 다툼' 지속, 삼성전자·SK하이닉스 이중고 - 비즈니스포스트",
    "pub": "Thu, 24 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
    "agents": []
   },
   {
-   "title": "미국 중국 무역휴전 연장 뒤로 반도체 공급망 '세력 다툼' 지속, 삼성전자·SK하이닉스 이중고 - 비즈니스포스트",
+   "title": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹 - 한국경제",
    "pub": "Thu, 24 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -468,139 +457,6 @@
    ]
   },
   {
-   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
-   "pub": "Mon, 30 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
-   "pub": "Sat, 07 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "증시 급락에 식어가는 빚투 열기…신용잔고 1년來 최저 - 마켓인",
-   "pub": "Tue, 01 Dec 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "‘34조 빚투’ 증시 반등 없는 급락···반대매매 ‘도미노’ 공포 확산 - 시사저널e",
-   "pub": "Thu, 15 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
-   "pub": "Tue, 20 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "증시 급락에 강제처분 주식 300억원대로 급증…전장 5배 넘어 - 연합뉴스",
-   "pub": "Tue, 10 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": []
-  },
-  {
-   "title": "\"7월 악몽 재현되나\"…폭락장에 다시 고개 든 '반대매매 공포' [분석+] - 한국경제",
-   "pub": "Fri, 16 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "\"반대매매에 빚투 청산까지…증시 급락에 증권사 '이중고'\" - 비즈월드",
-   "pub": "Thu, 29 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "증시 불확실성에 ‘빚투’ 감소…신용잔고 25조원 밑돌아 - 전남일보|진일보",
-   "pub": "Mon, 30 Nov 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
-   "pub": "Fri, 31 Jul 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
-   "pub": "Thu, 15 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "\"한 달 새 반대매매 5300억\"…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
-   "pub": "Fri, 23 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "코스피 반등에 예탁금 89조원…신용잔고는 10거래일째 감소 - 더트래커",
-   "pub": "Wed, 02 Dec 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
-   "pub": "Thu, 15 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
-   "pub": "Tue, 27 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
    "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
    "pub": "Thu, 24 Dec 2026",
    "src": "en",
@@ -642,6 +498,121 @@
    "agents": [
     "M-CYCLE"
    ]
+  },
+  {
+   "title": "Why History Is the Enemy of Micron Stock Investors",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Timely Shift to Overweight Position in Micron Technology (MU) Captures Pre-Earnings Rebound",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Memory Buyers Are Reportedly Signing 7-Year Deals, and Micron Stock Is Still 36% Off Its High",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Opinion: “Big Short” Trio Sees SK Hynix “Finally Break Out, Even as US Tech Stalls” in 2027. Why Not Micron?",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Jim Cramer: Lower DRAM Prices “Would Really Help” Apple. Micron Owners Are Rooting for the Opposite",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "The Price at Which ASML Stock Looks Like a Buy to Me After Its Drop of About a Third",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "US-China Trade Truce Faces Chip Export Control Pushback",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Stock Edges Higher; Customers in China Took 23% of Its System Sales",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Stock Alert: Why the Match Act Could Be Bad News for ASML and Its Peers",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML Bears Have Cramer’s Ear, Yet I’m Still Buying the Pullback",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
+  },
+  {
+   "title": "ASML sends blunt warning as Congress targets its China business",
+   "pub": "Wed, 23 Dec 2026",
+   "src": "en",
+   "q": "ASML",
+   "agents": []
   }
  ],
  "guards": {
