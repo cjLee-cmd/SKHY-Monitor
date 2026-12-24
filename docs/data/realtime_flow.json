@@ -1,17 +1,17 @@
 {
- "ts_kst": "12-24 18:20",
+ "ts_kst": "12-24 18:31",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
-   "price": 183800.0,
-   "chg_pct": 1.66,
+   "price": 183700.0,
+   "chg_pct": 1.6,
    "slot": "5",
    "foreign_qty": -197000.0,
-   "foreign_eok": -362.1,
+   "foreign_eok": -361.9,
    "inst_qty": 1367000.0,
-   "inst_eok": 2512.5,
+   "inst_eok": 2511.2,
    "retail_qty": -1170000.0,
-   "retail_eok": -2150.5,
+   "retail_eok": -2149.3,
    "slots": [
     {
      "slot": "5",
@@ -83,11 +83,6 @@
  "method": "KIS investor-trend-estimate / HHPTJ04160200 / MKSC_SHRN_ISCD",
  "triggers": [],
  "log": [
-  {
-   "ts": "12-04 10:04",
-   "samsung": 1497.9,
-   "hynix": 3047.4
-  },
   {
    "ts": "12-04 10:15",
    "samsung": 1497.9,
@@ -2909,6 +2904,11 @@
   {
    "ts": "12-24 18:20",
    "samsung": -362.1,
+   "hynix": -2295.2
+  },
+  {
+   "ts": "12-24 18:31",
+   "samsung": -361.9,
    "hynix": -2295.2
   }
  ]
