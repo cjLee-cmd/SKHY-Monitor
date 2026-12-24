@@ -1,68 +1,68 @@
 {
- "ts_kst": "12-25 03:02",
- "score": 12.9,
+ "ts_kst": "12-25 06:50",
+ "score": 10.0,
  "verdict": "정당한 재평가",
  "components": {
   "A_통계극단성": 0,
   "B_체인동조성": 0.0,
   "C_펀더멘털배율": 0,
-  "D_역사되돌림": 12.9
+  "D_역사되돌림": 10.0
  },
  "targets": {
   "삼성전자": {
    "name": "삼성전자",
-   "cum": -2.59,
+   "cum": 2.68,
    "sd": 5.0,
-   "z": -0.37,
-   "n_episodes": 10,
+   "z": 0.38,
+   "n_episodes": 1,
    "forward": {
     "5": {
-     "mean": 1.69,
-     "median": -1.5,
-     "up_rate": 40
+     "mean": 3.17,
+     "median": 3.17,
+     "up_rate": 100
     },
     "20": {
-     "mean": 6.97,
-     "median": 2.63,
-     "up_rate": 60
+     "mean": -5.03,
+     "median": -5.03,
+     "up_rate": 0
     },
     "60": {
-     "mean": 19.63,
-     "median": 10.71,
-     "up_rate": 60
+     "mean": 9.5,
+     "median": 9.5,
+     "up_rate": 100
     }
    }
   },
   "SK하이닉스": {
    "name": "SK하이닉스",
-   "cum": -5.61,
-   "sd": 5.94,
-   "z": -0.67,
-   "n_episodes": 13,
+   "cum": -0.34,
+   "sd": 5.93,
+   "z": -0.04,
+   "n_episodes": 3,
    "forward": {
     "5": {
-     "mean": 5.2,
-     "median": 5.46,
-     "up_rate": 69
+     "mean": 10.9,
+     "median": 10.94,
+     "up_rate": 100
     },
     "20": {
-     "mean": 11.16,
-     "median": 2.6,
-     "up_rate": 69
+     "mean": 31.29,
+     "median": 18.42,
+     "up_rate": 100
     },
     "60": {
-     "mean": 53.18,
-     "median": 43.35,
-     "up_rate": 69
+     "mean": 39.6,
+     "median": 37.12,
+     "up_rate": 100
     }
    }
   }
  },
  "chain": {
-  "삼성전자": -2.59,
-  "SK하이닉스": -5.61,
+  "삼성전자": 2.68,
+  "SK하이닉스": -0.34,
   "마이크론": -1.77,
-  "TSMC": 0.33,
+  "TSMC": 0.29,
   "ASML": -0.4,
   "필라델피아반도체": 0.83,
   "엔비디아": 5.11
@@ -76,10 +76,10 @@
   "updated": "2026-07-28"
  },
  "detail": {
-  "z_min": -0.67,
-  "drop_avg": 4.1,
-  "fundamental_ratio": 0.53,
+  "z_min": -0.04,
+  "drop_avg": 1.17,
+  "fundamental_ratio": 0.15,
   "chain_negative": "0/5"
  },
- "caveat": "역사 표본 13개로 매우 작음. 확률이 아니라 재검토 신호로 해석할 것."
+ "caveat": "역사 표본 3개로 매우 작음. 확률이 아니라 재검토 신호로 해석할 것."
 }
