@@ -1,30 +1,19 @@
 {
- "ts_kst": "12-25 20:41",
- "n_items": 102,
+ "ts_kst": "12-25 20:53",
+ "n_items": 103,
  "by_source": {
-  "kr": 73,
+  "kr": 74,
   "en": 29
  },
  "routed": {
-  "C-BUYBACK": 1,
   "M-CYCLE": 14,
   "P-ADR": 1,
   "C-CHINA": 3,
   "F-ACTIVE": 8,
   "R-LEVERAGE": 14
  },
- "unassigned": 62,
- "alerts": [
-  {
-   "level": "info",
-   "kw": "자사주+매입",
-   "src": "kr",
-   "title": "자사주 매입 100조면 뭐하나…38조는 삼전닉스 직원용 - 이데일리",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  }
- ],
+ "unassigned": 64,
+ "alerts": [],
  "items": [
   {
    "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합) - 연합뉴스",
@@ -55,36 +44,11 @@
    "agents": []
   },
   {
-   "title": "삼성전자는 28일ㆍSK하이닉스는 내년…‘선배당 후기준일’ 변경에 달라진 배당 공식 - 매일일보",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오] - 매일경제 마켓",
    "pub": "Fri, 25 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
-  },
-  {
-   "title": "자사주 매입 100조면 뭐하나…38조는 삼전닉스 직원용 - 이데일리",
-   "pub": "Wed, 23 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "C-BUYBACK"
-   ]
-  },
-  {
-   "title": "하늘 위에서도 HBM 전쟁···SK하이닉스, 전용기 유지비만 209억 쓴다 - 뉴스웨이",
-   "pub": "Thu, 24 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
   },
   {
    "title": "\"삼성전자, 새해 HBM 매출 1위\" - 지디넷코리아",
@@ -104,6 +68,13 @@
     "M-CYCLE",
     "P-ADR"
    ]
+  },
+  {
+   "title": "삼성, 차세대 CXL 메모리 국내 출하 착수…SK와 상용화 경쟁 - 뉴스핌",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
   },
   {
    "title": "\"하닉 1년차 성과급 4억이라는데\"… 공채 10명중 3명이 중고신입 - 매일경제",
@@ -136,6 +107,22 @@
   {
    "title": "SK하이닉스, 'SK' 두 글자 쓰는 데 내년 6532억 낸다 - 조세일보",
    "pub": "Thu, 24 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "美 규제에 SK하이닉스 떠난 뉴욕…13일 만에 마이크론이 깃발 꽂았다[biz-플러스] - 서울경제",
+   "pub": "Fri, 25 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진 - 조선일보",
+   "pub": "Wed, 23 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -226,6 +213,13 @@
   },
   {
    "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명 - 뉴스핌",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "삼성전자, 반도체 협력사 임직원·가족 6만명에 영화 선물 - 딜사이트",
    "pub": "Tue, 22 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -554,8 +548,8 @@
    ]
   },
   {
-   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
-   "pub": "Thu, 15 Oct 2026",
+   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
+   "pub": "Fri, 31 Jul 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -563,8 +557,8 @@
    ]
   },
   {
-   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
-   "pub": "Fri, 31 Jul 2026",
+   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
+   "pub": "Thu, 15 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -645,15 +639,6 @@
   },
   {
    "title": "Here's What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027",
-   "pub": "Thu, 24 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron Takes 9.6% Wolfspeed Stake for $200 Million. What Does It Get?",
    "pub": "Thu, 24 Dec 2026",
    "src": "en",
    "q": "MU",
