@@ -1,22 +1,23 @@
 {
- "ts_kst": "12-27 13:47",
- "n_items": 103,
+ "ts_kst": "12-27 13:56",
+ "n_items": 102,
  "by_source": {
-  "kr": 73,
+  "kr": 72,
   "en": 30
  },
  "routed": {
   "M-CYCLE": 15,
+  "P-ADR": 1,
   "C-CHINA": 2,
   "F-ACTIVE": 6,
   "R-LEVERAGE": 14
  },
- "unassigned": 66,
+ "unassigned": 64,
  "alerts": [],
  "items": [
   {
-   "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시 - SK hynix",
-   "pub": "Sat, 26 Dec 2026",
+   "title": "SK하이닉스, HBM4E 8단 업계 첫 양산 시작…차세대 메모리 경쟁 고조 - 경향신문",
+   "pub": "Sun, 27 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": [
@@ -24,11 +25,13 @@
    ]
   },
   {
-   "title": "메모리에 연료전지·ESS 넣어 실증…SK하이닉스, 美 테스트베드 갖춘다 [biz-플러스] - 서울경제",
+   "title": "美선 44% 더 비싼 SK하이닉스…ADR 상장에도 본주와 격차 여전 [마켓시그널] - 서울경제",
    "pub": "Sun, 27 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": []
+   "agents": [
+    "P-ADR"
+   ]
   },
   {
    "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더] - 세계일보",
@@ -101,6 +104,15 @@
    "agents": []
   },
   {
+   "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시 - SK hynix",
+   "pub": "Sat, 26 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "SK하이닉스, 7세대 HBM4E 개발 완료…8단 첫 양산 개시(종합) - 연합뉴스",
    "pub": "Sun, 27 Dec 2026",
    "src": "kr",
@@ -111,15 +123,6 @@
   },
   {
    "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 - JTBC",
-   "pub": "Sun, 27 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "SK하이닉스, HBM4E 8단 업계 첫 양산 시작…차세대 메모리 경쟁 고조 - 경향신문",
    "pub": "Sun, 27 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -332,8 +335,8 @@
    "agents": []
   },
   {
-   "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까 - 매일경제 마켓",
-   "pub": "Fri, 25 Dec 2026",
+   "title": "코스피 외국인 비중 8개월만에 최저…새해는 어떨까 - SBS 뉴스",
+   "pub": "Sat, 26 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
@@ -376,26 +379,17 @@
    "agents": []
   },
   {
-   "title": "코스피 외국인 보유 비중 37.27%, 8개월 만에 최저…이달 11.5조원 순매도 - 톱뉴스",
-   "pub": "Sat, 26 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
-   "title": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 - 자본시장뉴스",
-   "pub": "Sat, 26 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
-  },
-  {
    "title": "코스피 2.21% 급락…외국인 13거래일 연속 순매도 - 서울경제",
    "pub": "Wed, 23 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 외국인 보유 비중 37.27%, 8개월 만에 최저…이달 11.5조원 순매도 - 톱뉴스",
+   "pub": "Sat, 26 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": [
@@ -408,6 +402,15 @@
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
+  },
+  {
+   "title": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향 - 자본시장뉴스",
+   "pub": "Sat, 26 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
   },
   {
    "title": "코스피, 외국인 1.1조 순매도에 2%대 하락…5100선 후퇴 - 대한경제",
@@ -426,20 +429,6 @@
    "agents": []
   },
   {
-   "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이 - 모바일한경",
-   "pub": "Thu, 24 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
-   "title": "외국인 코스피서 11조 5,000억 원 팔았다…삼성전자 외국인 지분율 17년래 최저 - 제민일보",
-   "pub": "Sat, 26 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
-  },
-  {
    "title": "외국인 코스피 순매도 231조원대…연간 최대 - 제주교통복지신문",
    "pub": "Sun, 27 Dec 2026",
    "src": "kr",
@@ -447,6 +436,13 @@
    "agents": [
     "F-ACTIVE"
    ]
+  },
+  {
+   "title": "외국인 코스피서 11조 5,000억 원 팔았다…삼성전자 외국인 지분율 17년래 최저 - 제민일보",
+   "pub": "Sat, 26 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
   },
   {
    "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
@@ -635,6 +631,15 @@
   },
   {
    "title": "Opinion: Micron Is 2026’s Most Beaten-Down Top-Quality High-Growth Name, Investor Says. The $1,600 Math Only Needs Earnings to Hold",
+   "pub": "Sat, 26 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance",
    "pub": "Sat, 26 Dec 2026",
    "src": "en",
    "q": "MU",
