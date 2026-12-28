@@ -1,71 +1,71 @@
 {
- "ts_kst": "12-28 20:15",
- "score": 13.2,
+ "ts_kst": "12-29 05:37",
+ "score": 25.0,
  "verdict": "정당한 재평가",
  "components": {
   "A_통계극단성": 0,
-  "B_체인동조성": 0.0,
+  "B_체인동조성": 5.0,
   "C_펀더멘털배율": 0,
-  "D_역사되돌림": 13.2
+  "D_역사되돌림": 20
  },
  "targets": {
   "삼성전자": {
    "name": "삼성전자",
-   "cum": -1.16,
-   "sd": 4.99,
-   "z": -0.16,
-   "n_episodes": 8,
+   "cum": 2.68,
+   "sd": 5.0,
+   "z": 0.38,
+   "n_episodes": 1,
    "forward": {
     "5": {
-     "mean": 2.0,
-     "median": 0.19,
-     "up_rate": 50
+     "mean": -2.71,
+     "median": -2.71,
+     "up_rate": 0
     },
     "20": {
-     "mean": 7.48,
-     "median": 5.66,
-     "up_rate": 75
+     "mean": 0.36,
+     "median": 0.36,
+     "up_rate": 100
     },
     "60": {
-     "mean": 20.3,
-     "median": 10.71,
-     "up_rate": 62
+     "mean": -3.43,
+     "median": -3.43,
+     "up_rate": 0
     }
    }
   },
   "SK하이닉스": {
    "name": "SK하이닉스",
-   "cum": -3.65,
+   "cum": -0.34,
    "sd": 5.93,
-   "z": -0.44,
-   "n_episodes": 7,
+   "z": -0.04,
+   "n_episodes": 3,
    "forward": {
     "5": {
-     "mean": 8.38,
-     "median": 6.71,
-     "up_rate": 86
+     "mean": 4.91,
+     "median": 2.0,
+     "up_rate": 100
     },
     "20": {
-     "mean": 15.29,
-     "median": 8.08,
-     "up_rate": 57
+     "mean": 26.77,
+     "median": 18.42,
+     "up_rate": 100
     },
     "60": {
-     "mean": 32.7,
-     "median": 33.89,
-     "up_rate": 71
+     "mean": 29.96,
+     "median": 37.12,
+     "up_rate": 67
     }
    }
   }
  },
  "chain": {
-  "삼성전자": -1.16,
-  "SK하이닉스": -3.65,
-  "마이크론": -1.77,
-  "TSMC": 0.29,
-  "ASML": -0.4,
-  "필라델피아반도체": 0.83,
-  "엔비디아": 5.11
+  "삼성전자": 2.68,
+  "SK하이닉스": -0.34,
+  "마이크론": -3.38,
+  "TSMC": -0.71,
+  "ASML": 2.52,
+  "필라델피아반도체": -0.35,
+  "엔비디아": 0.98
  },
  "threat": {
   "source": "CXMT (중국 창신메모리)",
@@ -76,10 +76,10 @@
   "updated": "2026-07-28"
  },
  "detail": {
-  "z_min": -0.44,
-  "drop_avg": 2.4,
-  "fundamental_ratio": 0.31,
-  "chain_negative": "0/5"
+  "z_min": -0.04,
+  "drop_avg": 1.17,
+  "fundamental_ratio": 0.15,
+  "chain_negative": "1/5"
  },
- "caveat": "역사 표본 8개로 매우 작음. 확률이 아니라 재검토 신호로 해석할 것."
+ "caveat": "역사 표본 3개로 매우 작음. 확률이 아니라 재검토 신호로 해석할 것."
 }
