@@ -1,18 +1,119 @@
 {
- "ts_kst": "12-29 07:16",
- "n_items": 89,
+ "ts_kst": "12-29 07:26",
+ "n_items": 104,
  "by_source": {
-  "kr": 59,
+  "kr": 74,
   "en": 30
  },
  "routed": {
   "M-CYCLE": 14,
   "P-ADR": 1,
   "C-CHINA": 2,
-  "F-ACTIVE": 1
+  "F-ACTIVE": 1,
+  "R-LEVERAGE": 14
  },
- "unassigned": 71,
- "alerts": [],
+ "unassigned": 72,
+ "alerts": [
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "신용융자 꿈틀·반대매매 급감, 당국 '140%룰' 복구 무게 - 머니투데이",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "빚투 다시 꿈틀, 신용융자 잔고 26조원…내년 1월 말 반대매매 변수 - 톱스타뉴스",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "\"반대매매에 빚투 청산까지…증시 급락에 증권사 '이중고'\" - 비즈월드",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "\"7월 악몽 재현되나\"…폭락장에 다시 고개 든 '반대매매 공포' [분석+] - 한국경제",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "'빚투' 두 달 새 7조 늘었는데…증시 급락에 반대매매 '비상' - 비즈워치",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "level": "critical",
+   "kw": "반대매매",
+   "src": "kr",
+   "title": "\"한 달 새 반대매매 5300억\"…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  }
+ ],
  "items": [
   {
    "title": "SK하이닉스, 차세대 HBM4E 8단 제품 양산 개시 - YTN 사이언스",
@@ -31,8 +132,8 @@
    "agents": []
   },
   {
-   "title": "코스피 프리마켓, 반도체 대형주 하락 출발…삼성전자·SK하이닉스 약세 - 제민일보",
-   "pub": "Sun, 27 Dec 2026",
+   "title": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세 - MBC 뉴스",
+   "pub": "Mon, 28 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -411,7 +512,7 @@
    "agents": []
   },
   {
-   "title": "올해만 230조 넘게 팔아치운 외국인…‘이 숫자’ 때문에 믿질 못한다 - 매일경제",
+   "title": "올해만 230조 넘게 팔아치운 외국인…‘이 숫자’ 때문에 믿질 못한다 - 매일경제 마켓",
    "pub": "Mon, 28 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
@@ -444,6 +545,139 @@
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
+  },
+  {
+   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
+   "pub": "Mon, 23 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "신용융자 꿈틀·반대매매 급감, 당국 '140%룰' 복구 무게 - 머니투데이",
+   "pub": "Thu, 24 Dec 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "빚투 다시 꿈틀, 신용융자 잔고 26조원…내년 1월 말 반대매매 변수 - 톱스타뉴스",
+   "pub": "Sat, 26 Dec 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "[머니플로우] 하락장에 \"빚투 겁난다\" 신용 잔고 13개월만에 최저 - 연합뉴스",
+   "pub": "Fri, 27 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": []
+  },
+  {
+   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
+   "pub": "Sat, 07 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "증시 급락에 식어가는 빚투 열기…신용잔고 1년來 최저 - 마켓인",
+   "pub": "Tue, 01 Dec 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
+   "pub": "Tue, 20 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "\"반대매매에 빚투 청산까지…증시 급락에 증권사 '이중고'\" - 비즈월드",
+   "pub": "Thu, 29 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "\"7월 악몽 재현되나\"…폭락장에 다시 고개 든 '반대매매 공포' [분석+] - 한국경제",
+   "pub": "Fri, 16 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "'빚투' 두 달 새 7조 늘었는데…증시 급락에 반대매매 '비상' - 비즈워치",
+   "pub": "Thu, 15 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
+   "pub": "Thu, 15 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
+   "pub": "Fri, 31 Jul 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "\"한 달 새 반대매매 5300억\"…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
+   "pub": "Fri, 23 Oct 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
+   "title": "'빚투' 신용잔고 11개월 만에 25조원 하회 - SBS Biz",
+   "pub": "Tue, 01 Dec 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
   },
   {
    "title": "Chip stocks are booming, but are they predictable?",
@@ -496,119 +730,6 @@
    "agents": [
     "M-CYCLE"
    ]
-  },
-  {
-   "title": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory’s Boom Still Trails Nvidia’s",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "Here’s What Positions ASML Holding N.V. (ASML) for Multi-Year Returns",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
-   "pub": "Sun, 27 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Cramer Hates the Setup, Washington Wants Rules, and I’m Still Buying ASML on Red Days",
-   "pub": "Fri, 25 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "The Chip Bill Means “a 10 to 20 Percent Revenue Impact” to ASML. Its 30% DUV Expansion Says Otherwise. Who’s Right?",
-   "pub": "Fri, 25 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": [
-    "C-CHINA"
-   ]
-  },
-  {
-   "title": "ASML Plans Lobbying Blitz to Protect $100 Million Chipmaking Machines in China",
-   "pub": "Thu, 24 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Micron Falls 2% as Trump Lets China Chip Export Bill Become Law, Calling It “Hostile and Insulting”",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Greenland Mines Calls on Chipmakers to Back New Rare Earth Supply Amid China Export Concerns",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
-   "pub": "Sun, 27 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
-   "pub": "Sun, 27 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”",
-   "pub": "Sat, 26 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "en",
-   "q": "TSM",
-   "agents": []
   }
  ],
  "guards": {
