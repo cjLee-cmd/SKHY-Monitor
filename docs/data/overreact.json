@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-28 11:48",
+ "ts_kst": "12-28 11:58",
  "score": 15.4,
  "verdict": "정당한 재평가",
  "components": {
@@ -11,23 +11,23 @@
  "targets": {
   "삼성전자": {
    "name": "삼성전자",
-   "cum": -0.11,
+   "cum": 0.17,
    "sd": 4.99,
-   "z": -0.02,
+   "z": 0.02,
    "n_episodes": 6,
    "forward": {
     "5": {
-     "mean": 1.59,
+     "mean": 1.02,
      "median": -0.42,
      "up_rate": 50
     },
     "20": {
-     "mean": 6.85,
+     "mean": 6.96,
      "median": 5.66,
      "up_rate": 83
     },
     "60": {
-     "mean": 27.79,
+     "mean": 28.61,
      "median": 31.85,
      "up_rate": 67
     }
@@ -35,23 +35,23 @@
   },
   "SK하이닉스": {
    "name": "SK하이닉스",
-   "cum": -2.63,
+   "cum": -2.12,
    "sd": 5.93,
-   "z": -0.31,
+   "z": -0.25,
    "n_episodes": 7,
    "forward": {
     "5": {
-     "mean": 9.18,
+     "mean": 8.33,
      "median": 6.71,
      "up_rate": 100
     },
     "20": {
-     "mean": 21.39,
-     "median": 28.51,
+     "mean": 21.28,
+     "median": 27.73,
      "up_rate": 71
     },
     "60": {
-     "mean": 31.51,
+     "mean": 30.3,
      "median": 33.57,
      "up_rate": 71
     }
@@ -59,8 +59,8 @@
   }
  },
  "chain": {
-  "삼성전자": -0.11,
-  "SK하이닉스": -2.63,
+  "삼성전자": 0.17,
+  "SK하이닉스": -2.12,
   "마이크론": -1.77,
   "TSMC": 0.29,
   "ASML": -0.4,
@@ -76,9 +76,9 @@
   "updated": "2026-07-28"
  },
  "detail": {
-  "z_min": -0.31,
-  "drop_avg": 1.37,
-  "fundamental_ratio": 0.18,
+  "z_min": -0.25,
+  "drop_avg": 0.98,
+  "fundamental_ratio": 0.13,
   "chain_negative": "0/5"
  },
  "caveat": "역사 표본 7개로 매우 작음. 확률이 아니라 재검토 신호로 해석할 것."
