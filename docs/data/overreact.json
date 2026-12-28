@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-28 12:09",
+ "ts_kst": "12-28 12:19",
  "score": 15.4,
  "verdict": "정당한 재평가",
  "components": {
@@ -35,23 +35,23 @@
   },
   "SK하이닉스": {
    "name": "SK하이닉스",
-   "cum": -2.12,
+   "cum": -2.55,
    "sd": 5.93,
-   "z": -0.25,
+   "z": -0.3,
    "n_episodes": 7,
    "forward": {
     "5": {
-     "mean": 8.33,
+     "mean": 9.18,
      "median": 6.71,
      "up_rate": 100
     },
     "20": {
-     "mean": 21.28,
-     "median": 27.73,
+     "mean": 21.39,
+     "median": 28.51,
      "up_rate": 71
     },
     "60": {
-     "mean": 30.3,
+     "mean": 31.51,
      "median": 33.57,
      "up_rate": 71
     }
@@ -60,7 +60,7 @@
  },
  "chain": {
   "삼성전자": 0.06,
-  "SK하이닉스": -2.12,
+  "SK하이닉스": -2.55,
   "마이크론": -1.77,
   "TSMC": 0.29,
   "ASML": -0.4,
@@ -76,9 +76,9 @@
   "updated": "2026-07-28"
  },
  "detail": {
-  "z_min": -0.25,
-  "drop_avg": 1.03,
-  "fundamental_ratio": 0.13,
+  "z_min": -0.3,
+  "drop_avg": 1.24,
+  "fundamental_ratio": 0.16,
   "chain_negative": "0/5"
  },
  "caveat": "역사 표본 7개로 매우 작음. 확률이 아니라 재검토 신호로 해석할 것."
