@@ -1,26 +1,19 @@
 {
- "ts_kst": "12-30 06:23",
+ "ts_kst": "12-30 06:33",
  "n_items": 104,
  "by_source": {
   "kr": 74,
   "en": 30
  },
  "routed": {
+  "C-BUYBACK": 1,
   "M-CYCLE": 11,
-  "C-CHINA": 4,
-  "F-ACTIVE": 5,
+  "C-CHINA": 3,
+  "F-ACTIVE": 6,
   "R-LEVERAGE": 14
  },
- "unassigned": 71,
- "alerts": [
-  {
-   "level": "high",
-   "kw": "목표가+하향",
-   "src": "kr",
-   "title": "NH證 “SK스퀘어, 주주환원 확대 매력…SK하이닉스 연동성에 목표가 하향” - Chosunbiz",
-   "agents": []
-  }
- ],
+ "unassigned": 69,
+ "alerts": [],
  "items": [
   {
    "title": "SK하이닉스도 제쳤다…'킹산직' 만족도 1위 오른 회사 - 한국경제",
@@ -65,14 +58,16 @@
    "agents": []
   },
   {
-   "title": "외국계 IB가 장악한 초대형 거래 - 머니투데이",
+   "title": "삼성 노태문 144억·SK 곽노정 91억…전문경영인 자사주 1·2위 - 매일경제 마켓",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": []
+   "agents": [
+    "C-BUYBACK"
+   ]
   },
   {
-   "title": "코스피, 배당락 부담 딛고 5,200선 터치…SK하이닉스 3%대 반등 - 제민일보",
+   "title": "외국계 IB가 장악한 초대형 거래 - 머니투데이",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -102,29 +97,29 @@
    "agents": []
   },
   {
-   "title": "[특징주] 브이엠, SK하이닉스와 450억원 규모 반도체 장비 공급 계약…강세 - 에너지경제신문",
+   "title": "코스피, 배당락 부담 딛고 5,200선 터치…SK하이닉스 3%대 반등 - 제민일보",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "NH證 “SK스퀘어, 주주환원 확대 매력…SK하이닉스 연동성에 목표가 하향” - Chosunbiz",
-   "pub": "Mon, 28 Dec 2026",
+   "title": "코스피, 장 초반 1% 강세...SK하이닉스는 2% 상승 중 [fn개장시황] - 파이낸셜뉴스",
+   "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "NH證, SK스퀘어 목표가 228만→130만원 “하이닉스 주가 하락 영향” - 에너지경제신문",
-   "pub": "Mon, 28 Dec 2026",
+   "title": "‘27만전자’냐 ‘69만전자’냐…증권가도 갈렸다 - 매일경제",
+   "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "SK스퀘어 목표가 228만→130만원…“주가 하락은 과도” - 이데일리",
-   "pub": "Mon, 28 Dec 2026",
+   "title": "[특징주] 브이엠, SK하이닉스와 450억원 규모 반도체 장비 공급 계약…강세 - 에너지경제신문",
+   "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -297,16 +292,6 @@
    "agents": []
   },
   {
-   "title": "\"중국 CXMT, 지난달 HBM3E 양산 시작…초기 수율 40%\" - 연합뉴스",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": [
-    "C-CHINA",
-    "M-CYCLE"
-   ]
-  },
-  {
    "title": "반도체 피크아웃? 중국 추격은 현실, 기술 추월은 과장 - 중앙일보",
    "pub": "Sun, 25 Oct 2026",
    "src": "kr",
@@ -330,8 +315,8 @@
    ]
   },
   {
-   "title": "중국의 메모리 반도체는 ‘삼전닉스’를 따라잡을까? - 시사IN",
-   "pub": "Thu, 20 Aug 2026",
+   "title": "[차이나 브리프] 대만 메모리 반도체 생산액 급증 - 디일렉",
+   "pub": "Wed, 16 Dec 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": []
@@ -339,6 +324,13 @@
   {
    "title": "메모리 반도체 중국 추격 거세…AI 반도체는 한국 앞질렀다 - 이데일리",
    "pub": "Fri, 23 Oct 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "중국의 메모리 반도체는 ‘삼전닉스’를 따라잡을까? - 시사IN",
+   "pub": "Thu, 20 Aug 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": []
@@ -379,13 +371,6 @@
    "agents": [
     "F-ACTIVE"
    ]
-  },
-  {
-   "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다 - 녹색경제신문",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
   },
   {
    "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까 - 서울경제",
@@ -450,6 +435,15 @@
    "src": "kr",
    "q": "외국인 순매도 코스피",
    "agents": []
+  },
+  {
+   "title": "코스피, 외국인 순매도 뚫고 1%대 반등…코스닥은 3.71% 상승 - 더나은미래",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
   },
   {
    "title": "대신증권 \"배당락은 일시적 조정…1월 증시는 외국인이 결정\" - 연합뉴스",
@@ -592,6 +586,15 @@
    ]
   },
   {
+   "title": "Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival",
+   "pub": "Tue, 29 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
    "pub": "Tue, 29 Dec 2026",
    "src": "en",
@@ -627,15 +630,6 @@
   },
   {
    "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "NAND Prices Could Fall 8% Next Quarter: Why Micron Is Better Positioned Than Sandisk",
    "pub": "Tue, 29 Dec 2026",
    "src": "en",
    "q": "MU",
