@@ -1,18 +1,26 @@
 {
- "ts_kst": "12-29 21:39",
- "n_items": 103,
+ "ts_kst": "12-29 21:49",
+ "n_items": 104,
  "by_source": {
-  "kr": 74,
+  "kr": 75,
   "en": 29
  },
  "routed": {
-  "M-CYCLE": 16,
+  "M-CYCLE": 15,
   "C-CHINA": 4,
   "F-ACTIVE": 4,
   "R-LEVERAGE": 14
  },
- "unassigned": 66,
- "alerts": [],
+ "unassigned": 68,
+ "alerts": [
+  {
+   "level": "high",
+   "kw": "목표가+하향",
+   "src": "kr",
+   "title": "NH證 “SK스퀘어, 주주환원 확대 매력…SK하이닉스 연동성에 목표가 하향” - Chosunbiz",
+   "agents": []
+  }
+ ],
  "items": [
   {
    "title": "SK하이닉스도 제쳤다…'킹산직' 만족도 1위 오른 회사 - 한국경제",
@@ -78,6 +86,34 @@
    "agents": []
   },
   {
+   "title": "NH證 “SK스퀘어, 주주환원 확대 매력…SK하이닉스 연동성에 목표가 하향” - Chosunbiz",
+   "pub": "Mon, 28 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가↓…주주환원 매력은 여전\" - 파이낸셜뉴스",
+   "pub": "Mon, 28 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK스퀘어 목표가 228만→130만원…“주가 하락은 과도” - 이데일리",
+   "pub": "Mon, 28 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK하이닉스, 116만9,000원 회복…미국 반도체주 반등에 3%대 상승 - 제민일보",
+   "pub": "Tue, 29 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시 - SK hynix",
    "pub": "Sat, 26 Dec 2026",
    "src": "kr",
@@ -96,36 +132,6 @@
    ]
   },
   {
-   "title": "삼성·SK하이닉스 영업익 1000조 시대…불붙는 HBM 패권 경쟁 - Daum",
-   "pub": "Mon, 28 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "SK하이닉스, 116만9,000원 회복…미국 반도체주 반등에 3%대 상승 - 제민일보",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적 - 전자신문",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[특징주] 브이엠, SK하이닉스와 450억원 규모 반도체 장비 공급 계약…강세 - 에너지경제신문",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "삼성전자 반도체 부문 협력사 해킹… 임직원 연락처 등 유출 - Chosunbiz",
    "pub": "Mon, 28 Dec 2026",
    "src": "kr",
@@ -134,6 +140,13 @@
   },
   {
    "title": "삼성전자, 美 텍사스에서 TSMC와 ‘반도체 대전’ 벌인다 - 주간동아",
+   "pub": "Tue, 29 Dec 2026",
+   "src": "kr",
+   "q": "삼성전자 반도체",
+   "agents": []
+  },
+  {
+   "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적 - 전자신문",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "삼성전자 반도체",
@@ -416,6 +429,13 @@
    "agents": []
   },
   {
+   "title": "코스피 5238.44 마감…시총 상위 5개 중 상승률 1위 어디? - 위키트리",
+   "pub": "Tue, 29 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
    "title": "[뉴스 앤 데이터] 코스피 급등락에 개인 28조 손실…외국인은 48조 이익 - 서울타임즈뉴스",
    "pub": "Mon, 28 Dec 2026",
    "src": "kr",
@@ -446,13 +466,6 @@
    "agents": [
     "F-ACTIVE"
    ]
-  },
-  {
-   "title": "대신증권 \"배당락은 일시적 조정…1월 증시는 외국인이 결정\" - 연합뉴스",
-   "pub": "Sun, 27 Dec 2026",
-   "src": "kr",
-   "q": "외국인 순매도 코스피",
-   "agents": []
   },
   {
    "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
@@ -623,15 +636,6 @@
   },
   {
    "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
    "pub": "Tue, 29 Dec 2026",
    "src": "en",
    "q": "MU",
