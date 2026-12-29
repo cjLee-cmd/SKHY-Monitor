@@ -1,5 +1,5 @@
 {
- "ts_kst": "12-29 07:26",
+ "ts_kst": "12-29 12:39",
  "stocks": {
   "samsung": {
    "name": "삼성전자",
@@ -17,19 +17,19 @@
    },
    "brokers": {
     "sell": {
-     "total": 0.0,
+     "total": 3742482.0,
      "foreign": 0.0,
-     "foreign_pct": 0,
+     "foreign_pct": 0.0,
      "houses": []
     },
     "buy": {
-     "total": 0.0,
+     "total": 4041899.0,
      "foreign": 0.0,
-     "foreign_pct": 0,
+     "foreign_pct": 0.0,
      "houses": []
     },
     "net_foreign_qty": 0.0,
-    "foreign_share_pct": 0
+    "foreign_share_pct": 0.0
    }
   },
   "hynix": {
@@ -48,19 +48,24 @@
    },
    "brokers": {
     "sell": {
-     "total": 0.0,
-     "foreign": 0.0,
-     "foreign_pct": 0,
-     "houses": []
+     "total": 607992.0,
+     "foreign": 121935.0,
+     "foreign_pct": 20.1,
+     "houses": [
+      {
+       "name": "JP모간",
+       "qty": 121935.0
+      }
+     ]
     },
     "buy": {
-     "total": 0.0,
+     "total": 580323.0,
      "foreign": 0.0,
-     "foreign_pct": 0,
+     "foreign_pct": 0.0,
      "houses": []
     },
-    "net_foreign_qty": 0.0,
-    "foreign_share_pct": 0
+    "net_foreign_qty": -121935.0,
+    "foreign_share_pct": 10.3
    }
   }
  },
