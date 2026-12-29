@@ -1,23 +1,23 @@
 {
- "ts_kst": "12-30 05:34",
+ "ts_kst": "12-30 05:44",
  "n_items": 103,
  "by_source": {
   "kr": 73,
   "en": 30
  },
  "routed": {
-  "C-CHINA": 4,
-  "M-CYCLE": 10,
-  "F-ACTIVE": 7,
+  "C-CHINA": 3,
+  "M-CYCLE": 9,
+  "F-ACTIVE": 5,
   "R-LEVERAGE": 14
  },
- "unassigned": 69,
+ "unassigned": 72,
  "alerts": [
   {
    "level": "critical",
    "kw": "반대매매",
    "src": "kr",
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
+   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
    "agents": [
     "R-LEVERAGE"
    ]
@@ -53,13 +53,6 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스, 115만 7,000원 마감…반도체 저가 매수세에 2%대 반등 - 제민일보",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "반도체 전쟁 카운트다운… 삼성·하이닉스의 운명은 - 조선일보",
    "pub": "Mon, 28 Dec 2026",
    "src": "kr",
@@ -67,14 +60,28 @@
    "agents": []
   },
   {
-   "title": "외국계 IB가 장악한 초대형 거래 - 머니투데이",
+   "title": "미국의 반도체 수출통제 강화에 중국 관영매체 비판, \"삼성전자 SK하이닉스 중국 공장 인질로 잡혀\" - 비즈니스포스트",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다 - 녹색경제신문",
+   "title": "SK하이닉스 주가, 오늘 하락하는 이유는? - Investing.com 한국어",
+   "pub": "Mon, 28 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "‘27만전자’냐 ‘69만전자’냐…증권가도 갈렸다 - 매일경제",
+   "pub": "Tue, 29 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK하이닉스, 115만 7,000원 마감…반도체 저가 매수세에 2%대 반등 - 제민일보",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -116,14 +123,7 @@
    "agents": []
   },
   {
-   "title": "[특징주] 브이엠, SK하이닉스와 450억원 규모 반도체 장비 공급 계약…강세 - 에너지경제신문",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "‘최대주주’ SK하이닉스, 키옥시아 ‘15% 벽’ 넘는다 - 서울경제",
+   "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다 - 녹색경제신문",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -297,16 +297,6 @@
    "agents": []
   },
   {
-   "title": "\"중국 CXMT, 지난달 HBM3E 양산 시작…초기 수율 40%\" - 연합뉴스",
-   "pub": "Mon, 07 Dec 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": [
-    "C-CHINA",
-    "M-CYCLE"
-   ]
-  },
-  {
    "title": "반도체 피크아웃? 중국 추격은 현실, 기술 추월은 과장 - 중앙일보",
    "pub": "Sun, 25 Oct 2026",
    "src": "kr",
@@ -332,6 +322,13 @@
   {
    "title": "[차이나 브리프] 대만 메모리 반도체 생산액 급증 - 디일렉",
    "pub": "Wed, 16 Dec 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
+  },
+  {
+   "title": "메모리 반도체 중국 추격 거세…AI 반도체는 한국 앞질렀다 - 이데일리",
+   "pub": "Fri, 23 Oct 2026",
    "src": "kr",
    "q": "메모리 반도체 중국",
    "agents": []
@@ -438,22 +435,18 @@
    "agents": []
   },
   {
-   "title": "코스피, 외국인 순매도 뚫고 1%대 반등…코스닥은 3.71% 상승 - 더나은미래",
-   "pub": "Mon, 14 Dec 2026",
+   "title": "개인이 끌어올린 코스피, 외국인·기관이 끌어올린 코스닥…월말 네고 물량에 환율↓ - 더퍼블릭",
+   "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
+   "agents": []
   },
   {
-   "title": "코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도 - 매일경제TV",
-   "pub": "Mon, 28 Dec 2026",
+   "title": "대신증권 \"배당락은 일시적 조정…1월 증시는 외국인이 결정\" - 연합뉴스",
+   "pub": "Sun, 27 Dec 2026",
    "src": "kr",
    "q": "외국인 순매도 코스피",
-   "agents": [
-    "F-ACTIVE"
-   ]
+   "agents": []
   },
   {
    "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
@@ -499,6 +492,15 @@
    ]
   },
   {
+   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
+   "pub": "Mon, 30 Nov 2026",
+   "src": "kr",
+   "q": "반대매매 신용잔고",
+   "agents": [
+    "R-LEVERAGE"
+   ]
+  },
+  {
    "title": "증시 급락에 식어가는 빚투 열기…신용잔고 1년來 최저 - 마켓인",
    "pub": "Tue, 01 Dec 2026",
    "src": "kr",
@@ -510,15 +512,6 @@
   {
    "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
    "pub": "Tue, 20 Oct 2026",
-   "src": "kr",
-   "q": "반대매매 신용잔고",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "title": "코스피 출렁이자 '빚투' 급감…신용잔고 11개월만에 25조 아래로 - 뉴스핌",
-   "pub": "Mon, 30 Nov 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -553,8 +546,8 @@
    ]
   },
   {
-   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
-   "pub": "Fri, 31 Jul 2026",
+   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
+   "pub": "Thu, 15 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -562,8 +555,8 @@
    ]
   },
   {
-   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
-   "pub": "Thu, 15 Oct 2026",
+   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
+   "pub": "Fri, 31 Jul 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -580,8 +573,8 @@
    ]
   },
   {
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
-   "pub": "Tue, 27 Oct 2026",
+   "title": "6거래일 하락장서 반대매매 1200억…빚투 관리 '도마 위' - 글로벌이코노믹",
+   "pub": "Thu, 15 Oct 2026",
    "src": "kr",
    "q": "반대매매 신용잔고",
    "agents": [
@@ -594,6 +587,15 @@
    "src": "en",
    "q": "MU",
    "agents": []
+  },
+  {
+   "title": "TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls",
+   "pub": "Tue, 29 Dec 2026",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
   },
   {
    "title": "5 Memory Stocks Are Down 39% to 70% From Their Highs. Which Is the Best Buy Now?",
@@ -631,15 +633,6 @@
   },
   {
    "title": "Micron Made $47 Billion in Just 3 Months. So Why Are Investors Selling the Stock?",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "‘A Qualified Fourth Supplier Gives Buyers Real Leverage,’ Says Counterpoint’s Neil Shah. Micron Has Tumbled 8% in a Week. Here’s What It Means for a 65-Year-Old With $200,000 in MU",
    "pub": "Tue, 29 Dec 2026",
    "src": "en",
    "q": "MU",
