@@ -1,14 +1,88 @@
 {
- "ts_kst": "12-30 06:33",
- "stocks": {},
+ "ts_kst": "12-30 18:09",
+ "stocks": {
+  "samsung": {
+   "name": "삼성전자",
+   "price": 176200.0,
+   "chg_pct": -2.71,
+   "slot": "5",
+   "foreign_qty": -763000.0,
+   "foreign_eok": -1344.4,
+   "inst_qty": -1046000.0,
+   "inst_eok": -1843.1,
+   "retail_qty": 1809000.0,
+   "retail_eok": 3187.5,
+   "slots": [
+    {
+     "slot": "5",
+     "frgn": -763000.0,
+     "orgn": -1046000.0
+    },
+    {
+     "slot": "4",
+     "frgn": -663000.0,
+     "orgn": -965000.0
+    },
+    {
+     "slot": "3",
+     "frgn": -425000.0,
+     "orgn": -727000.0
+    },
+    {
+     "slot": "2",
+     "frgn": -466000.0,
+     "orgn": -542000.0
+    },
+    {
+     "slot": "1",
+     "frgn": -296000.0,
+     "orgn": 0.0
+    }
+   ]
+  },
+  "hynix": {
+   "name": "SK하이닉스",
+   "price": 1123000.0,
+   "chg_pct": -2.94,
+   "slot": "5",
+   "foreign_qty": -33000.0,
+   "foreign_eok": -370.6,
+   "inst_qty": -232000.0,
+   "inst_eok": -2605.4,
+   "retail_qty": 265000.0,
+   "retail_eok": 2975.9,
+   "slots": [
+    {
+     "slot": "5",
+     "frgn": -33000.0,
+     "orgn": -232000.0
+    },
+    {
+     "slot": "4",
+     "frgn": -30000.0,
+     "orgn": -213000.0
+    },
+    {
+     "slot": "3",
+     "frgn": -27000.0,
+     "orgn": -135000.0
+    },
+    {
+     "slot": "2",
+     "frgn": 2000.0,
+     "orgn": -99000.0
+    },
+    {
+     "slot": "1",
+     "frgn": -5000.0,
+     "orgn": 0.0
+    }
+   ]
+  }
+ },
  "method": "KIS investor-trend-estimate / HHPTJ04160200 / MKSC_SHRN_ISCD",
  "triggers": [],
  "log": [
-  {
-   "ts": "12-13 16:35",
-   "samsung": -6535.6,
-   "hynix": -6949.1
-  },
   {
    "ts": "12-13 16:45",
    "samsung": -6535.6,
@@ -2801,6 +2875,11 @@
   },
   {
    "ts": "12-30 06:33"
+  },
+  {
+   "ts": "12-30 18:09",
+   "samsung": -1344.4,
+   "hynix": -370.6
   }
  ]
 }
