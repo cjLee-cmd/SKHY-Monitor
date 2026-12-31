@@ -1,17 +1,37 @@
 {
- "ts_kst": "12-31 13:43",
- "n_items": 90,
+ "ts_kst": "12-31 13:53",
+ "n_items": 105,
  "by_source": {
-  "kr": 60,
+  "kr": 75,
   "en": 30
  },
  "routed": {
   "C-CHINA": 4,
   "M-CYCLE": 13,
+  "M-RISK": 1,
+  "F-ACTIVE": 8,
   "R-LEVERAGE": 14
  },
- "unassigned": 59,
- "alerts": [],
+ "unassigned": 66,
+ "alerts": [
+  {
+   "level": "critical",
+   "kw": "서킷브레이커",
+   "src": "kr",
+   "title": "[숫자로 본 2026 코스피]외국인 순매도·사이드카·서킷브레이커…역대급 롤러코스피 만들었다 - 아시아경제",
+   "agents": [
+    "M-RISK",
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "level": "info",
+   "kw": "수주",
+   "src": "kr",
+   "title": "동부건설, 하이닉스 반도체시설 수주… 3213억원 규모 - 뉴스핌",
+   "agents": []
+  }
+ ],
  "items": [
   {
    "title": "SK하이닉스, ASML서 9.3조 규모 DUV 노광장비 도입…올해만 21조 베팅 - 전자신문",
@@ -41,13 +61,6 @@
    ]
   },
   {
-   "title": "성과급 6억 SK하이닉스 제친 '킹산직' 만족도 1위 기업은? - 이데일리",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
    "title": "성과급 6억 SK하이닉스 제쳤다고?…킹산직 만족도 1위는 ‘이 회사’ - 매일경제",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
@@ -55,7 +68,30 @@
    "agents": []
   },
   {
+   "title": "성과급 6억 SK하이닉스 제친 '킹산직' 만족도 1위 기업은? - 이데일리",
+   "pub": "Wed, 30 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
    "title": "SK하이닉스도 제쳤다…'킹산직' 만족도 1위 오른 회사 - 한국경제",
+   "pub": "Tue, 29 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비 - 블로터",
+   "pub": "Tue, 29 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
+   "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한 - 이데일리",
    "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -71,20 +107,6 @@
   {
    "title": "[어썸주식툰 ③] 하이닉스, 지금 계속 들고 가도 될까요? - 네이버 프리미엄콘텐츠",
    "pub": "Thu, 31 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극 - 연합뉴스",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한 - 이데일리",
-   "pub": "Tue, 29 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -111,17 +133,15 @@
    "agents": []
   },
   {
-   "title": "[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비 - 블로터",
-   "pub": "Tue, 29 Dec 2026",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
    "title": "동부건설, 3213억 용인 SK하이닉스 공사 수주… 올해 반도체 수주액 1조 돌파 - Chosunbiz",
    "pub": "Wed, 30 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "동부건설, 하이닉스 반도체시설 수주… 3213억원 규모 - 뉴스핌",
+   "pub": "Thu, 31 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -347,6 +367,128 @@
    "agents": []
   },
   {
+   "title": "개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+] - 한국경제",
+   "pub": "Thu, 31 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "[숫자로 본 2026 코스피]외국인 순매도·사이드카·서킷브레이커…역대급 롤러코스피 만들었다 - 아시아경제",
+   "pub": "Thu, 31 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "M-RISK",
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 올해 22.9% 상승, 주요국 1위…외국인은 262조 순매도 - Chosunbiz",
+   "pub": "Wed, 30 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "외국인 역대 최대 순매도에 ATM 된 코스피…삼전닉스 샀다가 200조원 '팔자' - 이데일리",
+   "pub": "Wed, 30 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "2026년 코스피 22.9% 상승에도 외국인 263조 순매도 - 유스연합",
+   "pub": "Thu, 31 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까 - 연합뉴스",
+   "pub": "Fri, 25 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "한여름밤 꿈처럼 멀어진 9천피 … 외국인, 232조원 던지고 대탈출 - 매일경제 마켓",
+   "pub": "Wed, 30 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피 외국인 순매도 행렬...보유비중 4월이래 최저 - YTN",
+   "pub": "Sat, 26 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "코스피 외국인 비중 8개월 만에 최저…외국인 매도 릴레이 - 연합뉴스TV",
+   "pub": "Sat, 26 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피 9000선 돌파 후 반년 만의 급락…외국인 순매도 232조원 - AMEET MEDIA",
+   "pub": "Wed, 30 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "\"외국인 순매도 사상최대 전망\"…코스피 수급 불확실성 커진다 - 연합인포맥스",
+   "pub": "Mon, 12 Oct 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까 - 서울경제",
+   "pub": "Sat, 26 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "코스피, 외국인 순매도 뚫고 1%대 반등…코스닥은 3.71% 상승 - 더나은미래",
+   "pub": "Mon, 14 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": [
+    "F-ACTIVE"
+   ]
+  },
+  {
+   "title": "올해만 230조 넘게 팔아치운 외국인…‘이 숫자’ 때문에 믿질 못한다 - 매일경제 마켓",
+   "pub": "Mon, 28 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
+   "title": "구천피 찍고 오천피 밀린 코스피…병오년 22.9% 올라 G20 1위 - 한국경제",
+   "pub": "Wed, 30 Dec 2026",
+   "src": "kr",
+   "q": "외국인 순매도 코스피",
+   "agents": []
+  },
+  {
    "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
    "pub": "Mon, 23 Nov 2026",
    "src": "kr",
@@ -521,119 +663,6 @@
    "agents": [
     "M-CYCLE"
    ]
-  },
-  {
-   "title": "TrendForce Sees DRAM Prices Rising Up to 8%. What It Means for Micron Stock",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "2 Stocks to Buy Before They Soar in 2027",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "MU",
-   "agents": []
-  },
-  {
-   "title": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Here’s the 1 ETF I Would Put $1,000 Into This January",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "SK hynix Will Spend $6.9 Billion on ASML Machines. Can It Afford That?",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML's Last Regular Stock Split Was in 2000. Here's Whether I Expect Another in 2027.",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "How Much ASML Do You Really Get Through 3 ETFs?",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Trump Refused to Sign the Chip Bill—Why That Quiet Move Has Me Buying ASML Now",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant’s €3.3 Billion Service Business in the Spotlight",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
-  },
-  {
-   "title": "ASML Stock: A 29% Growth Forecast Meets New Export Rules on Chip Tools",
-   "pub": "Wed, 30 Dec 2026",
-   "src": "en",
-   "q": "ASML",
-   "agents": []
   }
  ],
  "guards": {
