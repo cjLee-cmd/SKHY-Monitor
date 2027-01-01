@@ -1,38 +1,38 @@
 {
- "ts_kst": "12-30 12:08",
+ "ts_kst": "01-02 08:17",
  "current": {
   "deposit": {
    "label": "투자자예탁금",
-   "date": "12/28",
-   "value_jo": 87.15,
-   "chg_jo": 1.394,
-   "chg_pct": 1.63
+   "date": "12/30",
+   "value_jo": 93.88,
+   "chg_jo": 4.55,
+   "chg_pct": 5.09
   },
   "credit": {
    "label": "신용융자",
-   "date": "12/28",
-   "value_jo": 26.29,
-   "chg_jo": 0.006,
-   "chg_pct": 0.02
+   "date": "12/30",
+   "value_jo": 26.35,
+   "chg_jo": 0.063,
+   "chg_pct": 0.24
   },
   "cma": {
    "label": "CMA잔고",
-   "date": "12/28",
-   "value_jo": 103.33,
-   "chg_jo": -0.224,
-   "chg_pct": -0.22
+   "date": "12/30",
+   "value_jo": 104.56,
+   "chg_jo": 0.716,
+   "chg_pct": 0.69
   },
   "equity_fund": {
    "label": "주식형펀드 순자산",
-   "date": "12/28",
-   "value_jo": 324.55,
-   "chg_jo": -2.187,
-   "chg_pct": -0.67
+   "date": "12/30",
+   "value_jo": 329.04,
+   "chg_jo": -1.267,
+   "chg_pct": -0.38
   }
  },
  "derived": {
-  "dry_powder_jo": 29.2,
-  "credit_ratio": 30.2
+  "dry_powder_jo": 35.9,
+  "credit_ratio": 28.1
  },
  "alerts": [],
  "log": [
@@ -539,6 +539,12 @@
    "deposit": 87.15,
    "credit": 26.29,
    "cma": 103.33
+  },
+  {
+   "date": "12/30",
+   "deposit": 93.88,
+   "credit": 26.35,
+   "cma": 104.56
   }
  ]
 }
