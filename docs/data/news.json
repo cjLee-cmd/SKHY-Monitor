@@ -1,5 +1,5 @@
 {
- "ts_kst": "01-02 02:57",
+ "ts_kst": "01-02 03:08",
  "n_items": 105,
  "by_source": {
   "kr": 75,
@@ -13,33 +13,7 @@
   "R-LEVERAGE": 14
  },
  "unassigned": 63,
- "alerts": [
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "두 달 새 '빚투' 4.7조 급증…급락장에 반대매매 하방 압력↑ - 뉴스핌",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "high",
-   "kw": "적자",
-   "src": "kr",
-   "title": "삼성전자, 올해 이익 600조시대 연다⋯스마트폰·가전은 적자폭 확대 - 엠투데이",
-   "agents": []
-  }
- ],
+ "alerts": [],
  "items": [
   {
    "title": "'SK하이닉스 협력사' BKM, CNS시스템즈 특허분쟁 법원으로 - 지디넷코리아",
@@ -83,15 +57,22 @@
    "agents": []
   },
   {
-   "title": "코스피 7000 찍어도 안착은 글쎄…삼전·하이닉스 전고점 회복도 난망 [2027 주식투자 가이드] - 한국경제",
-   "pub": "Mon, 28 Dec 2026",
+   "title": "SK하이닉스 용인 첫 클린룸 2월 개방한다는데…삼호개발 공사는 3월까지 - 녹색경제신문",
+   "pub": "Fri, 01 Jan 2027",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
   },
   {
-   "title": "“중학생도 하이닉스 얘기할 때 알아챘어야”…애널리스트의 반성문 [줍줍리포트] - 서울경제",
-   "pub": "Wed, 30 Dec 2026",
+   "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤 - 한국경제",
+   "pub": "Fri, 01 Jan 2027",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상 - MBC 뉴스",
+   "pub": "Thu, 31 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -118,22 +99,8 @@
    "agents": []
   },
   {
-   "title": "SK하이닉스 용인 첫 클린룸 2월 개방한다는데…삼호개발 공사는 3월까지 - 녹색경제신문",
-   "pub": "Fri, 01 Jan 2027",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤 - 한국경제",
-   "pub": "Fri, 01 Jan 2027",
-   "src": "kr",
-   "q": "SK하이닉스",
-   "agents": []
-  },
-  {
-   "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상 - MBC 뉴스",
-   "pub": "Thu, 31 Dec 2026",
+   "title": "코스피 7000 찍어도 안착은 글쎄…삼전·하이닉스 전고점 회복도 난망 [2027 주식투자 가이드] - 한국경제",
+   "pub": "Mon, 28 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
    "agents": []
@@ -147,6 +114,13 @@
   },
   {
    "title": "SK하이닉스 여주 AI스터디랩에 1100명 참여 - 파이낸셜뉴스",
+   "pub": "Thu, 31 Dec 2026",
+   "src": "kr",
+   "q": "SK하이닉스",
+   "agents": []
+  },
+  {
+   "title": "SK하이닉스, 여주에 AI 교육 ‘요람’… 이천·안성 등 5개 거점서 8785명 참여 - 동아일보",
    "pub": "Thu, 31 Dec 2026",
    "src": "kr",
    "q": "SK하이닉스",
@@ -633,6 +607,15 @@
    ]
   },
   {
+   "title": "Robots Will Have “10 Times the Memory” of Today’s Self-Driving Cars, Says Micron’s CEO. That’s Micron’s Next Wave",
+   "pub": "Fri, 01 Jan 2027",
+   "src": "en",
+   "q": "MU",
+   "agents": [
+    "M-CYCLE"
+   ]
+  },
+  {
    "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
    "pub": "Fri, 01 Jan 2027",
    "src": "en",
@@ -661,15 +644,6 @@
   },
   {
    "title": "Micron Dropped “On Track” for Its Second Idaho Fab, per SemiAnalysis. That’s Good News for Micron’s Margins",
-   "pub": "Fri, 01 Jan 2027",
-   "src": "en",
-   "q": "MU",
-   "agents": [
-    "M-CYCLE"
-   ]
-  },
-  {
-   "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
    "pub": "Fri, 01 Jan 2027",
    "src": "en",
    "q": "MU",
