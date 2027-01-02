@@ -1,128 +1,19 @@
 {
- "ts_kst": "01-03 04:06",
+ "ts_kst": "01-03 04:16",
  "n_items": 105,
  "by_source": {
   "kr": 75,
   "en": 30
  },
  "routed": {
-  "M-CYCLE": 11,
+  "M-CYCLE": 12,
   "C-CHINA": 2,
   "F-ACTIVE": 7,
   "M-RISK": 1,
   "R-LEVERAGE": 14
  },
- "unassigned": 71,
- "alerts": [
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "코스피 연속 급락에 반대매매 우려 확산···삼전닉스 신용잔고만 ‘6.9兆’ - 시사저널e",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "'빚투' 신용잔고 25조 원 밑으로…반대매매는 하루 새 3배 이상 - 매일경제TV",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "정부, 신용융자 140% 규제 3개월간 면제…28조 '반대매매 고리' 차단 - 조세금융신문",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "빚투 줄어도 반대매매 급증···하락장에 개미들 '비명' - 뉴스웨이",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "\"7월 악몽 재현되나\"…폭락장에 다시 고개 든 '반대매매 공포' [분석+] - 한국경제",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "\"반대매매에 빚투 청산까지…증시 급락에 증권사 '이중고'\" - 비즈월드",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "'빚투' 두 달 새 7조 늘었는데…증시 급락에 반대매매 '비상' - 비즈워치",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "\"한 달 새 반대매매 5300억\"…빚투 잔고도 고점 대비 4조 감소 - 아주경제",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "증시 급락에 '빚투' 청산 압력 가중…반대매매 900억 육박 - 연합인포맥스",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "신용융자 꿈틀·반대매매 급감, 당국 '140%룰' 복구 무게 - 머니투데이",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "‘빚투 불개미’, 신용잔고 38.6조 역대 최고…반대매매 비중 6월 3.52% 급등 - NSP통신",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  },
-  {
-   "level": "critical",
-   "kw": "반대매매",
-   "src": "kr",
-   "title": "코스피, 수급 공백 속 바닥론...신용융자 잔고·반대매매 감소 - 증권일보",
-   "agents": [
-    "R-LEVERAGE"
-   ]
-  }
- ],
+ "unassigned": 70,
+ "alerts": [],
  "items": [
   {
    "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전 By FinancialPost - Investing.com 한국어",
@@ -204,11 +95,13 @@
    "agents": []
   },
   {
-   "title": "용인특례시, 반도체클러스터 공업용수 공급 본격화…하루 26만 5000톤 - 일간투데이",
+   "title": "삼성전자 HBM 1위 탈환 전망…삼성·SK 합산 점유율 떨어져도 매출 늘 수 있다 - 글로벌이코노믹",
    "pub": "Sat, 02 Jan 2027",
    "src": "kr",
    "q": "SK하이닉스",
-   "agents": []
+   "agents": [
+    "M-CYCLE"
+   ]
   },
   {
    "title": "2027년 SK하이닉스 곽노정 대표이사 사장 신년사 - SK hynix",
@@ -434,13 +327,6 @@
    "agents": []
   },
   {
-   "title": "중국, 미 ‘반도체 수출통제’에 양대 메모리사 소집 - 서울경제",
-   "pub": "Tue, 22 Dec 2026",
-   "src": "kr",
-   "q": "메모리 반도체 중국",
-   "agents": []
-  },
-  {
    "title": "결국 중국이 덤핑해서 메모리 반도체 주식들도 무너진다 (feat. 삼성전자, SK하이닉스, 마이크론) - 네이버 프리미엄콘텐츠",
    "pub": "Sat, 27 Jun 2026",
    "src": "kr",
@@ -448,6 +334,13 @@
    "agents": [
     "M-CYCLE"
    ]
+  },
+  {
+   "title": "중국, 미 ‘반도체 수출통제’에 양대 메모리사 소집 - 서울경제",
+   "pub": "Tue, 22 Dec 2026",
+   "src": "kr",
+   "q": "메모리 반도체 중국",
+   "agents": []
   },
   {
    "title": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은? - 전자신문",
